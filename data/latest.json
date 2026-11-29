@@ -1531,505 +1531,11 @@
    "@Leoskie_L"
   ],
   "window": [
-   "2026-11-25",
-   "2026-11-26"
+   "2026-11-28",
+   "2026-11-29"
   ],
-  "status": "ok",
-  "updated_at": "2026-11-26 20:32",
-  "groups": [
-   {
-    "industry": "晶圓代工",
-    "items": [
-     {
-      "date": "11/26",
-      "summary": "Counterpoint：3Q26 純晶圓代工營收年增36%、季增13%，AI 先進製程／封裝需求超過供給加上晶圓漲價推升營收；台積電市占由73%升至75%，三星降至6.4%，聯電維持4%。預期產能利用率高檔延續到2027年。",
-      "metrics": [
-       {
-        "label": "3Q26營收",
-        "value": "台積電季增16%；產業年增36%、季增13%"
-       }
-      ],
-      "post_url": "https://x.com/QQ_Timmy/status/2125766775476560094",
-      "tw_stocks": [
-       {
-        "code": "2330",
-        "name": "台積電"
-       },
-       {
-        "code": "2303",
-        "name": "聯電"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Samsung Electronics",
-        "ticker": "005930.KS"
-       },
-       {
-        "name": "SMIC",
-        "ticker": "0981.HK"
-       },
-       {
-        "name": "GlobalFoundries",
-        "ticker": "GFS"
-       }
-      ],
-      "tw_note": "三星、中芯、格芯為台積電與聯電的直接競爭對手；台積電2奈米量產、N3滿載與CoWoS擴產帶動市占續升，聯電市占持平。",
-      "sentiment": "利多",
-      "is_new": true
-     },
-     {
-      "date": "11/26",
-      "summary": "工商時報引法人估：NVIDIA 2027年 CoWoS 需求年增57%、約122萬片，但占台積電比重由53.4%降至45.6%，新增量被 ASIC 分走；作者指瓶頸在誰排得到產能。",
-      "metrics": [
-       {
-        "label": "CoWoS",
-        "value": "NVDA 2027需求年增57%、約122萬片（法人估）"
-       }
-      ],
-      "post_url": "https://x.com/Leoskie_L/status/2125862118675120300",
-      "tw_stocks": [
-       {
-        "code": "2330",
-        "name": "台積電"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "NVIDIA",
-        "ticker": "NVDA"
-       },
-       {
-        "name": "Broadcom",
-        "ticker": "AVGO"
-       }
-      ],
-      "tw_note": "CoWoS 由台積電供應，GPU 與 ASIC 需求同步成長，總量持續擴大。",
-      "sentiment": "利多",
-      "is_new": true
-     },
-     {
-      "date": "11/26",
-      "summary": "郭明錤：只用基礎建設電力與晶片最大功耗（TDP）推估 AI 晶片出貨過度簡化——晶片不會一直滿載，新一代晶片同電力產出更多 token，多顆降載並行常比少顆滿載有效率。",
-      "post_url": "https://x.com/mingchikuo/status/2125649929033125920",
-      "tw_stocks": [
-       {
-        "code": "2330",
-        "name": "台積電"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "NVIDIA",
-        "ticker": "NVDA"
-       },
-       {
-        "name": "Alphabet",
-        "ticker": "GOOGL"
-       }
-      ],
-      "tw_note": "GPU 與 TPU 皆由台積電代工；觀點為電力上限不必然壓縮晶片需求，屬產業觀察。",
-      "sentiment": "中性",
-      "is_new": true
-     }
-    ]
-   },
-   {
-    "industry": "IC設計",
-    "items": [
-     {
-      "date": "11/26",
-      "summary": "同一則：Anthropic 自2027年起經博通取得約3.5GW TPU，AWS、Meta 也找聯發科、創意、世芯卡位 CoWoS 產能，ASIC 分食新增封裝產能。",
-      "post_url": "https://x.com/Leoskie_L/status/2125862118675120300",
-      "tw_stocks": [
-       {
-        "code": "2454",
-        "name": "聯發科"
-       },
-       {
-        "code": "3443",
-        "name": "創意"
-       },
-       {
-        "code": "3661",
-        "name": "世芯-KY"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Broadcom",
-        "ticker": "AVGO"
-       },
-       {
-        "name": "NVIDIA",
-        "ticker": "NVDA"
-       }
-      ],
-      "tw_note": "台系 ASIC 設計服務廠被點名替雲端客戶卡位 CoWoS，受惠 ASIC 擴大分食 NVIDIA 以外的先進封裝產能。",
-      "sentiment": "利多",
-      "is_new": true
-     },
-     {
-      "date": "11/26",
-      "summary": "美系券商重申聯發科正向：首款 AI 加速器 ASIC 已進入生產，客戶2027年需求已超過目前產能，放量有助提升營益率。",
-      "post_url": "https://x.com/QQ_Timmy/status/2125744657267335197",
-      "tw_stocks": [
-       {
-        "code": "2454",
-        "name": "聯發科"
-       }
-      ],
-      "tw_note": "聯發科 ASIC 業務進入量產。",
-      "sentiment": "利多",
-      "is_new": true
-     }
-    ]
-   },
-   {
-    "industry": "PCB/載板",
-    "items": [
-     {
-      "date": "11/26",
-      "summary": "美系券商重申景碩正向：ABF 載板需求將強勁延續至2027–2028年，持續與 NVIDIA 合作，即使 NVIDIA 需求有不確定性，其他客戶需求可抵銷。",
-      "post_url": "https://x.com/QQ_Timmy/status/2125744657267335197",
-      "tw_stocks": [
-       {
-        "code": "3189",
-        "name": "景碩"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "NVIDIA",
-        "ticker": "NVDA"
-       }
-      ],
-      "tw_note": "景碩為 NVIDIA 等 AI 晶片的 ABF 載板供應商。",
-      "sentiment": "利多",
-      "is_new": true
-     },
-     {
-      "date": "11/26",
-      "summary": "韓媒報導：部分 FC-BGA 載板加工設備交期由約6個月拉長到約30個月，瓶頸在日本精密馬達、伺服與控制器；大型載板廠以預付款、意向書搶機台，點名欣興、Ibiden、三星電機。",
-      "post_url": "https://x.com/Leoskie_L/status/2125915856874164494",
-      "tw_stocks": [
-       {
-        "code": "3037",
-        "name": "欣興"
-       },
-       {
-        "code": "3189",
-        "name": "景碩"
-       },
-       {
-        "code": "8046",
-        "name": "南電"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Ibiden",
-        "ticker": "4062.T"
-       },
-       {
-        "name": "Samsung Electro-Mechanics",
-        "ticker": "009150.KS"
-       }
-      ],
-      "tw_note": "Ibiden、三星電機為欣興等台系 ABF 載板廠的直接競爭者；設備交期拉長使全產業擴產受限，供給吃緊延續。",
-      "sentiment": "利多",
-      "is_new": true
-     },
-     {
-      "date": "11/25",
-      "summary": "欣興從10月高點回檔逾六成、景碩與南電跌停；但大摩轉述三星電機：客戶要載板產能每年翻倍、產業只能增約20%，關鍵設備交期36–48個月，大尺寸 ABF 缺口會拖得比市場預期久。",
-      "post_url": "https://x.com/Leoskie_L/status/2125514839263224091",
-      "tw_stocks": [
-       {
-        "code": "3037",
-        "name": "欣興"
-       },
-       {
-        "code": "3189",
-        "name": "景碩"
-       },
-       {
-        "code": "8046",
-        "name": "南電"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Samsung Electro-Mechanics",
-        "ticker": "009150.KS"
-       }
-      ],
-      "tw_note": "三星電機為台系 ABF 載板同業，其對產能缺口的說法直接對應欣興、景碩、南電。",
-      "sentiment": "利多"
-     }
-    ]
-   },
-   {
-    "industry": "銅箔基板/PCB材料",
-    "items": [
-     {
-      "date": "11/26",
-      "summary": "美系券商重申台光電正向：4Q M7 以上高階產品營收占比提高，明後年產能皆已售罄。",
-      "metrics": [
-       {
-        "label": "M7以上營收占比",
-        "value": "4Q估70–80%（3Q 65–70%）"
-       }
-      ],
-      "post_url": "https://x.com/QQ_Timmy/status/2125744657267335197",
-      "tw_stocks": [
-       {
-        "code": "2383",
-        "name": "台光電"
-       }
-      ],
-      "tw_note": "AI 伺服器高階 CCL 主要供應商，產能滿載。",
-      "sentiment": "利多",
-      "is_new": true
-     },
-     {
-      "date": "11/25",
-      "summary": "美系大行重申台光電正向：Substrate CCL 月產能由30萬張擴至明年底120萬張；HVLP 銅箔與薄型 E-glass 玻纖布明年仍短缺，Low Dk 布與 Q-glass 已備足；高階 M9/M10 放量。",
-      "metrics": [
-       {
-        "label": "毛利率",
-        "value": "2027年預估40%以上（美系）"
-       }
-      ],
-      "post_url": "https://x.com/QQ_Timmy/status/2125381728986604025",
-      "tw_stocks": [
-       {
-        "code": "2383",
-        "name": "台光電"
-       }
-      ],
-      "tw_note": "台光電為 AI 伺服器 CCL 龍頭，材料短缺下市占持續提升。",
-      "sentiment": "利多"
-     },
-     {
-      "date": "11/25",
-      "summary": "TrendForce：AI 運算與高速載板占走上游電子玻纖布產能，大廠優先供應高階板材、其他板材交期拉長；4Q26 4層板成本季增10–15%，玻纖布擴產週期長，短期供給有限。",
-      "post_url": "https://x.com/QQ_Timmy/status/2125568605882589569",
-      "tw_stocks": [
-       {
-        "code": "1802",
-        "name": "台玻"
-       },
-       {
-        "code": "1303",
-        "name": "南亞"
-       }
-      ],
-      "tw_note": "台玻、南亞為電子玻纖布供應商，玻纖布吃緊帶動漲價。",
-      "sentiment": "利多"
-     },
-     {
-      "date": "11/26",
-      "summary": "太報與投顧報告：高階玻纖布（T-Glass、Low-Dk2）缺口看到2027–2028年，建廠9–18個月但認證要24–36個月；M9 以上改用石英布，台光電、台燿已有對應材料，缺貨已擴及一般 E-Glass。",
-      "metrics": [
-       {
-        "label": "毛利率",
-        "value": "高階玻纖布由10–20%升至40–60%（國票）"
-       }
-      ],
-      "post_url": "https://x.com/Leoskie_L/status/2125847025472176618",
-      "tw_stocks": [
-       {
-        "code": "2383",
-        "name": "台光電"
-       },
-       {
-        "code": "6274",
-        "name": "台燿"
-       },
-       {
-        "code": "1802",
-        "name": "台玻"
-       }
-      ],
-      "tw_note": "台光電、台燿為文中點名的 CCL 廠，台玻為玻纖布供應商，供給吃緊延長有利報價。",
-      "sentiment": "利多",
-      "is_new": true
-     }
-    ]
-   },
-   {
-    "industry": "半導體封測",
-    "items": [
-     {
-      "date": "11/26",
-      "summary": "美系券商重申日月光正向：LEAP 先進封裝需求強勁，Wafer-to-Substrate 為明年最大營收來源；CPO 除 NVIDIA 外也與其他科技公司、雲端業者洽談。",
-      "metrics": [
-       {
-        "label": "先進封裝及測試",
-        "value": "今年逾40億美元，明年翻倍至約80億美元"
-       }
-      ],
-      "post_url": "https://x.com/QQ_Timmy/status/2125744657267335197",
-      "tw_stocks": [
-       {
-        "code": "3711",
-        "name": "日月光投控"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "NVIDIA",
-        "ticker": "NVDA"
-       }
-      ],
-      "tw_note": "日月光為 NVIDIA 先進封裝與 CPO 合作夥伴。",
-      "sentiment": "利多",
-      "is_new": true
-     }
-    ]
-   },
-   {
-    "industry": "被動元件",
-    "items": [
-     {
-      "date": "11/26",
-      "summary": "美系券商重申國巨正向：3Q 毛利成長明顯快於營收；新增產能集中於目前供應最吃緊的 MLCC 與鉭電容，擴產有紀律。",
-      "post_url": "https://x.com/QQ_Timmy/status/2125744657267335197",
-      "tw_stocks": [
-       {
-        "code": "2327",
-        "name": "國巨*"
-       }
-      ],
-      "tw_note": "MLCC、鉭電容供給吃緊有利報價。",
-      "sentiment": "利多",
-      "is_new": true
-     }
-    ]
-   },
-   {
-    "industry": "記憶體",
-    "items": [
-     {
-      "date": "11/26",
-      "summary": "BNP 將美光降評至中立、警告記憶體供過於求，美光當天跌11%；但 TrendForce 僅下修漲幅，2027年 DRAM 產值仍年增69%、全年吃緊，NAND 因中國 CSP 縮減企業級 SSD 採購而供過於求、合約價走跌。",
-      "post_url": "https://x.com/Leoskie_L/status/2125877221034537227",
-      "tw_stocks": [
-       {
-        "code": "2408",
-        "name": "南亞科"
-       },
-       {
-        "code": "8299",
-        "name": "群聯"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Micron",
-        "ticker": "MU"
-       }
-      ],
-      "tw_note": "美光為南亞科的 DRAM 同業；DRAM 仍吃緊但 NAND 2027年轉供過於求，對群聯 NAND 相關業務偏不利，好壞參半。",
-      "sentiment": "中性",
-      "is_new": true
-     },
-     {
-      "date": "11/26",
-      "summary": "高盛下修三星、SK海力士目標價最多約43%，主因2028年通用 DRAM、NAND 價格假設下修約20%；但維持買進，HBM 市場上修至2027年2,000億美元，DRAM 缺貨延續到2027年。",
-      "metrics": [
-       {
-        "label": "目標價",
-        "value": "三星、SK海力士最多下修約43%（高盛）"
-       }
-      ],
-      "post_url": "https://x.com/Leoskie_L/status/2125801724422037635",
-      "tw_stocks": [
-       {
-        "code": "2408",
-        "name": "南亞科"
-       },
-       {
-        "code": "2330",
-        "name": "台積電"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Samsung Electronics",
-        "ticker": "005930.KS"
-       },
-       {
-        "name": "SK hynix",
-        "ticker": "000660.KS"
-       }
-      ],
-      "tw_note": "三星、SK海力士為南亞科的 DRAM 同業，2028年通用 DRAM 降價假設對南亞科不利；作者推論 HBM 成長的卡點在台積電 CoWoS 與測試鏈。",
-      "sentiment": "中性",
-      "is_new": true
-     }
-    ]
-   },
-   {
-    "industry": "連接器/線材",
-    "items": [
-     {
-      "date": "11/25",
-      "summary": "Credo 執行長於 OCP 2026：微發射器相對被動銅纜每顆 GPU 約省80W、整櫃6kW，傳輸距離可達50公尺（銅纜最多1.5公尺），機櫃互連瓶頸可能先出現在銅纜的功耗與距離。",
-      "post_url": "https://x.com/Leoskie_L/status/2125575242743525739",
-      "tw_stocks": [
-       {
-        "code": "3665",
-        "name": "貿聯-KY"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Credo",
-        "ticker": "CRDO"
-       }
-      ],
-      "tw_note": "以 Google 查證：貿聯-KY 為 Credo AEC 主動式電纜的主要製造夥伴；屬技術路線觀察，未涉及訂單。",
-      "sentiment": "中性",
-      "is_new": true
-     }
-    ]
-   },
-   {
-    "industry": "AI伺服器ODM",
-    "items": [
-     {
-      "date": "11/26",
-      "summary": "NVIDIA 因美國出口管制要求製造夥伴暫停出貨伺服器到馬來西亞、新加坡、泰國、印尼，Dell、Supermicro 已通知買家；商務部給雲端業者90天申請許可，區域資料中心投資面臨風險。",
-      "post_url": "https://x.com/QQ_Timmy/status/2125862276028928001",
-      "tw_stocks": [
-       {
-        "code": "2317",
-        "name": "鴻海"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "NVIDIA",
-        "ticker": "NVDA"
-       },
-       {
-        "name": "Dell",
-        "ticker": "DELL"
-       },
-       {
-        "name": "Supermicro",
-        "ticker": "SMCI"
-       }
-      ],
-      "tw_note": "鴻海為 NVIDIA AI 伺服器主要組裝廠，東南亞出貨暫停可能影響部分訂單交付；Dell、Supermicro 為伺服器同業。",
-      "sentiment": "利空",
-      "is_new": true
-     }
-    ]
-   }
-  ]
+  "status": "pending",
+  "groups": []
  },
  "sector_flows": {
   "last_week": [
@@ -2541,46 +2047,52 @@
  },
  "today_focus": [
   {
+   "tag": "美股",
+   "text": "AI股強彈，美股感恩節週道瓊漲5.46%、標普漲5.6%、那指漲6.68%，標普創2025年4月來最佳單週；美光漲7.6%、台積電ADR漲3.21%，但交易員幾乎押注Fed 12月升息。",
    "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674256"
+  },
+  {
+   "tag": "美股",
+   "text": "輝達GTC 11/30–12/3首度移師華盛頓，黃仁勳主題演講改由副總裁接手；他12/1接受眾院三委員會閉門問詢、12/3出席參院銀行委員會出口管制聽證，SEC與司法部也在調查。",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674394"
+  },
+  {
    "tag": "國際",
-   "text": "USTR公布產能過剩301調查，擬對台灣等14國加徵關稅；台灣建議稅率15%不疊加MFN，與日韓歐同屬最低級別，1/25起舉行公聽會。",
-   "url": "https://news.cnyes.com/news/id/6671882"
+   "text": "荷姆茲海峽危機升溫：美軍封鎖以來已攔截158艘船、6度動武，伊朗再襲油輪，美伊和談僵局，業界認為恢復正常通航已是「最不可能情境」，能源運輸恐長期受擾。",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674588"
   },
   {
+   "tag": "國際",
+   "text": "九合一選舉民進黨掌握縣市數翻倍、國民黨守住台北但失台中；國台辦重申統一立場，陸委會籲尊重台灣人民選擇，焦點轉向2028總統大選，兩岸緊張料持續。",
    "source": "鉅亨網",
-   "tag": "總經",
-   "text": "美國10月PCE年增3.8%、核心PCE升至3.3%創三年新高，Fed褐皮書指薪資漲幅擴大，市場預期12/8-9會議至少升息一碼。",
-   "url": "https://news.cnyes.com/news/id/6671862"
+   "url": "https://news.cnyes.com/news/id/6674743"
   },
   {
-   "source": "鉅亨網",
-   "tag": "美股",
-   "text": "美股25日劇烈震盪，道瓊收復逾1100點失土收漲164點，那指、標普仍收黑；輝達跌3.91%、美光挫4.53%，AI股賣壓未歇。",
-   "url": "https://news.cnyes.com/news/id/6671872"
-  },
-  {
-   "source": "鉅亨網",
-   "tag": "美股",
-   "text": "SemiAnalysis大砍AI加速器支出預測，2027年降19%至6270億美元、2030年下修約40%，輝達受衝擊最大，HBM需求同步降溫。",
-   "url": "https://news.cnyes.com/news/id/6672014"
-  },
-  {
-   "source": "鉅亨網",
    "tag": "台股",
-   "text": "白宮表示川普12月4日赴亞利桑那州，出席台積電第五期擴建動土典禮；台積電對美投資承諾總額達2650億美元。",
-   "url": "https://news.cnyes.com/news/id/6671912"
+   "text": "美銀重申台積電買進、目標價3260元：台積電擬投資226億美元於德州新建2奈米以下晶圓園區，2028年動工、2031年投產；台積電累計在美承諾投資2650億美元。",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6673758"
   },
   {
-   "source": "鉅亨網",
    "tag": "總經",
-   "text": "胡塞武裝聲稱攻擊沙國最大煉油廠拉斯塔努拉，Brent收漲3.5%至每桶94.61美元、WTI報83.53美元；OPEC+ 11/29開會。",
-   "url": "https://news.cnyes.com/news/id/6671866"
+   "text": "主計總處上修今年台灣GDP至13.28%、創48年新高，第4季高達10.42%，明年6.51%；第4季商品出口預估2771億美元、年增47.88%，AI與記憶體、載板缺貨漲價帶動。",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6673977"
   },
   {
+   "tag": "台股",
+   "text": "瑞銀評估美國AI晶片出口新規衝擊有限，東南亞資料中心僅占全球AI GPU算力5–10%；維持台積電、日月光投控、聯發科、台達電、鴻海、緯穎買進，緯創、和碩曝險較高。",
    "source": "鉅亨網",
-   "tag": "總經",
-   "text": "南韓央行升息1碼至3.25%，為下半年第三次升息，並上修今年GDP成長至3.9%、2027年至4.1%，AI記憶體出口為主要動能。",
-   "url": "https://news.cnyes.com/news/id/6671960"
+   "url": "https://news.cnyes.com/news/id/6674396"
+  },
+  {
+   "tag": "國際",
+   "text": "ING示警美國貿易保護主義難逆轉：美方擬依301條款對中國、歐盟、日韓、墨西哥、印度等16個貿易夥伴的產能過剩課新關稅，涵蓋半導體、鋼鐵、汽車等，9月有效關稅率6.8%。",
+   "source": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6674590"
   }
  ],
  "top30": [
@@ -4846,7 +4358,23 @@
  "upcoming_events": [
   {
    "date": "11/30",
-   "event": "MSCI 11月半年度調整生效（11/30盤後），台股在新興市場指數權重由28.86%調升至29.01%，南電、景碩、台燿新納入台灣指數"
+   "event": "MSCI 11月半年度調整生效（11/30收盤），台股在新興市場權重由28.86%調升至29.01%，南電、景碩、台光電等納入台灣指數"
+  },
+  {
+   "date": "11/30",
+   "event": "輝達GTC開發者大會首度於華盛頓舉行（11/30–12/3，共4天），主題演講12/1改由副總裁Ian Buck主講，聚焦物理AI、代理AI與Vera Rubin平台"
+  },
+  {
+   "date": "12/01",
+   "event": "黃仁勳接受美國眾議院外交、情報及美中戰略競爭三委員會閉門問詢（美國時間12/1），攸關輝達與AI供應鏈情緒"
+  },
+  {
+   "date": "12/03",
+   "event": "黃仁勳以唯一證人身分出席美國參議院銀行委員會出口管制與AI競爭力公開聽證會（美國時間12/3，約台北12/3深夜）"
+  },
+  {
+   "date": "12/04",
+   "event": "美國11月非農就業報告（依慣例每月第一個週五，台北時間12/4晚間21:30公布），左右Fed 12月升息預期；日期以BLS公告為準"
   },
   {
    "date": "12/10",
@@ -4861,12 +4389,16 @@
    "event": "台積電11月營收公布（依慣例每月10日前後，日期未正式公布）"
   },
   {
+   "date": "12/15",
+   "event": "Anthropic IPO閉鎖期屆滿（12/15），內部持股可開始賣出，牽動AI股與SpaceX等AI算力題材情緒"
+  },
+  {
    "date": "12/16",
    "event": "台指期貨/選擇權12月結算（每月第三個星期三）"
   },
   {
    "date": "12月中下旬",
-   "event": "美光第一季財報（依慣例12月中下旬，日期未正式公布），牽動記憶體供應鏈"
+   "event": "美光第一季財報（依慣例在12月中下旬，日期未正式公布），牽動記憶體族群"
   },
   {
    "date": "12/18",
@@ -4874,7 +4406,14 @@
   },
   {
    "date": "12/21",
-   "event": "富時FTSE全球指數(GEIS)12月季度調整生效（FTSE官方時程12/21生效，即12/18盤後），公布日未確認"
+   "event": "富時FTSE全球指數(GEIS)12月季度調整生效（依FTSE慣例12/21生效，即12/18收盤），正式日期未確認"
   }
- ]
+ ],
+ "news_update": {
+  "date": "2026-11-29",
+  "window": [
+   "2026-11-26",
+   "2026-11-29"
+  ]
+ }
 }
