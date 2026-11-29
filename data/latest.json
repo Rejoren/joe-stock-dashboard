@@ -1516,6 +1516,13 @@
   }
  ],
  "light_reason": "櫃買289.84反彈站上5MA，但仍在20MA與60MA之下且均線下彎，維持防禦",
+ "news_update": {
+  "date": "2026-11-29",
+  "window": [
+   "2026-11-26",
+   "2026-11-29"
+  ]
+ },
  "otc_change": 13.87,
  "otc_change_pct": 5.03,
  "otc_index": 289.84,
@@ -1534,8 +1541,317 @@
    "2026-11-28",
    "2026-11-29"
   ],
-  "status": "pending",
-  "groups": []
+  "status": "ok",
+  "updated_at": "2026-11-29 17:04",
+  "groups": [
+   {
+    "industry": "晶圓代工",
+    "items": [
+     {
+      "date": "11/29",
+      "summary": "川普將赴鳳凰城主持台積電亞利桑那廠第五階段擴建動土，整體計畫約2,650億美元投資、預計創造逾2.1萬個工作機會，晶片將在美國生產供應NVIDIA與Apple。",
+      "post_url": "https://x.com/BlueJay87476298/status/2126884670684193091",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       },
+       {
+        "name": "Apple",
+        "ticker": "AAPL"
+       }
+      ],
+      "tw_note": "台積電美國擴產持續推進，NVIDIA、Apple為亞利桑那廠主要客戶。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "11/28",
+      "summary": "韓媒報導Google第10代TPU擬導入客製化HBM5，並據報自與聯發科合作的第9代TPU起改用Intel EMIB-T封裝，以確保先進封裝產能、做更大封裝，CoWoS的主導地位受挑戰。",
+      "post_url": "https://x.com/QQ_Timmy/status/2126677850053124592",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Intel",
+        "ticker": "INTC"
+       },
+       {
+        "name": "Alphabet",
+        "ticker": "GOOGL"
+       }
+      ],
+      "tw_note": "查證：多家外媒報導CoWoS吃緊下Google將部分TPU轉向Intel EMIB-T，甚至傳2028年向Intel下單逾300萬顆TPU，對台積電CoWoS份額為潛在分流。",
+      "sentiment": "利空",
+      "is_new": true
+     },
+     {
+      "date": "11/28",
+      "summary": "美光一年漲239%、台積電僅29.5%，兩者都卡產能，差在記憶體缺貨可直接漲價、台積電則須蓋廠買廠（10月底388億買友達中科廠，最快2027年2Q改建）；記憶體缺貨或撐到2027但可能翻回過剩。",
+      "reply_note": "作者留言：美光下一季就能重新定價，台積電溫和定價、靠規模取勝，變現較慢但護城河會累積；客戶給的設計與配額終究只是預測。",
+      "post_url": "https://x.com/Leoskie_L/status/2126617106808815709",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       },
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       }
+      ],
+      "tw_note": "美光與南亞科同屬DRAM、受惠同一波報價；台積電先進製程與封裝產能補得慢、鬆得也慢。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "11/29",
+      "summary": "奇景因車用驅動IC遭砍單，預估第四季營收季減22–26%，但同時指出AI需求延伸到成熟製程，2027年產能更緊、晶圓與封測廠已宣布大幅漲價；聯電產能利用率92%，正把部分產能轉往先進封裝與矽光子。",
+      "post_url": "https://x.com/Leoskie_L/status/2126888884072268095",
+      "tw_stocks": [
+       {
+        "code": "2303",
+        "name": "聯電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Himax",
+        "ticker": "HIMX"
+       }
+      ],
+      "tw_note": "查證：聯電、台積電等成熟製程據報2027年再漲價3–10%；奇景為成熟製程客戶，砍單產能可由AI周邊訂單接手。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "IC設計",
+    "items": [
+     {
+      "date": "11/28",
+      "summary": "韓媒報導Google下一代TPU將搭載512GB客製化HBM5，聯發科被視為第10代TPU的SerDes與HBM base die設計熱門人選，管理層已與客戶團隊共同開發並表現信心。",
+      "post_url": "https://x.com/QQ_Timmy/status/2126677850053124592",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Alphabet",
+        "ticker": "GOOGL"
+       },
+       {
+        "name": "Samsung Electronics",
+        "ticker": "005930.KS"
+       },
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       }
+      ],
+      "tw_note": "查證：外媒多次報導聯發科負責Google TPU部分I/O與後段設計；base die設計權若從三星、海力士轉向晶片設計公司，聯發科受惠。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "銅箔基板/PCB材料",
+    "items": [
+     {
+      "date": "11/29",
+      "summary": "摩根大通指優質CCL供應商池收窄，數家廠商在AI伺服器與交換器專案出現品質問題，份額向台燿移轉、議價力提升；PCB分析師kokycpcb則認為台光電仍是各家首選，南亞彎道超車最多，台燿重心轉往低軌衛星。",
+      "post_url": "https://x.com/QQ_Timmy/status/2126876465056960899",
+      "tw_stocks": [
+       {
+        "code": "6274",
+        "name": "台燿"
+       },
+       {
+        "code": "2383",
+        "name": "台光電"
+       },
+       {
+        "code": "1303",
+        "name": "南亞"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "生益科技",
+        "ticker": "600183.SS"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "生益科技為台光電之外NVIDIA的第二CCL來源，與台系CCL廠直接競爭。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "11/28",
+      "summary": "楠梓電法說指缺料集中在中階TG材料，CCL與玻纖布最缺，玻纖布2027上半年可能還會漲；楠梓電自2Q26起調價5–15%，產能利用率逾90%、訂單看到2027年1Q。",
+      "metrics": [
+       {
+        "label": "3Q26營收",
+        "value": "14.70億，季增29.9%、年增50.9%"
+       },
+       {
+        "label": "毛利率",
+        "value": "3Q26 11.0%，季增14.5個百分點"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2126605714923962770",
+      "tw_stocks": [
+       {
+        "code": "1802",
+        "name": "台玻"
+       },
+       {
+        "code": "6213",
+        "name": "聯茂"
+       }
+      ],
+      "tw_note": "PCB廠證實CCL與玻纖布吃緊、報價續漲，台玻（玻纖布）與聯茂（CCL）同受惠。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "PCB/載板",
+    "items": [
+     {
+      "date": "11/28",
+      "summary": "工商時報轉述南電：GPU、ASIC新世代載板尺寸與層數放大壓縮產出，ABF、BT滿載，第四季AI ASIC載板量產，預期2027年ABF仍缺；2027年出貨增幅據指出僅個位數，但超大尺寸載板單價高出數倍，嘉義新ABF線2028年才投產。",
+      "post_url": "https://x.com/Leoskie_L/status/2126643517636120679",
+      "tw_stocks": [
+       {
+        "code": "8046",
+        "name": "南電"
+       }
+      ],
+      "tw_note": "南電ABF約占營收60–65%，營收成長主要靠ASP提升。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "11/28",
+      "summary": "欣興10月營收連7個月創新高，年增率從3月23%逐月加速到10月68%；楊梅一廠工安事故部分停工但公司稱不影響營運，作者認為營收天花板取決於新產能開出速度。",
+      "metrics": [
+       {
+        "label": "10月營收",
+        "value": "189.86億，月增1.8%、年增67.62%"
+       }
+      ],
+      "post_url": "https://x.com/Leoskie_L/status/2126541595680129280",
+      "tw_stocks": [
+       {
+        "code": "3037",
+        "name": "欣興"
+       }
+      ],
+      "tw_note": "公司說明營收成長來自產能及客戶需求增加。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "記憶體",
+    "items": [
+     {
+      "date": "11/29",
+      "summary": "Counterpoint指企業級SSD占NAND位元出貨48%，NAND分化為北美伺服器搶貨、消費級等降價兩門生意；三星NAND份額兩年從32%降至25%；TrendForce另指中國雲端砍企業級SSD單，NAND合約價2027年2Q起轉跌。",
+      "post_url": "https://x.com/Leoskie_L/status/2126934190646350015",
+      "tw_stocks": [
+       {
+        "code": "8299",
+        "name": "群聯"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Silicon Motion",
+        "ticker": "SIMO"
+       },
+       {
+        "name": "Kioxia",
+        "ticker": "285A.T"
+       },
+       {
+        "name": "Samsung Electronics",
+        "ticker": "005930.KS"
+       }
+      ],
+      "tw_note": "作者推論群聯、慧榮的企業級SSD控制器較靠近北美強勁需求端；消費級模組廠明年下半年面臨價格阻力。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "AI伺服器ODM",
+    "items": [
+     {
+      "date": "11/29",
+      "summary": "摩根大通指NVIDIA F4Q指引遠超預期，Vera Rubin首個完整季貢獻約200億美元、為史上最快爬坡，FY28營收成長上修至約75%；但董事會確認黃仁勳不復職、SEC與DoJ調查未解，股價短期恐高度波動。",
+      "metrics": [
+       {
+        "label": "目標價",
+        "value": "230美元（JPM 由215調升）"
+       },
+       {
+        "label": "毛利率",
+        "value": "F4Q 71–72%為低谷，FY28 72–73%"
+       }
+      ],
+      "post_url": "https://x.com/BlueJay87476298/status/2126883958462030072",
+      "tw_stocks": [
+       {
+        "code": "2317",
+        "name": "鴻海"
+       },
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "鴻海為NVIDIA AI伺服器機櫃主要組裝廠、台積電為晶片代工，Vera Rubin加速爬坡直接帶動出貨。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   }
+  ]
  },
  "sector_flows": {
   "last_week": [
@@ -2047,51 +2363,51 @@
  },
  "today_focus": [
   {
+   "source": "鉅亨網",
    "tag": "美股",
    "text": "AI股強彈，美股感恩節週道瓊漲5.46%、標普漲5.6%、那指漲6.68%，標普創2025年4月來最佳單週；美光漲7.6%、台積電ADR漲3.21%，但交易員幾乎押注Fed 12月升息。",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674256"
   },
   {
+   "source": "鉅亨網",
    "tag": "美股",
    "text": "輝達GTC 11/30–12/3首度移師華盛頓，黃仁勳主題演講改由副總裁接手；他12/1接受眾院三委員會閉門問詢、12/3出席參院銀行委員會出口管制聽證，SEC與司法部也在調查。",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674394"
   },
   {
+   "source": "鉅亨網",
    "tag": "國際",
    "text": "荷姆茲海峽危機升溫：美軍封鎖以來已攔截158艘船、6度動武，伊朗再襲油輪，美伊和談僵局，業界認為恢復正常通航已是「最不可能情境」，能源運輸恐長期受擾。",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674588"
   },
   {
+   "source": "鉅亨網",
    "tag": "國際",
    "text": "九合一選舉民進黨掌握縣市數翻倍、國民黨守住台北但失台中；國台辦重申統一立場，陸委會籲尊重台灣人民選擇，焦點轉向2028總統大選，兩岸緊張料持續。",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674743"
   },
   {
+   "source": "鉅亨網",
    "tag": "台股",
    "text": "美銀重申台積電買進、目標價3260元：台積電擬投資226億美元於德州新建2奈米以下晶圓園區，2028年動工、2031年投產；台積電累計在美承諾投資2650億美元。",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6673758"
   },
   {
+   "source": "鉅亨網",
    "tag": "總經",
    "text": "主計總處上修今年台灣GDP至13.28%、創48年新高，第4季高達10.42%，明年6.51%；第4季商品出口預估2771億美元、年增47.88%，AI與記憶體、載板缺貨漲價帶動。",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6673977"
   },
   {
+   "source": "鉅亨網",
    "tag": "台股",
    "text": "瑞銀評估美國AI晶片出口新規衝擊有限，東南亞資料中心僅占全球AI GPU算力5–10%；維持台積電、日月光投控、聯發科、台達電、鴻海、緯穎買進，緯創、和碩曝險較高。",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674396"
   },
   {
+   "source": "鉅亨網",
    "tag": "國際",
    "text": "ING示警美國貿易保護主義難逆轉：美方擬依301條款對中國、歐盟、日韓、墨西哥、印度等16個貿易夥伴的產能過剩課新關稅，涵蓋半導體、鋼鐵、汽車等，9月有效關稅率6.8%。",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6674590"
   }
  ],
@@ -4408,12 +4724,5 @@
    "date": "12/21",
    "event": "富時FTSE全球指數(GEIS)12月季度調整生效（依FTSE慣例12/21生效，即12/18收盤），正式日期未確認"
   }
- ],
- "news_update": {
-  "date": "2026-11-29",
-  "window": [
-   "2026-11-26",
-   "2026-11-29"
-  ]
- }
+ ]
 }
