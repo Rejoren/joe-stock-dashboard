@@ -110,8 +110,485 @@
    "2026-12-02",
    "2026-12-03"
   ],
-  "status": "pending",
-  "groups": []
+  "status": "ok",
+  "updated_at": "2026-12-03 19:15",
+  "groups": [
+   {
+    "industry": "晶圓代工",
+    "items": [
+     {
+      "date": "12/03",
+      "summary": "台積電在UBS研討會表示雲端AI需求仍超出擴產速度，產能建置刻意略低於客戶需求；維持2024–2029年營收CAGR約25%指引。CoWoS將由5.5倍光罩推進至2027年9倍、2028年14倍，並開發CoPoS；德州擴產評估與Terafab無關，任何用其技術的廠須由台積電營運。",
+      "post_url": "https://x.com/QQ_Timmy/status/2128420565082087576",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Intel",
+        "ticker": "INTC"
+       }
+      ],
+      "tw_note": "管理層稱Intel 18A約當台積電N3、EMIB-T需仰賴基板廠，凸顯台積電先進製程與CoWoS領先。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "IC設計",
+    "items": [
+     {
+      "date": "12/03",
+      "summary": "摩根士丹利將2027年Trainium3供給預估由238萬顆下修至200萬顆（約-16%），主因客製AI晶片搶台積電3nm產能；但預估世芯2027年協助生產67萬顆，約為2026年33萬顆的兩倍，與既有營收模型一致。",
+      "post_url": "https://x.com/QQ_Timmy/status/2128327937464336739",
+      "tw_stocks": [
+       {
+        "code": "3661",
+        "name": "世芯-KY"
+       },
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Amazon",
+        "ticker": "AMZN"
+       }
+      ],
+      "tw_note": "世芯為AWS Trainium3的ASIC設計夥伴、台積電3nm代工；總量下修但世芯分配量倍增，大摩稱不影響其世芯與台積電模型。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/03",
+      "summary": "Ayar Labs與聯發科在台積電COUPE平台完成光學引擎產品組合設計定案（tape-out），涵蓋三代OCI-MSA規格、支援NPO與CPO；聯發科負責SerDes與ASIC設計，下一步為首批矽晶片客戶評估。",
+      "post_url": "https://x.com/QQ_Timmy/status/2128291647775732130",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       },
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "tw_note": "Ayar Labs為未上市矽光子廠；合作讓聯發科ASIC可搭配光學介面，擴大資料中心業務，並採台積電COUPE製程。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/02",
+      "summary": "花旗將世芯本益比由35倍降至27倍（總經與AI政策不確定），但同時上修2027、2028年獲利14%、13%；花旗與大摩2027年營收估約1,564億與1,550億。分歧在2028：花旗估營收約1,986億、毛利率21.5%，大摩估約3,286億、毛利率14.3%。",
+      "post_url": "https://x.com/Leoskie_L/status/2127976052861636848",
+      "tw_stocks": [
+       {
+        "code": "3661",
+        "name": "世芯-KY"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Citigroup",
+        "ticker": "C"
+       },
+       {
+        "name": "Morgan Stanley",
+        "ticker": "MS"
+       }
+      ],
+      "tw_note": "作者認為限制世芯2028年成長的可能是晶圓預付與營運資金，而非ASIC需求，宜觀察存貨與營業現金流。",
+      "sentiment": "中性"
+     }
+    ]
+   },
+   {
+    "industry": "記憶體",
+    "items": [
+     {
+      "date": "12/03",
+      "summary": "高盛將Micron由中立調升至買進、Seagate降至中立，認為AI伺服器需求可讓DRAM供需在2027年全年維持偏緊、獲利持續成長，但強度低於2026；主要風險為大規模擴產與2028年需求。",
+      "post_url": "https://x.com/QQ_Timmy/status/2128432419611300162",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       },
+       {
+        "name": "SanDisk",
+        "ticker": "SNDK"
+       },
+       {
+        "name": "Seagate",
+        "ticker": "STX"
+       }
+      ],
+      "tw_note": "南亞科為DRAM廠，與Micron同受惠DRAM供需偏緊與報價走揚。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/02",
+      "summary": "美光在UBS大會表示2027、2028年供給會比2026年更緊，4Q26價格延續強勁；已簽26份以上多為五年期的策略客戶協議（含take-or-pay、保證金與承諾合計320億美元），價格下限對應的利潤率已高於過去週期高峰；2027–28年位元供給成長僅20%出頭。",
+      "post_url": "https://x.com/QQ_Timmy/status/2128116812093231443",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       }
+      ],
+      "tw_note": "美光為全球三大DRAM廠，供給吃緊與長約定價延續，有利同業南亞科的報價與議價。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/03",
+      "metrics": [
+       {
+        "label": "3Q26營收",
+        "value": "南亞科季增59.9%（TrendForce DRAM排名）"
+       }
+      ],
+      "summary": "TrendForce統計3Q26全球DRAM營收季增24.5%，三星+19.4%、海力士+43.4%、美光+10.4%，台廠南亞科+59.9%、華邦電+48.9%、力積電+74.2%；三大廠轉向先進製程留下成熟製程缺口由台廠補上，4Q一般型合約價預估再漲10–15%。",
+      "post_url": "https://x.com/Leoskie_L/status/2128429052771938371",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Samsung Electronics",
+        "ticker": "005930.KS"
+       },
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       },
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       }
+      ],
+      "tw_note": "南亞科營收成長跑贏三大廠，但基期小（約41.8億美元），後續看三大廠新產能何時補平缺口。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "PCB/載板",
+    "items": [
+     {
+      "date": "12/02",
+      "summary": "Intel在UBS研討會預估2027年伺服器出貨TAM成長30%，但上半年供應吃緊，下半年隨奧勒岡Intel 3產能恢復與基板供應改善才轉好；Intel正協助基板供應商出資擴產，並要求自家客戶共同參與。",
+      "post_url": "https://x.com/QQ_Timmy/status/2128109826836476269",
+      "tw_stocks": [
+       {
+        "code": "3037",
+        "name": "欣興"
+       },
+       {
+        "code": "3189",
+        "name": "景碩"
+       },
+       {
+        "code": "8046",
+        "name": "南電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Intel",
+        "ticker": "INTC"
+       }
+      ],
+      "tw_note": "查證：欣興為Intel EMIB載板夥伴之一，景碩、南電為ABF載板供應商；Intel先前稱4家台廠要求預付以確保產能，載板吃緊有利議價。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/03",
+      "summary": "輝達財務長Kress在UBS稱Vera Rubin世代多家供應商幾乎每季漲價，輝達吸收部分後轉嫁客戶；約3,900億美元採購承諾多落在1–2年內，但載板可簽到五年以上。欣興為輝達擴的產線2027年第2季起開出、2028年中滿產；景碩專供輝達產能將擴至3.5倍以上、2028年第3季到位。",
+      "post_url": "https://x.com/Leoskie_L/status/2128338441473609785",
+      "tw_stocks": [
+       {
+        "code": "3037",
+        "name": "欣興"
+       },
+       {
+        "code": "3189",
+        "name": "景碩"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "輝達以長約鎖定載板產能，顯示議價權在有產線的欣興、景碩；作者提醒擴產時程不代表訂單已排滿。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "銅箔基板/PCB材料",
+    "items": [
+     {
+      "date": "12/02",
+      "summary": "摩根士丹利估計NVIDIA為SpaceX打造的軌道版Vera Rubin系統可能採84層中板，單片售價5,000美元以上，約為地面版NVL72 Bianca板估值1,100美元的4.5倍；中板將採M10等級CCL，台光電為SpaceX衛星與Kessel機櫃供應M8／M10 CCL。",
+      "post_url": "https://x.com/QQ_Timmy/status/2128156773031068011",
+      "tw_stocks": [
+       {
+        "code": "2383",
+        "name": "台光電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       },
+       {
+        "name": "SpaceX",
+        "ticker": "SPCX"
+       },
+       {
+        "name": "TTM Technologies",
+        "ticker": "TTMI"
+       }
+      ],
+      "tw_note": "中板以無線纜設計取代NVLink線纜匣、層數與單價大增，高階M10 CCL用量提升，台光電直接受惠。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/02",
+      "summary": "業界人士評比M10 CCL進度：台光電、聯茂與南亞新材已進入後期階段，台光電兼顧穩定度與產能被視為首選。",
+      "post_url": "https://x.com/QQ_Timmy/status/2127795139263541568",
+      "tw_stocks": [
+       {
+        "code": "2383",
+        "name": "台光電"
+       },
+       {
+        "code": "6213",
+        "name": "聯茂"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "南亞新材",
+        "ticker": "688519.SS"
+       }
+      ],
+      "tw_note": "M10為下一代AI伺服器高階CCL，台光電、聯茂進度領先。",
+      "sentiment": "利多"
+     },
+     {
+      "date": "12/02",
+      "summary": "同一則評比中，業界人士指台燿不在NVIDIA合格供應商名單（AVL），無論市場傳聞如何都難以進入AI運算資料中心核心部署。",
+      "post_url": "https://x.com/QQ_Timmy/status/2127795139263541568",
+      "tw_stocks": [
+       {
+        "code": "6274",
+        "name": "台燿"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "屬社群分析師說法，非公司證實；對台燿AI高階CCL題材不利。",
+      "sentiment": "利空"
+     }
+    ]
+   },
+   {
+    "industry": "散熱",
+    "items": [
+     {
+      "date": "12/02",
+      "metrics": [
+       {
+        "label": "10月營收",
+        "value": "15.1億，公司看好11、12月"
+       },
+       {
+        "label": "毛利率",
+        "value": "3Q26 28%，2Q26為26%"
+       },
+       {
+        "label": "液冷散熱",
+        "value": "前三季占營收略高於燃料電池，年增逾一倍"
+       }
+      ],
+      "summary": "高力法人論壇：前三季營收94.71億元、年增120.88%，EPS 14.39元創新高；約八成營收來自燃料電池Hot Box與液冷散熱，兩者皆年增一倍以上。燃料電池產能已滿載、橋頭新廠2027年第3季完成，散熱新購廠房約為現有兩倍，預期第四季營收較第三季成長。",
+      "post_url": "https://x.com/QQ_Timmy/status/2128157116213117270",
+      "tw_stocks": [
+       {
+        "code": "8996",
+        "name": "高力"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Bloom Energy",
+        "ticker": "BE"
+       }
+      ],
+      "tw_note": "高力為Bloom Energy SOFC關鍵模組Hot Box供應商，AI資料中心用電需求帶動燃料電池與浸沒式液冷雙成長。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "半導體封測",
+    "items": [
+     {
+      "date": "12/02",
+      "summary": "NVIDIA與矽品計畫光引擎產能明年中擴至現在的15倍、2028年第4季再翻倍（約30倍）；韓美半導體明年推出CPO用Optics TC Bonder。作者認為CPO真正瓶頸在後段產能與接合設備，日月光旗下矽品與台積電COUPE皆在此鏈上，但設備是否到位仍待觀察。",
+      "post_url": "https://x.com/Leoskie_L/status/2128051561331130400",
+      "tw_stocks": [
+       {
+        "code": "3711",
+        "name": "日月光投控"
+       },
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       },
+       {
+        "name": "Hanmi Semiconductor",
+        "ticker": "042700.KS"
+       }
+      ],
+      "tw_note": "矽品為日月光投控子公司，負責輝達光引擎封裝；擴產倍數高但良率與設備交期仍是變數。",
+      "sentiment": "中性"
+     }
+    ]
+   },
+   {
+    "industry": "CPO/光通訊",
+    "items": [
+     {
+      "date": "12/02",
+      "summary": "Marvell法說將2028財年營收預期由約200億美元上調至逾220億美元；scale-out互連營收2027、2028財年約各翻倍，scale-up光學到2028財年底年化逾10億美元，800G仍強、1.6T放量，雷射、光偵測器、光引擎需求全面增加，產能依然非常吃緊。",
+      "post_url": "https://x.com/QQ_Timmy/status/2128144958943306088",
+      "tw_stocks": [
+       {
+        "code": "3081",
+        "name": "聯亞"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Marvell",
+        "ticker": "MRVL"
+       },
+       {
+        "name": "Lumentum",
+        "ticker": "LITE"
+       },
+       {
+        "name": "Coherent",
+        "ticker": "COHR"
+       }
+      ],
+      "tw_note": "查證：聯亞為InP磊晶與CW雷射供應商，法人指Coherent為其主要磊晶客戶；光通訊雷射需求全面擴大直接帶動上游磊晶。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "網通設備",
+    "items": [
+     {
+      "date": "12/02",
+      "summary": "同一場Marvell法說：主要客戶scale-up網路明確轉向乙太網路，Marvell預期2027年起有乙太網路scale-up交換晶片營收，scale-out交換業務2027、2028財年皆翻倍以上；作者認為市場擴大可讓Broadcom、Arista等同受惠。",
+      "post_url": "https://x.com/QQ_Timmy/status/2128144958943306088",
+      "tw_stocks": [
+       {
+        "code": "2345",
+        "name": "智邦"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Marvell",
+        "ticker": "MRVL"
+       },
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       },
+       {
+        "name": "Arista",
+        "ticker": "ANET"
+       }
+      ],
+      "tw_note": "智邦為雲端大廠白牌乙太網路交換器主要供應商，scale-up轉乙太網路擴大交換器市場；文中也提醒白牌設備會分食Arista份額。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "化合物半導體",
+    "items": [
+     {
+      "date": "12/02",
+      "metrics": [
+       {
+        "label": "10月營收",
+        "value": "20.56億，月增1.3%、年增32%"
+       }
+      ],
+      "summary": "穩懋10月營收連續第九個月月增，但距2021年11月單月高點23.82億仍差約一成四；年增32%部分來自低基期（2025全年166.39億，比2021年少三成六）。作者推算若維持月增1.3%，需近一年才回到前高。",
+      "post_url": "https://x.com/Leoskie_L/status/2127960955183116522",
+      "tw_stocks": [
+       {
+        "code": "3105",
+        "name": "穩懋"
+       }
+      ],
+      "tw_note": "屬作者依公開月營收的推算，非公司說法；營收持續爬坡但尚未回到高峰。",
+      "sentiment": "中性"
+     }
+    ]
+   }
+  ]
  },
  "top50_sectors": [
   {
