@@ -136,8 +136,485 @@
    "2026-12-05",
    "2026-12-06"
   ],
-  "status": "pending",
-  "groups": []
+  "status": "ok",
+  "updated_at": "2026-12-06 20:08",
+  "groups": [
+   {
+    "industry": "記憶體",
+    "items": [
+     {
+      "date": "12/06",
+      "summary": "外資記憶體產業報告：DRAM市場2026–2028年預估6,870億、1.18兆、1.54兆美元，位元供給每年都略低於需求；4Q26 DRAM混合均價預估季增7%，伺服器DDR5 64GB合約價由1Q26的829美元升至4Q26的1,707美元。大規模潔淨室擴建要到2028年才就緒，目前沒有砍單跡象，報告認為現在喊週期見頂還太早。",
+      "metrics": [
+       {
+        "label": "DRAM均價",
+        "value": "4Q26季增7%，2026年年增226%"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2129533908362707333",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       },
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       }
+      ],
+      "tw_note": "南亞科以標準型DRAM為主，HBM排擠產能、伺服器與手機DRAM合約價上漲直接推升其報價",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/06",
+      "summary": "Bernstein：4Q26一般型DRAM合約價季增9.2%（PC季增14%、伺服器13%），但伺服器DDR5現貨價11月月減21%；NAND晶圓合約價11月月減4–8%，首度鬆動。中國雲端業者削減需求壓低現貨價，美國雲端需求仍可撐住合約價，整體仍看好記憶體族群但提醒需謹慎。",
+      "metrics": [
+       {
+        "label": "DRAM合約價",
+        "value": "4Q26季增9.2%"
+       },
+       {
+        "label": "NAND晶圓合約價",
+        "value": "11月月減4–8%"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2129434540586488114",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       },
+       {
+        "name": "SanDisk",
+        "ticker": "SNDK"
+       }
+      ],
+      "tw_note": "南亞科賣標準型DRAM，合約價仍漲但現貨轉弱，報價動能可能放緩",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/05",
+      "summary": "野村調降三星、SK海力士目標價，高盛也調降美光目標價，但評等都維持買進，並認為缺貨撐到2027年。野村把美國監管納入，估記憶體需求2027年減3%、2028年減7.5%；作者認為週期未結束，NAND先降溫、DRAM仍熱。",
+      "metrics": [
+       {
+        "label": "目標價",
+        "value": "海力士470萬→380萬韓元（野村調降）"
+       },
+       {
+        "label": "目標價",
+        "value": "三星67萬→59萬韓元（野村調降）"
+       },
+       {
+        "label": "目標價",
+        "value": "美光1,250→1,100美元（高盛調降）"
+       }
+      ],
+      "post_url": "https://x.com/Leoskie_L/status/2129131162693955969",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Samsung Electronics",
+        "ticker": "005930.KS"
+       },
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       },
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       }
+      ],
+      "tw_note": "作者點名南亞科為DRAM代表，國際同業目標價下修但仍看缺貨，DRAM報價方向未轉",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "晶圓代工",
+    "items": [
+     {
+      "date": "12/05",
+      "summary": "魏哲家在亞利桑那廠動土典禮表示「已沒有更多晶圓可以分給客戶」，並當場點名ASML、應材、Lam Research交機不足，要客戶去找設備商；台積電持續擴產但設備交期跟不上。",
+      "post_url": "https://x.com/Leoskie_L/status/2129100962216484938",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "ASML",
+        "ticker": "ASML"
+       },
+       {
+        "name": "Applied Materials",
+        "ticker": "AMAT"
+       },
+       {
+        "name": "Lam Research",
+        "ticker": "LRCX"
+       }
+      ],
+      "tw_note": "台積電產能供不應求、瓶頸在設備交期，有利議價；三家設備商是台積電擴產的上游供應商",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/06",
+      "summary": "摩根大通評MATCH法案：贏家是美國半導體與雲端巨頭，輸家是亞洲代工與封測廠（關稅成本上升、訂單轉移、毛利承壓），建議亞洲供應鏈短期降低配置、等政策明朗；未來6–12個月政策風險是半導體投資最大變數。",
+      "post_url": "https://x.com/BlueJay87476298/status/2129473008641479079",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       },
+       {
+        "name": "ASML",
+        "ticker": "ASML"
+       }
+      ],
+      "tw_note": "台積電屬報告所列亞洲代工輸家，政策與關稅成本是短期壓力",
+      "sentiment": "利空",
+      "is_new": true
+     },
+     {
+      "date": "12/06",
+      "summary": "聯發科與Ayar Labs宣布三組光引擎在台積電COUPE平台完成tape-out，但距第一顆客戶評估矽片仍差一步，送樣、客戶與量產時程都未公布；TrendForce估CPO+NPO市場2030年超過390億美元。作者認為CPO故事講得太快，良率與InP雷射供給仍是關卡。",
+      "post_url": "https://x.com/Leoskie_L/status/2129516209519403335",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "tw_note": "COUPE為台積電矽光子封裝平台，此次是設計定稿，尚無營收貢獻",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/06",
+      "summary": "亞馬遜推出Trainium3SR（加SRAM做推論），並表示Trainium4算力為Trainium3的10倍、頻寬5倍、容量2倍，2027下半年推出，將配HBM4/HBM4E並與三星、SK海力士洽談。Annapurna共同創辦人稱AWS是台積電前五大客戶。",
+      "post_url": "https://x.com/Leoskie_L/status/2129496063275151710",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Amazon",
+        "ticker": "AMZN"
+       },
+       {
+        "name": "Samsung Electronics",
+        "ticker": "005930.KS"
+       },
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       }
+      ],
+      "tw_note": "AWS為台積電前五大客戶，Trainium世代升級持續帶動先進製程投片",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "半導體封測",
+    "items": [
+     {
+      "date": "12/06",
+      "summary": "摩根大通評MATCH法案：台灣、韓國、馬來西亞封測廠面臨關稅成本上升與訂單轉移，毛利率承壓，建議亞洲供應鏈短期降低配置、等政策明朗。",
+      "post_url": "https://x.com/BlueJay87476298/status/2129473008641479079",
+      "tw_stocks": [
+       {
+        "code": "3711",
+        "name": "日月光投控"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "日月光投控為報告所指台灣封測廠，政策風險壓抑短期評價",
+      "sentiment": "利空",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "IC設計",
+    "items": [
+     {
+      "date": "12/06",
+      "summary": "亞馬遜計畫自2027年底起把Trainium部署到客戶自有資料中心，模式類似Google對外銷售TPU；財報狗認為目的在分攤資本支出，預期買家為與單一模型公司綁定的新雲端業者，且不會排擠AWS既有客戶。",
+      "post_url": "https://x.com/QQ_Timmy/status/2129434017007329366",
+      "tw_stocks": [
+       {
+        "code": "3661",
+        "name": "世芯-KY"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Amazon",
+        "ticker": "AMZN"
+       },
+       {
+        "name": "Alphabet",
+        "ticker": "GOOGL"
+       }
+      ],
+      "tw_note": "世芯為Trainium設計服務夥伴且獲亞馬遜入股，Trainium對外銷售擴大出貨規模",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/06",
+      "summary": "亞馬遜推出Trainium3SR，Trainium4算力為Trainium3的10倍、頻寬5倍，2027下半年推出並將搭配HBM4/HBM4E；作者認為SRAM只是補速度，HBM仍不可少。",
+      "post_url": "https://x.com/Leoskie_L/status/2129496063275151710",
+      "tw_stocks": [
+       {
+        "code": "3661",
+        "name": "世芯-KY"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Amazon",
+        "ticker": "AMZN"
+       }
+      ],
+      "tw_note": "世芯為Trainium3設計服務夥伴（產業報導，AWS未正式證實Trainium4分工），新世代進度超前有利後續案量",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/06",
+      "summary": "聯發科與Ayar Labs的三組光引擎在台積電COUPE平台完成tape-out，屬設計定稿送廠，客戶試用矽片、送樣與量產時程都未公布；作者提醒CPO量產仍受良率、維修性與雷射供給限制。",
+      "post_url": "https://x.com/Leoskie_L/status/2129516209519403335",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       }
+      ],
+      "tw_note": "聯發科卡位CPO光引擎，但短期尚無營收",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "伺服器電源",
+    "items": [
+     {
+      "date": "12/05",
+      "summary": "摩根大通上修2028年資料中心電力裝機至303GW，但下修HVDC採行率（Vera Rubin世代剩10–15%，原估40%）。伺服器PSU市場年複合成長約83%、2028年約530億美元，PSU每瓦價值由0.10–0.15美元升向0.15–0.20美元，台達電是明確領導者並列受惠名單。",
+      "metrics": [
+       {
+        "label": "PSU市場",
+        "value": "2028年約530億美元，CAGR約83%"
+       }
+      ],
+      "post_url": "https://x.com/BlueJay87476298/status/2129023659457323387",
+      "tw_stocks": [
+       {
+        "code": "2308",
+        "name": "台達電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "GE Vernova",
+        "ticker": "GEV"
+       },
+       {
+        "name": "Vertiv",
+        "ticker": "VRT"
+       }
+      ],
+      "tw_note": "報告直接點名台達電為PSU龍頭與電力受惠股",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/06",
+      "summary": "摩根士丹利電力報告：美國2026–2029年資料中心潛在電力缺口約80GW，約20GW可能外溢到亞洲；但新出口管制使東南亞資料中心產能預估下修15%，報告轉向看好發電與電網業者，而非設備供應商。",
+      "post_url": "https://x.com/QQ_Timmy/status/2129533535610617858",
+      "tw_stocks": [
+       {
+        "code": "2308",
+        "name": "台達電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Bloom Energy",
+        "ticker": "BE"
+       }
+      ],
+      "tw_note": "台達電屬電力設備供應商，長期缺電需求仍在，但報告偏好電力業者且下修東南亞需求",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/06",
+      "summary": "彭博引述消息，三星電子正洽談以約150億美元現金收購美國機房散熱廠Modexus（原Modine），最快下週宣布但仍可能延後或破局；作者推論台達電的機櫃電源與散熱業務與其處於同一市場。",
+      "post_url": "https://x.com/Leoskie_L/status/2129372751731290617",
+      "tw_stocks": [
+       {
+        "code": "2308",
+        "name": "台達電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Samsung Electronics",
+        "ticker": "005930.KS"
+       }
+      ],
+      "tw_note": "三星若跨入機房散熱，將與台達電的CDU與機櫃方案競爭，但也顯示散熱產能稀缺",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "散熱",
+    "items": [
+     {
+      "date": "12/05",
+      "summary": "摩根大通：液冷市場年複合成長約128%、2028年約325億美元；主要ASIC將在4Q26–2027年採用雙面水冷板，Rubin Ultra單顆GPU散熱片價值較原設計高6倍以上，散熱受惠股點名奇鋐、健策。",
+      "metrics": [
+       {
+        "label": "液冷市場",
+        "value": "2028年約325億美元，CAGR約128%"
+       }
+      ],
+      "post_url": "https://x.com/BlueJay87476298/status/2129023659457323387",
+      "tw_stocks": [
+       {
+        "code": "3017",
+        "name": "奇鋐"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "nVent",
+        "ticker": "NVT"
+       }
+      ],
+      "tw_note": "報告直接點名奇鋐為液冷受惠股，nVent為同屬液冷的美系廠",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/06",
+      "summary": "摩根士丹利估美國資料中心電力缺口中，Bloom Energy燃料電池潛在可供應約10GW；但報告下修東南亞資料中心用電預估，並偏好發電業者而非設備供應商。",
+      "post_url": "https://x.com/QQ_Timmy/status/2129533535610617858",
+      "tw_stocks": [
+       {
+        "code": "8996",
+        "name": "高力"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Bloom Energy",
+        "ticker": "BE"
+       }
+      ],
+      "tw_note": "交叉比對：高力供應Bloom Energy燃料電池Hot Box等熱管理元件，Bloom的10GW潛在供應與高力燃電業務相關",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/06",
+      "summary": "三星電子傳洽談以約150億美元全現金收購機房散熱廠Modexus，若成交將是三星史上最大併購，但仍在洽談、可能延後或破局；作者推論奇鋐的冷板與CDU業務與其同一市場。",
+      "post_url": "https://x.com/Leoskie_L/status/2129372751731290617",
+      "tw_stocks": [
+       {
+        "code": "3017",
+        "name": "奇鋐"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Samsung Electronics",
+        "ticker": "005930.KS"
+       }
+      ],
+      "tw_note": "三星收購散熱廠凸顯液冷產能稀缺，但也可能成為奇鋐的新競爭者",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "CPO/光通訊",
+    "items": [
+     {
+      "date": "12/06",
+      "summary": "DIGITIMES分析師指出2027年光模組出貨的主要限制是雷射，EML缺口超過30%、新產線約需3年，2029年前難明顯緩解；Coherent磷化銦雷射產能一年翻倍，但2027年訂單幾乎訂光、客戶已在訂2028年。作者點名聯亞。",
+      "metrics": [
+       {
+        "label": "EML雷射缺口",
+        "value": "逾30%，2029年前難緩解"
+       }
+      ],
+      "post_url": "https://x.com/Leoskie_L/status/2129455801496416700",
+      "tw_stocks": [
+       {
+        "code": "3081",
+        "name": "聯亞"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Coherent",
+        "ticker": "COHR"
+       }
+      ],
+      "tw_note": "聯亞為磷化銦雷射磊晶廠，上游雷射缺貨有利出貨與議價；Coherent為同類雷射龍頭",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   }
+  ]
  },
  "top50_sectors": [
   {
