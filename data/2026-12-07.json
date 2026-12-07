@@ -140,8 +140,458 @@
    "2026-12-06",
    "2026-12-07"
   ],
-  "status": "pending",
-  "groups": []
+  "status": "ok",
+  "updated_at": "2026-12-07 19:19",
+  "groups": [
+   {
+    "industry": "晶圓代工",
+    "items": [
+     {
+      "date": "12/07",
+      "summary": "美系券商重申台積電正向：亞利桑那 Fab 5 動土、鳳凰城南廠區啟用，美國總投資已達2,650億美元，長期全球 N2 以下產能約30%在美國；預期 N2 系列產能2027年翻倍至每月15–16萬片。",
+      "post_url": "https://x.com/QQ_Timmy/status/2129730506866700574",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "tw_note": "台積電本身的券商評等與 N2 產能預估。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/06",
+      "summary": "FT：NVIDIA 約占台積電營收19%、SK 海力士約五分之一，黃仁勳風波凸顯單一客戶風險；台積電因先進封裝技術獨占、受影響較小，較大風險在 AI 基礎建設支出放緩。",
+      "post_url": "https://x.com/QQ_Timmy/status/2129526652116095117",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       },
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       }
+      ],
+      "tw_note": "NVIDIA 為台積電最大客戶；客製化 ASIC 興起有助台積電分散客戶，但 AI 資本支出放緩是共同風險。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/06",
+      "summary": "JPM 評 MATCH 法案：贏家是美國半導體與雲端巨頭、歐日設備廠，輸家是亞洲代工與封裝廠（關稅成本上升、訂單轉移、毛利承壓）；建議亞洲供應鏈短期降配，政策風險是未來6–12個月最大變數。",
+      "post_url": "https://x.com/BlueJay87476298/status/2129473008641479079",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       },
+       {
+        "name": "ASML",
+        "ticker": "ASML"
+       }
+      ],
+      "tw_note": "台灣晶圓代工被 JPM 列為法案輸家，短期建議降配。",
+      "sentiment": "利空"
+     }
+    ]
+   },
+   {
+    "industry": "半導體封測",
+    "items": [
+     {
+      "date": "12/06",
+      "summary": "JPM 評 MATCH 法案：台灣、韓國、馬來西亞封測廠面臨關稅成本上升與訂單轉移，毛利率承壓；亞洲供應鏈短期降配置，等待政策明朗。",
+      "post_url": "https://x.com/BlueJay87476298/status/2129473008641479079",
+      "tw_stocks": [
+       {
+        "code": "3711",
+        "name": "日月光投控"
+       }
+      ],
+      "tw_note": "日月光投控屬報告點名的台灣封測輸家族群。",
+      "sentiment": "利空"
+     }
+    ]
+   },
+   {
+    "industry": "IC設計",
+    "items": [
+     {
+      "date": "12/07",
+      "summary": "高盛：世芯3奈米 ASIC 加速器2027年加速出貨，並以新商業模式與一家美國雲端業者合作，預計2027年起成為第二大客戶；2026–28年淨利預估高於彭博共識8%/13%/14%。",
+      "metrics": [
+       {
+        "label": "營收預估",
+        "value": "2026–28年812.98億／1,245.95億／1,927.73億"
+       },
+       {
+        "label": "毛利率",
+        "value": "2025年26.4%→2028年19.6%（交鑰匙占比升）"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2129619370905420214",
+      "tw_stocks": [
+       {
+        "code": "3661",
+        "name": "世芯-KY"
+       }
+      ],
+      "tw_note": "世芯本身的券商預估上修。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/07",
+      "summary": "高盛：創意受惠客戶自研 CPU 放量、雲端新 ASIC 專案與3/2奈米、A16 遷移，營收三年近翻十倍，2028年 EPS 預估317.68元；美系券商同步重申正向，3奈米以下占營收54%。",
+      "metrics": [
+       {
+        "label": "營收預估",
+        "value": "2026–28年630.52億／1,682.35億／3,272.41億"
+       },
+       {
+        "label": "毛利率",
+        "value": "24.8%→2028年18.8%"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2129619034341785799",
+      "tw_stocks": [
+       {
+        "code": "3443",
+        "name": "創意"
+       },
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "tw_note": "創意先進封裝平台整合台積電 3DFabric（CoWoS／InFO／SoIC）。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/07",
+      "summary": "野村考量 EMIB-T 執行風險，將聯發科2028年 TPU v9 出貨假設由300萬顆砍至150萬顆、v8t 由0上修至200萬顆備援，2028年 ASIC 營收假設由360億降至285億美元，2028年 EPS 下修18.7%至253.37元；2026–27年預估小幅上修。",
+      "metrics": [
+       {
+        "label": "4Q26營收",
+        "value": "預估2,299億，季增36.8%、年增53.1%"
+       },
+       {
+        "label": "毛利率",
+        "value": "2026年46.0%→2028年44.0%"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2129613016480244020",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Alphabet",
+        "ticker": "GOOGL"
+       }
+      ],
+      "tw_note": "聯發科為 Google TPU 的 ASIC 合作夥伴，TPU 出貨假設直接影響其 ASIC 營收。",
+      "sentiment": "利空",
+      "is_new": true
+     },
+     {
+      "date": "12/07",
+      "summary": "聯發科美國專利申請：載板內埋 Intel Co-EMIB 矽橋、上方放台積電 CoWoS-L 中介層，把 HBM 移到載板以降低成本；工商時報引供應鏈稱 Google 也找台積電做「類 EMIB」，聯發科第二代 AI ASIC 預計2028年首季量產（未證實）。",
+      "post_url": "https://x.com/Leoskie_L/status/2129742696931905567",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       },
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Intel",
+        "ticker": "INTC"
+       },
+       {
+        "name": "Alphabet",
+        "ticker": "GOOGL"
+       }
+      ],
+      "tw_note": "專利僅為申請案、非量產公告；作者認為重點是載板翹曲與接合良率的瓶頸換位。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/06",
+      "summary": "Amazon 計畫自2027年底起將 Trainium 部署到客戶自有資料中心，類似 Google 對外銷售 TPU，以分攤資本支出；預期買家為綁定單一模型公司的新雲端業者。",
+      "post_url": "https://x.com/QQ_Timmy/status/2129434017007329366",
+      "tw_stocks": [
+       {
+        "code": "3661",
+        "name": "世芯-KY"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Amazon",
+        "ticker": "AMZN"
+       }
+      ],
+      "tw_note": "交叉比對：TrendForce 等報導世芯為 AWS Trainium3 的設計服務夥伴（與 Marvell 分工），Trainium 外銷擴大出貨量對世芯有利。",
+      "sentiment": "利多"
+     }
+    ]
+   },
+   {
+    "industry": "CPO/光通訊",
+    "items": [
+     {
+      "date": "12/06",
+      "summary": "聯發科與 Ayar Labs 宣布三組光引擎在台積電 COUPE 平台完成 tape-out，但距客戶試用矽片仍差一步，送樣、客戶與量產時程未公布；Ayar 找緯穎做參考系統。TrendForce 估 CPO+NPO 市場2030年超過390億美元。",
+      "post_url": "https://x.com/Leoskie_L/status/2129516209519403335",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       },
+       {
+        "code": "2330",
+        "name": "台積電"
+       },
+       {
+        "code": "6669",
+        "name": "緯穎"
+       }
+      ],
+      "tw_note": "台廠卡位 CPO，但作者指出量產良率與 InP 雷射供給仍是關卡，短期難轉成營收。",
+      "sentiment": "中性"
+     }
+    ]
+   },
+   {
+    "industry": "記憶體",
+    "items": [
+     {
+      "date": "12/07",
+      "summary": "瑞穗：HBM3e／HBM4 價格1月1日重新議定、年增50–100%（HBM4 超過100%）；2027年1、2季 DRAM 合約價各季增5%，NAND 季減2%、5%，本季512GB NAND 現貨跌30%、DDR5 現貨漲3%。",
+      "metrics": [
+       {
+        "label": "目標價",
+        "value": "1,100美元（Mizuho 由1,400下調）"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2129731481094525053",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "2344",
+        "name": "華邦電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       }
+      ],
+      "tw_note": "Micron 為 DRAM 同業，DRAM 合約價續漲對南亞科、華邦電報價有利；NAND 轉弱是另一面。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/07",
+      "summary": "美系券商重申南亞科中性：新廠 DRAM 產能預計4Q27起逐步放量，近期 DDR4 現貨漲幅趨緩、與合約價差距縮小；正面看待產品組合往 DDR5／LPDDR5 升級。",
+      "post_url": "https://x.com/QQ_Timmy/status/2129730506866700574",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "tw_note": "南亞科本身的券商評等。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/06",
+      "summary": "MK 獨家：DRAM 短缺下 SK 海力士明年停產24GB LPDDR5X，Amazon 推 SRAM 架構 Trainium3SR、NVIDIA 下修 HBM 堆疊層數以減少 DRAM 用量；DDR4 8Gb 均價由4月16美元升至11月28美元，連漲8個月。",
+      "post_url": "https://x.com/QQ_Timmy/status/2129574546223030277",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "2344",
+        "name": "華邦電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       },
+       {
+        "name": "Amazon",
+        "ticker": "AMZN"
+       }
+      ],
+      "tw_note": "DDR4／LPDDR 供給吃緊、報價續漲，南亞科、華邦電直接受惠。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/06",
+      "summary": "記憶體產業報告：DRAM 產能轉往 HBM，混合平均售價4Q26預估季增7%、2027年年增32%；伺服器 DDR5 64GB 合約價由1Q26的829美元升至4Q26的1,707美元，2027年第四季達2,089美元。",
+      "post_url": "https://x.com/QQ_Timmy/status/2129533908362707333",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "2344",
+        "name": "華邦電"
+       }
+      ],
+      "tw_note": "一般型 DRAM 報價持續上行，有利南亞科、華邦電。",
+      "sentiment": "利多"
+     },
+     {
+      "date": "12/06",
+      "summary": "Bernstein：4Q26 一般型 DRAM 合約價季增9.2%，但伺服器 DDR5 現貨月減21%；11月 NAND 晶圓合約價月減4–8%、首度鬆動，中國雲端業者砍單壓低現貨價，需謹慎看待。",
+      "post_url": "https://x.com/QQ_Timmy/status/2129434540586488114",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "2344",
+        "name": "華邦電"
+       },
+       {
+        "code": "8299",
+        "name": "群聯"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       },
+       {
+        "name": "SanDisk",
+        "ticker": "SNDK"
+       }
+      ],
+      "tw_note": "DRAM 合約價仍漲但現貨轉弱；NAND 價格鬆動對群聯模組業務不利。",
+      "sentiment": "中性"
+     }
+    ]
+   },
+   {
+    "industry": "PCB/載板",
+    "items": [
+     {
+      "date": "12/07",
+      "summary": "ET News：三星同意 DDR5 記憶體封裝載板調漲約15%，為今年第二次，SK 海力士也在談第二次漲價；載板廠把擴產集中在 AI 用 FC-BGA，標準記憶體載板供不應求，韓國載板廠營益率回到約18%。",
+      "post_url": "https://x.com/QQ_Timmy/status/2129776471619322227",
+      "tw_stocks": [
+       {
+        "code": "8046",
+        "name": "南電"
+       },
+       {
+        "code": "3037",
+        "name": "欣興"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Samsung Electronics",
+        "ticker": "005930.KS"
+       },
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       }
+      ],
+      "tw_note": "交叉比對：記憶體載板與 ABF 載板產能互相排擠，南電、欣興同為 IC 載板廠，整體載板報價環境改善。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "AI伺服器ODM",
+    "items": [
+     {
+      "date": "12/07",
+      "summary": "美系券商預期8家 ODM 11月營收平均月增1%、12月月增4%、1月月減5%（年增63%／65%／69%），對鴻海、緯穎、緯創給予正向評等，其餘中性。",
+      "post_url": "https://x.com/QQ_Timmy/status/2129730506866700574",
+      "tw_stocks": [
+       {
+        "code": "2317",
+        "name": "鴻海"
+       },
+       {
+        "code": "6669",
+        "name": "緯穎"
+       }
+      ],
+      "tw_note": "鴻海、緯穎獲券商點名正向。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "資安/軟體",
+    "items": [
+     {
+      "date": "12/06",
+      "summary": "財報狗提出 AI 行情第四波可能是資安：企業每年資安支出超過2,000億美元、年增約10%，若被迫拉高到20–30%，每年將多出數百億美元營收；AI 資安股先行，之後向外擴散。",
+      "post_url": "https://x.com/QQ_Timmy/status/2129572539055960490",
+      "tw_stocks": [
+       {
+        "code": "7765",
+        "name": "中華資安"
+       },
+       {
+        "code": "2471",
+        "name": "資通"
+       }
+      ],
+      "tw_note": "資安題材升溫，中華資安、資通為台股資安代表股。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   }
+  ]
  },
  "top50_sectors": [
   {
