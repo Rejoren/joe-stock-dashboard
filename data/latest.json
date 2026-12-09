@@ -144,8 +144,484 @@
    "2026-12-08",
    "2026-12-09"
   ],
-  "status": "pending",
-  "groups": []
+  "status": "ok",
+  "updated_at": "2026-12-09 18:21",
+  "groups": [
+   {
+    "industry": "銅箔基板/PCB材料",
+    "items": [
+     {
+      "date": "12/08",
+      "summary": "J.P. Morgan 預期 Nvidia Rubin Ultra 的 CCL 規格將在 2027 年 1Q–2Q 定案，M10（可能搭配 PTFE）有望用於 NVL576 交換托盤；台光電被視為最大受惠者，M8／M9 市占估逾 70%／90%，等級每升一級基板價格至少漲 30%。台燿下一代 ASIC 客戶最快 2Q27 定案、採 M9＋石英布；富喬泰國廠 2027 年產能已被訂滿。",
+      "metrics": [
+       {
+        "label": "毛利率",
+        "value": "台燿 3Q26 36.9%（1Q26 25.2%）"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2129969786335703262",
+      "tw_stocks": [
+       {
+        "code": "2383",
+        "name": "台光電"
+       },
+       {
+        "code": "6274",
+        "name": "台燿"
+       },
+       {
+        "code": "1815",
+        "name": "富喬"
+       },
+       {
+        "code": "1802",
+        "name": "台玻"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "Rubin Ultra 為 Nvidia 下一代機櫃平台，CCL 升級直接帶動台光電、台燿的高階基板與富喬、台玻的 Low Dk／石英玻纖布需求。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/09",
+      "summary": "財報狗追蹤 CCL 上游：11 月 LME 銅價跌約 16%，但玻纖布持續漲價。富喬 11/30 法說表示台灣剛完成今年第二次漲價、12 月起生效，由單價最高的 Low Dk2 帶動；台玻成長來自 Low Dk2 與 Low CTE 玻纖布，券商估 11–12 月營收約為去年 12 月的 1.5 倍。",
+      "metrics": [
+       {
+        "label": "10月營收",
+        "value": "富喬：達去年12月的2.1倍，年增86%"
+       },
+       {
+        "label": "10月營收",
+        "value": "台玻：月增12%創新高，年增56%"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2130337844422132153",
+      "tw_stocks": [
+       {
+        "code": "1815",
+        "name": "富喬"
+       },
+       {
+        "code": "1802",
+        "name": "台玻"
+       }
+      ],
+      "tw_note": "玻纖布報價續漲直接反映在富喬、台玻營收；銅價下跌主要影響銅箔廠（金居），對玻纖布廠影響有限。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "PCB/載板",
+    "items": [
+     {
+      "date": "12/08",
+      "summary": "同一份 Rubin Ultra 基板整理指出，下游 AI 電路板層數增加、使用更多高階基板：金像電 3Q26 AI 伺服器占營收逾 50% 且客戶已接受漲價；健鼎預期 4Q26 營收至少與 3Q 持平。",
+      "post_url": "https://x.com/QQ_Timmy/status/2129969786335703262",
+      "tw_stocks": [
+       {
+        "code": "2368",
+        "name": "金像電"
+       },
+       {
+        "code": "3044",
+        "name": "健鼎"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "高階 CCL 升級帶動 AI 伺服器板層數與單價，金像電可轉嫁材料成本。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/09",
+      "summary": "美系大行表示 AWS 伺服器需求仍大於供給，但受電力設備、零組件供應影響資料中心建置時程，修正出貨模型並下修金像電營收／獲利預估與目標價，評等維持正向。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130456104480153817",
+      "tw_stocks": [
+       {
+        "code": "2368",
+        "name": "金像電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Amazon（AWS）",
+        "ticker": "AMZN"
+       }
+      ],
+      "tw_note": "金像電為 AWS 伺服器 PCB 主要供應商，客戶建置時程遞延直接影響出貨預估。",
+      "sentiment": "利空",
+      "is_new": true
+     },
+     {
+      "date": "12/08",
+      "summary": "敬鵬法說：3Q26 獲利改善來自產品組合、PCB 賣方市場使成本較易轉嫁；AI 基建、航太與 ADAS 合計約占營收 26%。泰國廠設備投資提高至約 68 億元，預計 2Q27–3Q27 開始貢獻，但高階成長仍受設備交期影響。",
+      "metrics": [
+       {
+        "label": "3Q26營收",
+        "value": "48.12億，季增13.45%、年增24.70%"
+       },
+       {
+        "label": "毛利率",
+        "value": "3Q26 20.51%，季增8.33個百分點"
+       }
+      ],
+      "post_url": "https://x.com/BlueJay87476298/status/2130106405399199870",
+      "tw_stocks": [
+       {
+        "code": "2355",
+        "name": "敬鵬"
+       }
+      ],
+      "tw_note": "法說會內容直接談敬鵬本身營運與擴產時程。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/08",
+      "summary": "凸版（Toppan）將在與 Broadcom 合資的新加坡 FC-BGA 載板廠 AST 增設第二期產線，2028 年度內運轉；第一期 2026 年 12 月開始運轉，目標 2031 年度前封裝產能擴大至 2025 年度的 2.75 倍以上。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130287578553462998",
+      "tw_stocks": [
+       {
+        "code": "3037",
+        "name": "欣興"
+       },
+       {
+        "code": "8046",
+        "name": "南電"
+       },
+       {
+        "code": "3189",
+        "name": "景碩"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Toppan",
+        "ticker": "7911.T"
+       },
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       }
+      ],
+      "tw_note": "交叉比對：Toppan 與欣興、南電、景碩同屬全球主要 ABF（FC-BGA）載板廠，AST 由 Broadcom 支持、鎖定大尺寸高層數 AI 載板，屬直接競爭的新增產能（2028 年後）。",
+      "sentiment": "利空",
+      "is_new": true
+     },
+     {
+      "date": "12/08",
+      "summary": "TrendForce 週報顯示 GPU 交期回到平衡、DRAM 由非常緊降到緊，但 ABF 載板交期仍達 48–56 週、遠高於平衡的 12 週；Leonard 解讀為瓶頸往下游移動，點名欣興、南電。",
+      "post_url": "https://x.com/Leoskie_L/status/2130301380502147111",
+      "tw_stocks": [
+       {
+        "code": "3037",
+        "name": "欣興"
+       },
+       {
+        "code": "8046",
+        "name": "南電"
+       }
+      ],
+      "tw_note": "ABF 載板供給仍非常吃緊，有利欣興、南電議價。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "記憶體",
+    "items": [
+     {
+      "date": "12/08",
+      "summary": "Bernstein 將美光降評至 Market Perform、目標價 1,300 砍到 760 美元，認為 NAND 約 6 個月、DRAM 約 12 個月後見頂；但三星 4Q DRAM 合約價傳再漲約 20%（HBM、伺服器 DRAM 漲最多），部分 DDR4 開始跌。",
+      "metrics": [
+       {
+        "label": "目標價",
+        "value": "美光760美元（Bernstein 自1,300下修）"
+       }
+      ],
+      "post_url": "https://x.com/Leoskie_L/status/2130301380502147111",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "2344",
+        "name": "華邦電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       },
+       {
+        "name": "SanDisk",
+        "ticker": "SNDK"
+       },
+       {
+        "name": "Samsung Electronics",
+        "ticker": "005930.KS"
+       }
+      ],
+      "tw_note": "南亞科、華邦電以一般 DRAM／DDR4 為主，高階續漲但舊規格鬆動、外資對週期見頂看法分歧。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/08",
+      "summary": "野村比較主要記憶體廠長約揭露：三星目標 2030 年前長約占產能 60–70%，SK 海力士 2027–28 年長約占產能逾 50%，美光 26 份照付不議合約、剩餘履約義務約 1,500 億美元；各家 3Q DRAM 營業利益率約 80%，但價格上下限多未揭露。",
+      "post_url": "https://x.com/QQ_Timmy/status/2129973437481501130",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "2344",
+        "name": "華邦電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Samsung Electronics",
+        "ticker": "005930.KS"
+       },
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       },
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       },
+       {
+        "name": "SanDisk",
+        "ticker": "SNDK"
+       },
+       {
+        "name": "Kioxia",
+        "ticker": "285A.T"
+       }
+      ],
+      "tw_note": "交叉比對：三星、SK 海力士、美光為 DRAM 主要供應商，長約與報價框架影響同一產品報價，南亞科、華邦電為台系 DRAM 廠；屬產業揭露比較，未直接涉及台廠訂單。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/08",
+      "summary": "研究報告指 Anthropic 密碼學論文、NSA 呼籲與 Cloudflare 將後量子密碼（PQC）遷移提前至 2027 年，推升資安升級急迫性；PQC 金鑰與簽章大小為現行 20–38 倍，帶動硬體汰換，受惠領域包含安全型 NOR Flash，點名華邦電。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130181450087739539",
+      "tw_stocks": [
+       {
+        "code": "2344",
+        "name": "華邦電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Cloudflare",
+        "ticker": "NET"
+       },
+       {
+        "name": "Intel",
+        "ticker": "INTC"
+       }
+      ],
+      "tw_note": "華邦電為安全型 NOR Flash 供應商，PQC 硬體升級為新增需求。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "被動元件",
+    "items": [
+     {
+      "date": "12/08",
+      "summary": "TrendForce 週報顯示 MLCC 交期仍約 40 週、屬非常緊（平衡約 12 週），即使 GPU、DRAM 供給已放鬆；Leonard 點名國巨。",
+      "post_url": "https://x.com/Leoskie_L/status/2130301380502147111",
+      "tw_stocks": [
+       {
+        "code": "2327",
+        "name": "國巨*"
+       }
+      ],
+      "tw_note": "MLCC 供給吃緊延續，有利國巨報價。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "晶圓代工",
+    "items": [
+     {
+      "date": "12/09",
+      "summary": "瑞穗將 Broadcom 目標價由 530 下調至 475 美元（評價倍數下修），但估 10 月季 AI 營收 217 億美元、季增 30%，1 月季 AI 營收約 260 億美元高於共識，FY27／FY28 AI 營收上看 1,290／2,350 億美元，TPU 與 OpenAI 自研晶片放量為主要動能。",
+      "metrics": [
+       {
+        "label": "目標價",
+        "value": "Broadcom 475美元（瑞穗 自530下修）"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2130490389832610248",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       },
+       {
+        "name": "Alphabet",
+        "ticker": "GOOGL"
+       }
+      ],
+      "tw_note": "交叉比對：Broadcom 設計的 TPU 與客製 AI 晶片由台積電先進製程與 CoWoS 代工，Broadcom AI 營收上修代表台積電投片量增加。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "IC設計",
+    "items": [
+     {
+      "date": "12/08",
+      "summary": "美系券商表示創意營收成長受先進製程平台持續放量支撐，11 月營收創新高，預估本季營收季增 36%，重申正向。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130094705396576282",
+      "tw_stocks": [
+       {
+        "code": "3443",
+        "name": "創意"
+       }
+      ],
+      "tw_note": "外資報告直接點名創意。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "網通設備",
+    "items": [
+     {
+      "date": "12/08",
+      "summary": "智邦 11 月營收創新高，季度至今營收超過美系大行預期；券商認為部分零組件由客戶供料，毛利率有望較上季提升，重申正向。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130094705396576282",
+      "tw_stocks": [
+       {
+        "code": "2345",
+        "name": "智邦"
+       }
+      ],
+      "tw_note": "外資報告直接點名智邦。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "散熱",
+    "items": [
+     {
+      "date": "12/08",
+      "summary": "奇鋐 11 月營收創新高，美系券商表示季度至今優於預期，Vera Rubin 與 ASIC 需求顯示 4Q 營收預估仍有上修空間，重申正向。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130094705396576282",
+      "tw_stocks": [
+       {
+        "code": "3017",
+        "name": "奇鋐"
+       }
+      ],
+      "tw_note": "外資報告直接點名奇鋐。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "CPO/光通訊",
+    "items": [
+     {
+      "date": "12/08",
+      "summary": "美系券商表示未來幾年 NPO（近封裝光學）將率先成為重要新興技術，雷射功率需求約 100–150mW；聯亞積極擴產，預估 2027、2028 年產能各年增 150%，重申正向。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130094705396576282",
+      "tw_stocks": [
+       {
+        "code": "3081",
+        "name": "聯亞"
+       }
+      ],
+      "tw_note": "外資報告直接點名聯亞，NPO 雷射光源為其主要成長來源。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "AI伺服器ODM",
+    "items": [
+     {
+      "date": "12/09",
+      "summary": "美系大行表示 AWS 伺服器需求仍大於供給，但受電力設備與零組件供應影響建置時程，修正出貨模型並下修緯穎營收／獲利預估與目標價，評等維持正向。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130456104480153817",
+      "tw_stocks": [
+       {
+        "code": "6669",
+        "name": "緯穎"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Amazon（AWS）",
+        "ticker": "AMZN"
+       }
+      ],
+      "tw_note": "緯穎為 AWS 自研伺服器主要 ODM，客戶建置遞延影響出貨。",
+      "sentiment": "利空",
+      "is_new": true
+     },
+     {
+      "date": "12/08",
+      "summary": "SemiAnalysis 人員依關務署資料指出，台灣 2026 年 1–10 月輸往馬來西亞、印尼、泰國等東南亞伺服器達 116 億美元（2024 年僅 22 億），馬來西亞每台均價約 34.5 萬美元、印尼約 45.5 萬美元，遠高於輸美約 8.5 萬美元，直指 GPU 走私問題，並討論 BIS 新規與後續立法。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130132110371606935",
+      "tw_stocks": [
+       {
+        "code": "2317",
+        "name": "鴻海"
+       },
+       {
+        "code": "6669",
+        "name": "緯穎"
+       }
+      ],
+      "tw_note": "伺服器出口數據涉及台灣 AI 伺服器 ODM，美方若加強東南亞出口管制，相關出貨可能受影響。",
+      "sentiment": "利空",
+      "is_new": true
+     }
+    ]
+   }
+  ]
  },
  "top50_sectors": [
   {
