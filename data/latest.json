@@ -124,8 +124,486 @@
    "2026-12-09",
    "2026-12-10"
   ],
-  "status": "pending",
-  "groups": []
+  "status": "ok",
+  "updated_at": "2026-12-10 19:48",
+  "groups": [
+   {
+    "industry": "晶圓代工",
+    "items": [
+     {
+      "date": "12/10",
+      "summary": "台積電 11 月營收 170.89 億美元，月減 6.3%（大於過去五年同期平均月減 3.0%），終結連續八個月創新高，但仍是史上第二高、連續 35 個月年增。前 11 月營收 1,582 億美元、年增 41.5%；若 12 月僅符合季節性，全年成長約 42.5%，略低於 44% 目標。",
+      "metrics": [
+       {
+        "label": "11月營收",
+        "value": "170.89億美元，月減6.3%、年增54.6%"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2130956755181936959",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "tw_note": "直接談台積電自身月營收與全年目標達成度。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/10",
+      "summary": "Broadcom FY4Q26 AI 營收 223 億美元、季增 34%、年增 245%，優於指引；FY27 AI 營收指引由 1,150 億上調至 1,250 億美元，FY1Q27 指引 260 億美元。XPU 客戶 FY27 達 4 家、FY28 至少 5 家，XPU 與網通產品皆供不應求，公司已為晶圓、記憶體與載板支付預付款。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130948393199649228",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       }
+      ],
+      "tw_note": "交叉比對：Broadcom 的 TPU 與客製 XPU 由台積電先進製程與 CoWoS 代工，AI 營收指引上調且預付晶圓款，代表台積電投片量續增。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/09",
+      "summary": "瑞穗將 Broadcom 目標價由 530 下調至 475 美元（評價倍數下修），但估 10 月季 AI 營收 217 億美元、季增 30%，1 月季約 260 億美元高於共識，FY27／FY28 AI 營收上看 1,290／2,350 億美元，TPU 與 OpenAI 自研晶片放量為主要動能。",
+      "metrics": [
+       {
+        "label": "目標價",
+        "value": "Broadcom 475美元（瑞穗 自530下修）"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2130490389832610248",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       },
+       {
+        "name": "Alphabet",
+        "ticker": "GOOGL"
+       }
+      ],
+      "tw_note": "交叉比對：Broadcom 設計的 TPU 與客製 AI 晶片由台積電先進製程與 CoWoS 代工，Broadcom AI 營收上修代表台積電投片量增加。",
+      "sentiment": "利多"
+     },
+     {
+      "date": "12/09",
+      "summary": "野村將亞太 AI 供應鏈評級由增持降至中立，理由是 AI 資本支出成長放緩疑慮、記憶體漲價衝擊手機與 PC，以及美國法規不確定性；台灣供應鏈面臨消費電子需求下滑逆風，但對台積電仍維持買進。",
+      "metrics": [
+       {
+        "label": "目標價",
+        "value": "台積電1,450元（野村 買進）"
+       }
+      ],
+      "post_url": "https://x.com/BlueJay87476298/status/2130635289173598339",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "tw_note": "野村報告直接點名台積電，評等維持買進但整體供應鏈降評。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "IC設計",
+    "items": [
+     {
+      "date": "12/10",
+      "summary": "美系券商持續看好聯發科 ASIC 業務，第二個 ASIC 專案效能更強、潛在量產規模更大，仍以 1Q28 量產為目標，重申正向。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130818057706803486",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       }
+      ],
+      "tw_note": "外資報告直接點名聯發科。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/09",
+      "summary": "野村下調亞太 AI 供應鏈至中立，記憶體漲價壓縮手機、PC 需求（預估 2027 年手機出貨恐跌破 10 億支），對聯發科給予中立評等。",
+      "post_url": "https://x.com/BlueJay87476298/status/2130635289173598339",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       }
+      ],
+      "tw_note": "聯發科手機晶片比重高，記憶體成本上升衝擊終端需求。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "PCB/載板",
+    "items": [
+     {
+      "date": "12/10",
+      "summary": "Broadcom 法說表示 XPU 與網通產品皆供不應求，FY27 AI 營收指引上調至 1,250 億美元，並已為晶圓、記憶體與「載板」支付預付款，以確保 2027–2028 年供貨。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130948393199649228",
+      "tw_stocks": [
+       {
+        "code": "3037",
+        "name": "欣興"
+       },
+       {
+        "code": "8046",
+        "name": "南電"
+       },
+       {
+        "code": "3189",
+        "name": "景碩"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       }
+      ],
+      "tw_note": "交叉比對：欣興、南電、景碩為 ABF 載板主要供應商，Broadcom 客製 AI 晶片採用大尺寸高層數 ABF 載板，客戶預付款反映載板供給吃緊、有利議價。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/09",
+      "foreign": [
+       {
+        "name": "Amazon（AWS）",
+        "ticker": "AMZN"
+       }
+      ],
+      "summary": "美系大行表示 AWS 伺服器需求仍大於供給，但受電力設備、零組件供應影響資料中心建置時程，修正出貨模型並下修金像電營收／獲利預估與目標價，評等維持正向。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130456104480153817",
+      "tw_stocks": [
+       {
+        "code": "2368",
+        "name": "金像電"
+       }
+      ],
+      "tw_note": "金像電為 AWS 伺服器 PCB 主要供應商，客戶建置時程遞延直接影響出貨預估。",
+      "sentiment": "利空"
+     }
+    ]
+   },
+   {
+    "industry": "銅箔基板/PCB材料",
+    "items": [
+     {
+      "date": "12/09",
+      "metrics": [
+       {
+        "label": "10月營收",
+        "value": "富喬：達去年12月的2.1倍，年增86%"
+       },
+       {
+        "label": "10月營收",
+        "value": "台玻：月增12%創新高，年增56%"
+       }
+      ],
+      "summary": "財報狗追蹤 CCL 上游：11 月 LME 銅價跌約 16%，但玻纖布持續漲價。富喬 11/30 法說表示台灣剛完成今年第二次漲價、12 月起生效，由單價最高的 Low Dk2 帶動；台玻成長來自 Low Dk2 與 Low CTE 玻纖布，券商估 11–12 月營收約為去年 12 月的 1.5 倍。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130337844422132153",
+      "tw_stocks": [
+       {
+        "code": "1815",
+        "name": "富喬"
+       },
+       {
+        "code": "1802",
+        "name": "台玻"
+       }
+      ],
+      "tw_note": "玻纖布報價續漲直接反映在富喬、台玻營收；銅價下跌主要影響銅箔廠，對玻纖布廠影響有限。",
+      "sentiment": "利多"
+     }
+    ]
+   },
+   {
+    "industry": "記憶體",
+    "items": [
+     {
+      "date": "12/09",
+      "summary": "野村指出記憶體廠將產能優先給 HBM 與伺服器 DRAM，消費性 DRAM、NAND 嚴重短缺：DRAM 4Q26 合約價季增約 45%、1Q27 再漲 25–30%，NAND 4Q 季增約 35%、1Q27 再漲 20–25%；給三星、SK 海力士買進。",
+      "metrics": [
+       {
+        "label": "目標價",
+        "value": "三星95,000韓元、SK海力士320,000韓元（野村 買進）"
+       }
+      ],
+      "post_url": "https://x.com/BlueJay87476298/status/2130635289173598339",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "2344",
+        "name": "華邦電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Samsung Electronics",
+        "ticker": "005930.KS"
+       },
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       }
+      ],
+      "tw_note": "交叉比對：三星、SK 海力士與南亞科、華邦電同屬 DRAM 供應商，合約價續漲為同一產品報價，台系 DRAM 廠以消費性／標準型 DRAM 為主，直接受惠報價上漲。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/09",
+      "summary": "RBC 維持美光優於大盤、目標價由 1,500 下調至 1,000 美元（產業本益比收縮）；認為 DRAM 上升週期已第 15 季、仍可再延續 4–5 季，下一季 DRAM 合約價可望季增 10–15%，HBM 價格漲 80–100%，NAND 則 2027 年趨於平衡。",
+      "metrics": [
+       {
+        "label": "目標價",
+        "value": "美光1,000美元（RBC 自1,500下修）"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2130655386621624796",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "2344",
+        "name": "華邦電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       }
+      ],
+      "tw_note": "交叉比對：美光為 DRAM 主要供應商，DRAM 合約價續漲、週期延長同樣有利南亞科、華邦電報價。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/10",
+      "summary": "SemiAnalysis 分析這波下行週期 NAND 比 DRAM 更脆弱：DRAM 是加速器與伺服器必需品，NAND 新需求偏效率提升；NAND 靠堆疊微縮位元成長快，DRAM 則被 HBM（同位元需 3–4 倍晶圓）吃掉產能，因此 NAND 價格將比 DRAM 更早觸頂。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130913260182646908",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "2344",
+        "name": "華邦電"
+       }
+      ],
+      "tw_note": "南亞科、華邦電以 DRAM 為主，相對 NAND 較具韌性，但文章前提為記憶體進入下行週期。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/09",
+      "summary": "SEMI 將 2028 年半導體設備銷售預測上調 495 億美元，其中 DRAM 設備由 569 億上調至 788 億美元（+38%），NAND 不變；財報狗指依美光愛達荷廠、SK 海力士龍仁廠時程，DRAM 供給將自 2027 下半年開始增加，2028 年貢獻更大。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130653691338187019",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "2344",
+        "name": "華邦電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       },
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       }
+      ],
+      "tw_note": "交叉比對：美光、SK 海力士新廠開出將增加全球 DRAM 供給，屬南亞科、華邦電同一產品的競爭擴產。",
+      "sentiment": "利空",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "散熱",
+    "items": [
+     {
+      "date": "12/10",
+      "summary": "美系券商保守預估奇鋐明年營收仍成長 3 成，液冷散熱滲透率提高為主要動能，明年總產能再擴 50%，重申正向。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130818057706803486",
+      "tw_stocks": [
+       {
+        "code": "3017",
+        "name": "奇鋐"
+       }
+      ],
+      "tw_note": "外資報告直接點名奇鋐。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/09",
+      "summary": "TrendForce 2027 十大科技趨勢：AI 晶片出貨維持雙位數成長，Vera Rubin 整櫃放量，Google TPU、AWS Trainium、Meta MTIA 與 AMD Helios 陸續轉向液冷，AI 晶片液冷滲透率將突破 60%，並延伸至交換器、網卡、光模組與電源模組。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130651537697558599",
+      "tw_stocks": [
+       {
+        "code": "3017",
+        "name": "奇鋐"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "奇鋐為 AI 伺服器液冷模組主要供應商，液冷滲透率提升直接擴大可服務市場。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "伺服器電源",
+    "items": [
+     {
+      "date": "12/10",
+      "summary": "美系券商表示台達電季度至今營收達成率符合預期，預估 4Q 營收季增 10%、年增 34%，1Q27 再季增雙位數百分比，重申正向。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130818057706803486",
+      "tw_stocks": [
+       {
+        "code": "2308",
+        "name": "台達電"
+       }
+      ],
+      "tw_note": "外資報告直接點名台達電。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "半導體封測",
+    "items": [
+     {
+      "date": "12/10",
+      "summary": "大摩問 Amkor 執行長客戶延後時 Nvidia 預付款是否仍有效，對方稱協議規模前所未見，合約設有產能承諾；Nvidia 預付 15 億美元助 Amkor 蓋亞利桑那廠、韓國另 13 億美元。Leonard 解讀預付款已從晶圓、記憶體延伸到封裝，日月光財務長亦稱空間是限制。",
+      "metrics": [
+       {
+        "label": "11月營收",
+        "value": "日月光投控950.3億，年增61.6%"
+       }
+      ],
+      "post_url": "https://x.com/Leoskie_L/status/2130973299580809654",
+      "tw_stocks": [
+       {
+        "code": "3711",
+        "name": "日月光投控"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Amkor",
+        "ticker": "AMKR"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "交叉比對：Amkor 與日月光同為全球前兩大 OSAT，客戶以預付款鎖封裝產能，顯示先進封裝供給吃緊、有利日月光議價與接單。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/09",
+      "summary": "TrendForce 預期 2027 年 CPU 也開始導入 2.5D 封裝，除台積電擴增 CoWoS 外，日月光 FoCoS、矽品 FOEB、Intel EMIB 與 Amkor 等紛紛參戰，3D／3.5D 封裝將成下一個核心戰場。",
+      "post_url": "https://x.com/QQ_Timmy/status/2130651537697558599",
+      "tw_stocks": [
+       {
+        "code": "3711",
+        "name": "日月光投控"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Amkor",
+        "ticker": "AMKR"
+       },
+       {
+        "name": "Intel",
+        "ticker": "INTC"
+       }
+      ],
+      "tw_note": "日月光被點名為 2.5D 先進封裝參與者；同時 Intel、Amkor 也搶進，屬需求擴大但競爭增加。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "CPO/光通訊",
+    "items": [
+     {
+      "date": "12/10",
+      "summary": "高盛給聯亞買進、大和給賣出，兩者目標價差 3.7 倍；雙方對基本面看法相近（2027、2028 年產能各年增 150%、磷化銦基板仍供不應求），差異在高盛以 2029 年 EPS 折現、大和以 2027 年本益比評價，大和也提醒毛利率不會持續大幅攀升。",
+      "metrics": [
+       {
+        "label": "目標價",
+        "value": "4,490元（高盛 買進）"
+       },
+       {
+        "label": "目標價",
+        "value": "1,210元（大和 賣出）"
+       },
+       {
+        "label": "11月營收",
+        "value": "6.36億，年增202%，連11個月新高"
+       }
+      ],
+      "post_url": "https://x.com/Leoskie_L/status/2130988399897071853",
+      "tw_stocks": [
+       {
+        "code": "3081",
+        "name": "聯亞"
+       }
+      ],
+      "tw_note": "兩家外資報告直接點名聯亞，評等分歧。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   }
+  ]
  },
  "top50_sectors": [
   {
