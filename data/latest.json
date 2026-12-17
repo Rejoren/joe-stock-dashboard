@@ -110,8 +110,634 @@
    "2026-12-16",
    "2026-12-17"
   ],
-  "status": "pending",
-  "groups": []
+  "status": "ok",
+  "updated_at": "2026-12-17 18:32",
+  "groups": [
+   {
+    "industry": "晶圓代工",
+    "items": [
+     {
+      "date": "12/16",
+      "summary": "美系券商上修台積電2027–28年EPS至150.8／199.98元，以明年23.2倍本益比評價、重申正向；看好1–3奈米占比提高、先進封裝與CPO／矽光子拓展新市場，預估2029年資本支出達1,230億美元（今年640億）。",
+      "metrics": [
+       {
+        "label": "先進封裝",
+        "value": "2029年占營收20%（券商預估）"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2132992217023414633",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "tw_note": "券商直接上修台積電獲利預估。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/16",
+      "summary": "台系券商推估即使2028年雲端資本支出成長25%至1.8兆美元，台積電CoWoS稼動率仍可能由2027年的100%降至87.3%；若資本支出持平恐降至70–75%。財報狗認為客戶籌資能力比缺電更值得擔心，建議觀察2027上半年CoWoS設備訂單。",
+      "post_url": "https://x.com/QQ_Timmy/status/2132871953484808559",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "直接點名台積電CoWoS 2028年稼動率下滑風險。",
+      "sentiment": "利空",
+      "is_new": true
+     },
+     {
+      "date": "12/17",
+      "summary": "台積電正式宣布在德州布拉索斯郡投資約226億美元興建2奈米晶圓廠，已開始購地並向供應鏈下單客製化設備與長交期廠務零件，為在美第三個製造據點。",
+      "post_url": "https://x.com/QQ_Timmy/status/2133461147055702237",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "tw_note": "台積電美國擴產，屬資本支出規劃，短期無營收影響。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/17",
+      "summary": "路透報導SpaceX與Broadcom合作開發自研AI晶片、計畫交台積電代工，最快2028年中量產；但Musk隨後回應該報導「不是真的」。",
+      "post_url": "https://x.com/QQ_Timmy/status/2133362195706814546",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "若屬實將由台積電代工，但當事人已否認，消息分歧。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/16",
+      "summary": "聯電董事會通過1,389.26億元資本預算用於產能建置，並向智原取得先進IP（本次300萬美元），可縮短客戶開發驗證3–6個月；企業價值提升計畫揭露2026年資本支出約20億美元，用於新加坡12i P3擴產、P4矽光子與台南12A P7/P8。",
+      "post_url": "https://x.com/QQ_Timmy/status/2133177834105372978",
+      "tw_stocks": [
+       {
+        "code": "2303",
+        "name": "聯電"
+       }
+      ],
+      "tw_note": "聯電大舉擴產並補強先進IP，反映客戶需求。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/16",
+      "summary": "聯電與新加坡Silicon Box合作推進AI晶片面板級封裝，已完成把聯電矽橋與深溝槽電容（DTC）整合進Silicon Box面板級RDL中介層的驗證，鎖定次世代AI小晶片架構。",
+      "post_url": "https://x.com/QQ_Timmy/status/2133104572906278982",
+      "tw_stocks": [
+       {
+        "code": "2303",
+        "name": "聯電"
+       }
+      ],
+      "tw_note": "聯電切入AI先進封裝供電與互連元件，拓展新應用。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/16",
+      "summary": "野村解析美國BIS新規：取消晶圓代工與封測廠以電晶體密度自行認證先進製程訂單，改為逐案審查並強制所有權盡職調查；中國IC設計公司在台、韓領先代工廠以3–16奈米FinFET生產的晶片都需取得許可，AI、ADAS晶片風險最高。",
+      "post_url": "https://x.com/BlueJay87476298/status/2132978690669830464",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       },
+       {
+        "code": "2303",
+        "name": "聯電"
+       }
+      ],
+      "tw_note": "台灣領先代工廠接中國客戶FinFET訂單需逐案申請許可，合規負擔增加。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "IC設計",
+    "items": [
+     {
+      "date": "12/17",
+      "summary": "JPM估2027年Google TPU銷售額可達570億美元且可能偏保守，Google Cloud與AWS合約積壓合計破1.1兆美元；AWS也計劃2027年底對外銷售Trainium。",
+      "post_url": "https://x.com/BlueJay87476298/status/2133422023586066919",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Alphabet",
+        "ticker": "GOOGL"
+       },
+       {
+        "name": "Amazon",
+        "ticker": "AMZN"
+       }
+      ],
+      "tw_note": "交叉比對：聯發科與Broadcom同為Google TPU設計夥伴，外資預估2027年TPU由兩家分食，TPU銷售擴大直接帶動聯發科ASIC營收。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/17",
+      "summary": "路透稱SpaceX與Broadcom合作自研AI晶片；文中提到JPM原假設聯發科第二家ASIC客戶為SpaceX／xAI，後來認為該專案似由Broadcom拿下。Musk已回應報導不實。",
+      "post_url": "https://x.com/QQ_Timmy/status/2133362195706814546",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       }
+      ],
+      "tw_note": "涉及聯發科ASIC客戶歸屬，但報導遭當事人否認，方向未明。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "PCB/載板",
+    "items": [
+     {
+      "date": "12/16",
+      "summary": "Broadcom與凸版印刷計畫2027年在新加坡建玻璃基板試產線，三星電機已建試產線；欣興已與2–3家客戶開發客製化玻璃基板，量產偏向2030年後；景碩則轉向氮化鋁陶瓷核心，目標2027年2月前通過可靠度測試。",
+      "post_url": "https://x.com/QQ_Timmy/status/2132884549340446844",
+      "tw_stocks": [
+       {
+        "code": "3037",
+        "name": "欣興"
+       },
+       {
+        "code": "3189",
+        "name": "景碩"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Intel",
+        "ticker": "INTC"
+       },
+       {
+        "name": "Samsung Electro-Mechanics",
+        "ticker": "009150.KS"
+       },
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       },
+       {
+        "name": "TOPPAN",
+        "ticker": "7911.T"
+       }
+      ],
+      "tw_note": "直接點名欣興、景碩的次世代載板布局，屬長期研發、短期無營收。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/16",
+      "summary": "LG Innotek董事會通過1.05兆韓圜擴充伺服器用FC-BGA，加計越南廠與既有廠升級合計約3兆韓圜，目標2028年前正式量產；作者認為新供給要到2028–29年才到位，客戶已在談長約與預付款，較像搶產能而非缺貨將結束。",
+      "post_url": "https://x.com/Leoskie_L/status/2133185388370112988",
+      "tw_stocks": [
+       {
+        "code": "3037",
+        "name": "欣興"
+       },
+       {
+        "code": "3189",
+        "name": "景碩"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "LG Innotek",
+        "ticker": "011070.KS"
+       },
+       {
+        "name": "Samsung Electro-Mechanics",
+        "ticker": "009150.KS"
+       },
+       {
+        "name": "Ibiden",
+        "ticker": "4062.T"
+       }
+      ],
+      "tw_note": "欣興、景碩同屬FC-BGA載板供應鏈，2028–29年韓廠新產能為競爭供給，但近期缺貨仍延續。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "記憶體",
+    "items": [
+     {
+      "date": "12/16",
+      "summary": "三星電子表示AI推論帶動KV快取容量需求每年成長2.5倍，2030年需求可能超過全球DRAM與NAND年度總產量；一櫃Vera Rubin NVL72搭載576顆HBM4與最高54TB的SOCAMM2，業界也開始用SSD存放KV快取。",
+      "post_url": "https://x.com/QQ_Timmy/status/2133172841009000847",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "2344",
+        "name": "華邦電"
+       },
+       {
+        "code": "8299",
+        "name": "群聯"
+       },
+       {
+        "code": "3260",
+        "name": "威剛"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Samsung Electronics",
+        "ticker": "005930.KS"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "交叉比對：三星為DRAM／NAND龍頭，其長期需求看法同步支撐台系DRAM廠與SSD控制IC、模組廠。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/17",
+      "summary": "財報狗估美國資料中心延宕可能使2028年NAND需求減少13–59EB，市場恐由短缺轉為供過於求；2027年NAND位元需求成長預估下修至21.5–23.5%，低於供給成長23–26%，企業級SSD砍單多於伺服器DRAM。",
+      "post_url": "https://x.com/QQ_Timmy/status/2133256165924712702",
+      "tw_stocks": [
+       {
+        "code": "8299",
+        "name": "群聯"
+       },
+       {
+        "code": "3260",
+        "name": "威剛"
+       }
+      ],
+      "tw_note": "群聯（SSD控制IC）、威剛（模組）營運與NAND供需及企業級SSD需求直接相關。",
+      "sentiment": "利空",
+      "is_new": true
+     },
+     {
+      "date": "12/17",
+      "summary": "Micron與Apple簽約約85億美元，Micron維吉尼亞廠2028年起以1α製程為Apple自研5G數據機生產美國首批LPDDR5X；Apple執行長表示消費性產品記憶體仍然吃緊。",
+      "post_url": "https://x.com/QQ_Timmy/status/2133478450711154902",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "2344",
+        "name": "華邦電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       },
+       {
+        "name": "Apple",
+        "ticker": "AAPL"
+       }
+      ],
+      "tw_note": "交叉比對：Micron為DRAM同業，Apple證實消費性記憶體仍緊，有利南亞科、華邦電的DRAM報價。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/16",
+      "summary": "伺服器DDR5 32GB現貨價12/7為1,365美元，較10月高點跌37.5%，但12月合約價仍月增7%至1,100美元；TrendForce估4Q一般型DRAM合約價季增10–15%。作者認為現貨下跌不代表見頂，應看合約價與HBM。",
+      "post_url": "https://x.com/Leoskie_L/status/2133170296177987624",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "2344",
+        "name": "華邦電"
+       },
+       {
+        "code": "3260",
+        "name": "威剛"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       }
+      ],
+      "tw_note": "DRAM現貨下跌壓抑模組廠庫存價值，合約價續漲則支撐DRAM原廠，好壞參半。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/16",
+      "summary": "SK海力士據轉述DRAM與HBM產能已賣到2029年，JPM則預估2028年DRAM均價跌一成；作者整理各券商時間表，提醒12/18美光財報看毛利率指引、合約負債與策略客戶占比。",
+      "post_url": "https://x.com/Leoskie_L/status/2133200485897109571",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       },
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       }
+      ],
+      "tw_note": "作者文中直接點名南亞科；量吃緊但遠期價格看跌，說法分歧。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "化合物半導體",
+    "items": [
+     {
+      "date": "12/16",
+      "summary": "TrendForce預估2031年EML需求達8.76億顆、CW-DFB雷射達40.71億顆，2025–31年複合成長率分別為42%與77%；NVIDIA、Google、Meta都在綁定上游雷射晶片產能，Broadcom宣布兩年內全面擴大EML與CW-DFB產能。",
+      "post_url": "https://x.com/QQ_Timmy/status/2133176084288184738",
+      "tw_stocks": [
+       {
+        "code": "3105",
+        "name": "穩懋"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Lumentum",
+        "ticker": "LITE"
+       },
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       },
+       {
+        "name": "Mitsubishi Electric",
+        "ticker": "6503.T"
+       },
+       {
+        "name": "Coherent",
+        "ticker": "COHR"
+       }
+      ],
+      "tw_note": "交叉比對：穩懋以4吋InP產線代工光通訊PD與雷射，CW雷射與EML仍在客戶驗證，公司表示2028年才大量貢獻；長期需求擴大有利但放量時程較晚。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "伺服器電源",
+    "items": [
+     {
+      "date": "12/17",
+      "summary": "JPM預測2025–28年資料中心PSU市場年複合成長83%，2028年規模約530億美元，競爭集中於4–5家，台達電被點名為明確領導者。",
+      "post_url": "https://x.com/BlueJay87476298/status/2133421351457452503",
+      "tw_stocks": [
+       {
+        "code": "2308",
+        "name": "台達電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "GE Vernova",
+        "ticker": "GEV"
+       }
+      ],
+      "tw_note": "JPM直接點名台達電為PSU主要受惠者。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "散熱",
+    "items": [
+     {
+      "date": "12/17",
+      "summary": "JPM上修散熱市場規模，主要ASIC將於4Q26–2027採雙面水冷板，Vera Rubin Ultra散熱含量高於預期；液冷市場由2025年27.41億美元升至2028年324.85億美元（年複合128%），點名奇鋐、健策受惠。",
+      "post_url": "https://x.com/BlueJay87476298/status/2133421351457452503",
+      "tw_stocks": [
+       {
+        "code": "3017",
+        "name": "奇鋐"
+       },
+       {
+        "code": "3653",
+        "name": "健策"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "nVent",
+        "ticker": "NVT"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "JPM直接點名奇鋐、健策為液冷主要受惠者。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/17",
+      "summary": "奇鋐法說（12/03）Memo：3Q26 EPS 29.32元，散熱產品營收大增；2027年ASIC成長幅度預期大於GPU，水冷仍供不應求，部分客戶以預付款（約一至兩成）保留產能，2027年資本支出估150–200億元。",
+      "metrics": [
+       {
+        "label": "3Q26營收",
+        "value": "590.89億，季增20.29%、年增51.76%"
+       },
+       {
+        "label": "毛利率",
+        "value": "3Q26 33.86%，季增1.29個百分點"
+       },
+       {
+        "label": "散熱產品",
+        "value": "3Q26營收404.71億，高於2Q26的306.29億"
+       }
+      ],
+      "reply_note": "作者留言補充：4Q26 ASIC客戶水冷產品與NVIDIA Vera Rubin相關水冷產品均已開始出貨，新平台初期量小、隨客戶量產逐步增加；另有太空資料中心水冷板技術挑戰的問答。",
+      "post_url": "https://x.com/BlueJay87476298/status/2133498544174801129",
+      "tw_stocks": [
+       {
+        "code": "3017",
+        "name": "奇鋐"
+       }
+      ],
+      "tw_note": "奇鋐本身法說重點。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "被動元件",
+    "items": [
+     {
+      "date": "12/17",
+      "summary": "美系券商認為國巨未來產品漲價速度將比先前預測緩慢，修正財務模型並調降目標價，預估明後年EPS為29.7／35.1元。",
+      "metrics": [
+       {
+        "label": "目標價",
+        "value": "美系券商調降"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2133354455945085182",
+      "tw_stocks": [
+       {
+        "code": "2327",
+        "name": "國巨*"
+       }
+      ],
+      "tw_note": "券商直接下修國巨目標價。",
+      "sentiment": "利空",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "銅箔基板/PCB材料",
+    "items": [
+     {
+      "date": "12/17",
+      "summary": "美系大行指台燿11月自結低於預期：重要ASIC專案由氣冷轉液冷恐降低其市占、衛星產品世代轉換，且良率問題限制對某網通交換器客戶的高階CCL出貨，4Q恐有下修風險。",
+      "post_url": "https://x.com/QQ_Timmy/status/2133354455945085182",
+      "tw_stocks": [
+       {
+        "code": "2383",
+        "name": "台光電"
+       }
+      ],
+      "tw_note": "台燿與台光電同為高階CCL供應商，屬直接競爭；台燿份額流失可能轉向同業，但貼文未提台光電，影響待觀察。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "AI伺服器ODM",
+    "items": [
+     {
+      "date": "12/16",
+      "summary": "美系大行示警AI基礎建設各ODM可能出現不同程度遞延，考量緯創參與Dell的NVL72相關專案，供應美國資料中心的VR200產品出貨展望可能面臨下修風險。",
+      "post_url": "https://x.com/QQ_Timmy/status/2132992217023414633",
+      "tw_stocks": [
+       {
+        "code": "3231",
+        "name": "緯創"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Dell",
+        "ticker": "DELL"
+       }
+      ],
+      "tw_note": "券商直接點名緯創出貨展望下修風險。",
+      "sentiment": "利空",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "資安/軟體",
+    "items": [
+     {
+      "date": "12/17",
+      "summary": "William Blair點名資料中心後量子密碼（PQC）遷移五大受惠股Arista、Cisco、F5、Rambus、Lattice；NSA近期呼籲加速轉換抗量子加密，抗量子安全採購需求已開始出現。",
+      "post_url": "https://x.com/QQ_Timmy/status/2133395719533064592",
+      "tw_stocks": [
+       {
+        "code": "7765",
+        "name": "中華資安"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Arista Networks",
+        "ticker": "ANET"
+       },
+       {
+        "name": "Cisco",
+        "ticker": "CSCO"
+       },
+       {
+        "name": "F5",
+        "ticker": "FFIV"
+       },
+       {
+        "name": "Rambus",
+        "ticker": "RMBS"
+       },
+       {
+        "name": "Lattice Semiconductor",
+        "ticker": "LSCC"
+       }
+      ],
+      "tw_note": "交叉比對：中華資安12月啟動PQC概念驗證、2027年1Q推後量子加密WAF服務，同屬PQC遷移題材，但目前尚無營收貢獻。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   }
+  ]
  },
  "top50_sectors": [
   {
