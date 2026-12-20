@@ -1410,8 +1410,387 @@
    "2026-12-19",
    "2026-12-20"
   ],
-  "status": "pending",
-  "groups": []
+  "status": "ok",
+  "updated_at": "2026-12-20 20:01",
+  "groups": [
+   {
+    "industry": "晶圓代工",
+    "items": [
+     {
+      "date": "12/19",
+      "summary": "摩根大通下修台積電CoWoS消耗量預測，2026/2027/2028年分別減4%/5%/6%，為2025年第一季以來首次調降；主因Nvidia Rubin放量延至2027年第一季、BIS限制與新銷售模式，以及AWS Trainium 3放量偏慢（約130萬顆遞延至2028年），但Nvidia尚未取消任何晶圓或CoWoS產能承諾。",
+      "post_url": "https://x.com/QQ_Timmy/status/2134113378536935460",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       },
+       {
+        "name": "Amazon",
+        "ticker": "AMZN"
+       }
+      ],
+      "tw_note": "台積電為CoWoS唯一主力供應商，Nvidia與AWS拉貨轉弱直接影響其先進封裝產能利用與2027–28年成長預期。",
+      "sentiment": "利空",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "半導體封測",
+    "items": [
+     {
+      "date": "12/19",
+      "summary": "同一份摩根大通CoWoS報告指出，AMD Venice CPU的CoWoS-L封裝絕大多數由日月光投控承接（台積電約占10%）；Nvidia Vera CPU（2027年估出貨470萬顆、CoWoS-R）目前多由Amkor封裝，日月光預計2028年擴大市占。",
+      "post_url": "https://x.com/QQ_Timmy/status/2134113378536935460",
+      "tw_stocks": [
+       {
+        "code": "3711",
+        "name": "日月光投控"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "AMD",
+        "ticker": "AMD"
+       },
+       {
+        "name": "Amkor Technology",
+        "ticker": "AMKR"
+       }
+      ],
+      "tw_note": "整體CoWoS下修主要落在Nvidia GPU，日月光則在AMD CPU與Vera CPU的CoWoS-L/R外包封裝市占提升。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "IC設計",
+    "items": [
+     {
+      "date": "12/19",
+      "summary": "摩根大通報告指出，Google TPU需求維持強勁，2028年受惠聯發科TPUv8t需求轉強與Broadcom TPUv8i/v8iMax穩健，TPU的CoWoS消耗量預測反而上修；短線TPUv9則受2027年載板供給與EMIB-T良率影響小幅微調。",
+      "post_url": "https://x.com/QQ_Timmy/status/2134113378536935460",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Alphabet",
+        "ticker": "GOOGL"
+       },
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       }
+      ],
+      "tw_note": "聯發科為Google TPUv8t設計夥伴，報告點名其2028年需求轉強，是此次CoWoS下修中少數被上修的項目。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "銅箔基板/PCB材料",
+    "items": [
+     {
+      "date": "12/19",
+      "summary": "市場流傳南亞電子部客戶通知：M4等級及以下銅箔基板（CCL）調漲20–25%、膠片（Prepreg）調漲30%，2027年1月1日起依出貨日生效；原因是銅箔加工費、玻纖布與樹脂持續上漲，玻纖布今年已漲逾三倍，南亞並將持續縮減M4以下低階材料供應。",
+      "post_url": "https://x.com/QQ_Timmy/status/2134203505556771002",
+      "tw_stocks": [
+       {
+        "code": "1303",
+        "name": "南亞"
+       },
+       {
+        "code": "2383",
+        "name": "台光電"
+       },
+       {
+        "code": "6213",
+        "name": "聯茂"
+       },
+       {
+        "code": "1802",
+        "name": "台玻"
+       }
+      ],
+      "tw_note": "南亞直接調漲CCL與膠片售價；同業台光電、聯茂可望跟進反映成本，玻纖布暴漲則有利台玻的玻纖布報價。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "PCB/載板",
+    "items": [
+     {
+      "date": "12/19",
+      "summary": "主要IC載板廠擴產時程表顯示，新產能自2028年起才大量開出、擴產延伸至2030年後；2027年多為既有廠補足投資。欣興對應Nvidia的光復二廠2027年第二季起分階段投產、2028年第二季滿載；景碩獲Nvidia 10億美元支援的幼獅廠2027年第三季量產、2028年第三季產能擴至3.5倍。",
+      "post_url": "https://x.com/QQ_Timmy/status/2134223568183390568",
+      "tw_stocks": [
+       {
+        "code": "3037",
+        "name": "欣興"
+       },
+       {
+        "code": "3189",
+        "name": "景碩"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Ibiden",
+        "ticker": "4062.T"
+       },
+       {
+        "name": "Samsung Electro-Mechanics",
+        "ticker": "009150.KS"
+       },
+       {
+        "name": "LG Innotek",
+        "ticker": "011070.KS"
+       }
+      ],
+      "tw_note": "欣興、景碩皆有Nvidia對應新產能；日韓同業（揖斐電、三星電機、LG Innotek）的GPU/ASIC載板新產能集中在2028年開出，屆時競爭加劇，2027年前供給仍偏緊。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "記憶體",
+    "items": [
+     {
+      "date": "12/19",
+      "summary": "三大外資解讀Micron財報分歧：摩根士丹利認為DRAM供不應求可能再延續2–3年，但提醒雲端客戶在漲價逾400%後將重新議價；高盛預期DRAM 2027–28年持續吃緊；伯恩斯坦則認為FY27第二季財測偏弱、HBM4進度落後同業，獲利可能在FY27見頂。",
+      "metrics": [
+       {
+        "label": "目標價",
+        "value": "1,000美元（MS 自1,080下修）"
+       },
+       {
+        "label": "目標價",
+        "value": "1,100美元（高盛 買進）"
+       },
+       {
+        "label": "目標價",
+        "value": "760美元（伯恩斯坦 中立）"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2134223967678525511",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "2344",
+        "name": "華邦電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       }
+      ],
+      "tw_note": "Micron為全球DRAM三大廠之一，其報價與循環判斷直接牽動同為DRAM廠的南亞科、華邦電；外資對循環高點落在FY27或FY29看法分歧。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/19",
+      "summary": "Micron與SanDisk最近一季合計剩餘履約義務（RPO）達2,610億美元，季增35%；Micron FY27位元出貨80%、FY28達50%已由長約鎖定，客戶保證金65%為現金（267億美元），違約成本高。",
+      "post_url": "https://x.com/QQ_Timmy/status/2134316054805639245",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "2344",
+        "name": "華邦電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       },
+       {
+        "name": "SanDisk",
+        "ticker": "SNDK"
+       }
+      ],
+      "tw_note": "大廠產能被長約與現金押金鎖定，顯示記憶體供給吃緊延續，有利南亞科、華邦電等二線DRAM/Flash廠的報價與議價。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "AI伺服器ODM",
+    "items": [
+     {
+      "date": "12/19",
+      "summary": "Nvidia自Vera Rubin世代起對區域型雲端改採AI伺服器「只租不賣」，估全球新增算力10–15%納入此模式；台灣組裝廠可能轉為寄售代工，GPU不入帳使帳面營收大減約70%，但毛利率百分比跳升（例：5%→16.7%）。供應美系雲端巨頭的一線ODM影響有限，依賴區域型雲端的品牌伺服器廠風險較高。",
+      "post_url": "https://x.com/QQ_Timmy/status/2134224928681644230",
+      "tw_stocks": [
+       {
+        "code": "2382",
+        "name": "廣達"
+       },
+       {
+        "code": "6669",
+        "name": "緯穎"
+       },
+       {
+        "code": "2317",
+        "name": "鴻海"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       },
+       {
+        "name": "CoreWeave",
+        "ticker": "CRWV"
+       }
+      ],
+      "tw_note": "廣達、緯穎、鴻海為Nvidia AI伺服器主要組裝廠，若改寄售模式營收認列將縮水、毛利率反升，需改看毛利額與營業利益。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "網通設備",
+    "items": [
+     {
+      "date": "12/19",
+      "summary": "美國BIS新增47家實體清單，其中華運國際物流的別名欄位列出Accton Technology Corporation；智邦發重訊澄清非列管實體，與華運無股權或控制關係，僅有倉庫租賃與報關運輸合約，已即刻暫停相關作業並改由其他物流業者接替，將向BIS申請更正別名，強調營運不受影響。",
+      "post_url": "https://x.com/QQ_Timmy/status/2134244244416262213",
+      "tw_stocks": [
+       {
+        "code": "2345",
+        "name": "智邦"
+       }
+      ],
+      "tw_note": "智邦英文名稱被誤列為受管制物流商別名，公司已澄清並切換物流，實質營運影響有限，但需追蹤BIS更正進度。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "CPO/光通訊",
+    "items": [
+     {
+      "date": "12/19",
+      "summary": "意法半導體推出光學互連平台ST Lumiere，並取得法國Almae的磷化銦（InP）雷射獨家授權、產能與團隊；同時與AWS簽下第二份數十億美元多年期InP連續波（CW）雷射供應協議。矽光子PIC100與BiCMOS B55X已在Crolles 12吋廠為雲端客戶量產，支援單通道200G並往3.2T、NPO/CPO演進。",
+      "reply_note": "作者補充：ST成為全球唯一同時掌握InP雷射、矽光子PIC100、BiCMOS B55X、STM32控制晶片與TSV先進封裝的半導體廠，InP產能先在Almae無塵室擴充、再移往法國Tours量產。",
+      "post_url": "https://x.com/QQ_Timmy/status/2134112072355267062",
+      "tw_stocks": [
+       {
+        "code": "3081",
+        "name": "聯亞"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "STMicroelectronics",
+        "ticker": "STM"
+       },
+       {
+        "name": "Amazon",
+        "ticker": "AMZN"
+       }
+      ],
+      "tw_note": "交叉比對：聯亞為台灣InP雷射磊晶廠，1.6T矽光子用CW雷射已量產；ST以AWS長約自建歐洲InP雷射產能，屬新增競爭供給，但也顯示雲端大廠正搶鎖CW雷射產能、需求強勁。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/19",
+      "summary": "光環12/17法說指出EML與CW雷射市場已出現供應綁約、CW雷射需求成倍成長，規劃投入11億元擴產（約前11月營收的1.12倍）；70mW/100mW CW雷射已量產、2027–28年擴量，400mW預計2027年量產，NPO用1060nm VCSEL 100G明年第一季送樣。作者認為上游綁約使定價權往光源廠移動。",
+      "metrics": [
+       {
+        "label": "11月營收",
+        "value": "光環1.40億，年增146.48%"
+       },
+       {
+        "label": "毛利率",
+        "value": "3Q26 30%，跳升約10個百分點"
+       }
+      ],
+      "post_url": "https://x.com/Leoskie_L/status/2134172628395188469",
+      "tw_stocks": [
+       {
+        "code": "3081",
+        "name": "聯亞"
+       }
+      ],
+      "tw_note": "作者將聯亞（InP磊晶）列為台灣同一條雷射光源線的對照，雖未證實彼此有訂單，但光源供給綁約、定價權上移有利聯亞。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "伺服器電源",
+    "items": [
+     {
+      "date": "12/19",
+      "summary": "摩根大通將美國電氣設備股依800VDC轉型分類：Eaton、Vertiv等UPS與低壓變壓器曝險高者風險大於機會，GE Vernova、nVent機會大於風險；但在SC26展場看到800VDC進展極少、固態變壓器多為原型。Tesla同日推出整合中壓固態變壓器的Powercore（2027年推出），對既有電氣設備商構成競爭。",
+      "post_url": "https://x.com/BlueJay87476298/status/2134086259970801826",
+      "tw_stocks": [
+       {
+        "code": "2308",
+        "name": "台達電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Vertiv",
+        "ticker": "VRT"
+       },
+       {
+        "name": "Eaton",
+        "ticker": "ETN"
+       },
+       {
+        "name": "GE Vernova",
+        "ticker": "GEV"
+       },
+       {
+        "name": "nVent",
+        "ticker": "NVT"
+       },
+       {
+        "name": "Tesla",
+        "ticker": "TSLA"
+       }
+      ],
+      "tw_note": "交叉比對：台達電為NVIDIA 800VDC生態系夥伴，GTC 2026展示800VDC電源櫃與含固態變壓器的微電網，與Vertiv、Eaton直接競爭；800VDC導入偏慢、Tesla加入競爭，影響好壞參半。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   }
+  ]
  },
  "sector_flows": {
   "last_week": [
@@ -2103,45 +2482,45 @@
  },
  "today_focus": [
   {
+   "source": "經濟日報",
    "tag": "美股",
    "text": "華爾街激辯AI熱潮是暫歇或破滅：標普500自10/6高點市值蒸發逾4.5兆美元、今年漲幅縮至6.7%；微軟、Alphabet、亞馬遜、Meta明年資本支出估破1兆美元（今年7,630億），市場憂投資回收期拉長與輝達循環融資",
-   "source": "經濟日報",
    "url": "https://money.udn.com/money/story/123398/9951774"
   },
   {
+   "source": "鉅亨網",
    "tag": "美股",
    "text": "美方對中AI晶片改採配額管理，商務部長盧特尼克稱僅核准12.7萬顆輝達H200出口；IDC指輝達中國AI加速器市占由2025年55%降至2026上半年34%，華為升至28%並喊2027年出貨逾200萬顆",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6699159"
   },
   {
+   "source": "鉅亨網",
    "tag": "國際",
    "text": "以色列新總理艾森科特12/22赴海湖莊園會晤川普，伊朗為首要議題，白宮證實美以正討論對伊朗戰事後續行動，川普仍在評估新年期間是否打擊伊朗目標；前總理納坦雅胡號召推翻新政府",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6699672"
   },
   {
+   "source": "經濟日報",
    "tag": "總經",
    "text": "Omdia上調明年DRAM展望：2027年平均售價估每Gb 2.36美元、年漲40.9%（9月估31.5%），全球DRAM營收首破1兆美元達1.1428兆美元、年增66.8%，價格反轉時點估在2028年",
-   "source": "經濟日報",
    "url": "https://money.udn.com/money/story/5599/9951686"
   },
   {
+   "source": "鉅亨網",
    "tag": "國際",
    "text": "美國眾院民主黨領袖傑佛瑞斯公布新國會首100小時優先事項：撤銷醫療補助削減、終止對伊朗軍事行動、廢除川普關稅；民主黨期中選舉拿下260席，新國會2027/1/3開議",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6699548"
   },
   {
+   "source": "鉅亨網",
    "tag": "台股",
    "text": "華碩董事長施崇棠：輝達伺服器租賃傳聞對台灣供應鏈影響有限，輝達未對華碩暫停出貨，東南亞D1國家專案已主動暫停並申請核准；AI伺服器訂單與客群快速擴展，備貨使存貨創高",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6699714"
   },
   {
+   "source": "工商時報",
    "tag": "台股",
    "text": "美BIS 11/19收緊審查後，台積電（中國）總經理羅鎮球稱將持續為中國車企與地平線提供車規先進製程產能；台積電中國車用電子4年複合成長逾50%，但第三季中國客戶營收占比降至5%",
-   "source": "工商時報",
    "url": "https://www.ctee.com.tw/news/20261220700069-430501"
   }
  ],
