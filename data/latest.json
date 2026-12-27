@@ -1284,8 +1284,615 @@
    "2026-12-26",
    "2026-12-27"
   ],
-  "status": "pending",
-  "groups": []
+  "status": "ok",
+  "updated_at": "2026-12-27 19:12",
+  "groups": [
+   {
+    "industry": "PCB/載板",
+    "items": [
+     {
+      "date": "12/26",
+      "summary": "整理高階 ABF 載板 2027–2029 年的供給空窗：揖斐電斥資 2 兆日圓的新廠要到 2030 財年才陸續開出，玻璃核心基板一般也被認為 2030 年後才實用化。台廠規劃的新產能則落在空窗期內：欣興光復二廠 2027 年第 2 季起、楊梅二廠 2028 年首季，景碩幼獅新廠 2027 年下半年，南電嘉義新廠最快 2029 年。景碩 8/25–12/24 累計向 Nikko-Materials 訂購設備約 16.15 億元。",
+      "reply_note": "景碩公告的設備用途只寫「供生產用」，未註明 ABF 專用；另轉述報導稱博通載板首選 TOPPAN（新加坡廠拚 2027 年到位），台廠主要是南電，近期也接洽欣興、景碩。",
+      "post_url": "https://x.com/Leoskie_L/status/2136707833597165955",
+      "tw_stocks": [
+       {
+        "code": "3037",
+        "name": "欣興"
+       },
+       {
+        "code": "3189",
+        "name": "景碩"
+       },
+       {
+        "code": "8046",
+        "name": "南電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "揖斐電 Ibiden",
+        "ticker": "4062.T"
+       },
+       {
+        "name": "TOPPAN",
+        "ticker": "7911.T"
+       },
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       },
+       {
+        "name": "三星電機",
+        "ticker": "009150.KS"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "三家載板廠的擴產時程早於日廠新產能與玻璃基板；揖斐電、TOPPAN 是直接競爭對手。文中也提醒開出時點仍是規劃，三星電機玻璃基板量產目標為 2028 年。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/26",
+      "summary": "高盛指出 SpaceX 星艦第 16 次試飛首度完整回收兩級火箭，並部署 24 顆星鏈 V3 衛星，單次釋出的網路容量約等於 10 次獵鷹 9 號發射；第 17 次試飛最快 2027 年 1 月，接下來看能否低成本重複使用。",
+      "metrics": [
+       {
+        "label": "目標價",
+        "value": "SpaceX 245美元（高盛維持買進）"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2136732276285485118",
+      "tw_stocks": [
+       {
+        "code": "2313",
+        "name": "華通"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "SpaceX",
+        "ticker": "SPCX"
+       }
+      ],
+      "tw_note": "華通供應低軌衛星用 HDI 與多層板（衛星本體與地面設備），星艦運力提升有利 V3 衛星加快部署。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "網通設備",
+    "items": [
+     {
+      "date": "12/26",
+      "summary": "高盛認為星艦完成兩級回收後，市場焦點轉向發射頻率與復用成本；近兩次任務每次釋出的星鏈容量都約當 10 次獵鷹 9 號，連網業務容量可望擴大，但仍需額外投資頻譜與地面基地台。",
+      "metrics": [
+       {
+        "label": "目標價",
+        "value": "SpaceX 245美元（高盛維持買進）"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2136732276285485118",
+      "tw_stocks": [
+       {
+        "code": "6285",
+        "name": "啟碁"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "SpaceX",
+        "ticker": "SPCX"
+       }
+      ],
+      "tw_note": "啟碁做低軌衛星地面接收終端與路由器，屬法人點名的星鏈供應鏈，衛星容量擴大有利終端需求。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "機器人/自動化",
+    "items": [
+     {
+      "date": "12/26",
+      "summary": "OpenAI 的 GPT-Ada 讓機器人先在模擬環境試錯再執行，單一模型可做 50 項任務，機器人瓶頸可能從動作資料轉向算力。文中把台廠列為理論受惠名單，但強調仍極早期：工廠單站良率須達 95% 以上才可能大規模進產線。",
+      "post_url": "https://x.com/QQ_Timmy/status/2136726960483291625",
+      "tw_stocks": [
+       {
+        "code": "2049",
+        "name": "上銀"
+       },
+       {
+        "code": "2464",
+        "name": "盟立"
+       },
+       {
+        "code": "2308",
+        "name": "台達電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "原文點名上銀（線性傳動）、盟立（系統整合）、台達電（馬達驅動與自動化），屬題材面觀察名單，尚無訂單或營收數字。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/26",
+      "summary": "轉述 Serenity 對人形機器人零組件 2026–2030 年平均售價的預估：行星滾柱螺桿降 79%、線性致動器降 68%、力矩馬達降 55%、諧波減速機等降 49%，認為長期獲利能力與贏家將高度分化。",
+      "post_url": "https://x.com/QQ_Timmy/status/2136709448680738983",
+      "tw_stocks": [
+       {
+        "code": "2049",
+        "name": "上銀"
+       }
+      ],
+      "tw_note": "上銀的人形機器人下肢用行星式滾柱螺桿正準備量產，正好是預估跌價幅度最大的品項，長期單價有壓力。",
+      "sentiment": "利空",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "CPO/光通訊",
+    "items": [
+     {
+      "date": "12/26",
+      "summary": "光引擎出貨預計由 2027 年約 340 萬顆升至 2028 年約 6,290 萬顆，光纖陣列單元需求可能年增近 26 倍；多家廠商公告的擴產要到 2030 年後才大量開出。JX 金屬的磷化銦擴產也需約 5 年，恐來不及緩解基板緊缺。",
+      "post_url": "https://x.com/QQ_Timmy/status/2136709448680738983",
+      "tw_stocks": [
+       {
+        "code": "3081",
+        "name": "聯亞"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Marvell",
+        "ticker": "MRVL"
+       },
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       },
+       {
+        "name": "JX 金屬",
+        "ticker": "5016.T"
+       }
+      ],
+      "tw_note": "聯亞做磷化銦磊晶，受惠光引擎用雷射需求；但基板若持續緊缺，也會限制其出貨。原文點名的台廠是上詮、大立光，不在當日 Top 30。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/26",
+      "summary": "雲南鍺業擬募資最高人民幣 36.25 億元，多數用於建置折合 6 吋年產 100 萬片的磷化銦基板產能，規模接近 AXT 2027 年全年產出，Wedbush 示警中國可能供給過剩；但未公布建廠時程，最快約 2028 年開出，且出口美國仍需許可證。",
+      "post_url": "https://x.com/QQ_Timmy/status/2136704664234287479",
+      "tw_stocks": [
+       {
+        "code": "3081",
+        "name": "聯亞"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "雲南鍺業",
+        "ticker": "002428.SZ"
+       },
+       {
+        "name": "AXT",
+        "ticker": "AXTI"
+       }
+      ],
+      "tw_note": "磷化銦基板是聯亞磊晶的主要原料，新增供給長期可緩解缺料，但也可能削弱缺料帶來的議價題材，短期影響有限。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/27",
+      "summary": "Marvell 併購 Lumentum 案（估約 499 億美元）收到美國 FTC 第二次資料要求，審查期拉長但不等於否決；交易最終期限 2027/11/1，若只差監管核准可延至 2028/8/1，還須通過中國反壟斷審查。作者認為審查拖長可能讓雲端客戶提早找第二供應來源。",
+      "post_url": "https://x.com/Leoskie_L/status/2137054115842949595",
+      "tw_stocks": [
+       {
+        "code": "3081",
+        "name": "聯亞"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Marvell",
+        "ticker": "MRVL"
+       },
+       {
+        "name": "Lumentum",
+        "ticker": "LITE"
+       },
+       {
+        "name": "Coherent",
+        "ticker": "COHR"
+       },
+       {
+        "name": "Applied Optoelectronics",
+        "ticker": "AAOI"
+       }
+      ],
+      "tw_note": "作者以聯亞作為台灣雷射磊晶廠的對照，同時明說文件未點名、不能視為確定受惠者。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "記憶體",
+    "items": [
+     {
+      "date": "12/26",
+      "summary": "美光財報創高、盤後卻跌約 6%，作者認為記憶體正從景氣循環轉為多年長約生意：剩餘履約義務單季增 380 億至 1,720 億美元，認列期延長到 7 年，策略長約增至 29 份，2027 年 HBM 已售罄。但消費性 DRAM 開始鬆動，且傳部分中國客戶下調長約採購量約 20%。",
+      "metrics": [
+       {
+        "label": "FY27 Q1營收",
+        "value": "美光 636.13億美元，年增366%"
+       },
+       {
+        "label": "毛利率",
+        "value": "美光 FY27 Q1 87.0%（Non-GAAP）"
+       }
+      ],
+      "reply_note": "1,720 億美元是以合約最低價計算的保守數字，不等於未來營收；單季 136.55 億美元客戶保證金屬融資現金流，多在 2028–2033 年退還。",
+      "post_url": "https://x.com/Leoskie_L/status/2136820267406250349",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "美光 Micron",
+        "ticker": "MU"
+       },
+       {
+        "name": "SK 海力士",
+        "ticker": "000660.KS"
+       },
+       {
+        "name": "三星電子",
+        "ticker": "005930.KS"
+       }
+      ],
+      "tw_note": "文中把南亞科列為台系供應鏈，訂單節奏看大廠長約續簽與擴產；大廠產能被長約鎖住對供給有利，但消費性 DRAM 轉弱是風險。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/27",
+      "summary": "SK 海力士宣布完成 HBM4E 開發，並提前量產 8 層 32GB 產品，單腳位速度逾 16Gbps、功耗效率較 HBM4 提升逾 20%；客戶需求正轉向 8 層規格，基礎裸晶採 12 奈米製程，12 層版本 6 月已送樣。",
+      "post_url": "https://x.com/QQ_Timmy/status/2137009447738409092",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "SK 海力士",
+        "ticker": "000660.KS"
+       }
+      ],
+      "tw_note": "SK 海力士 HBM4 的基礎裸晶採用台積電 12 奈米級製程；本次公告未說明 HBM4E 的代工廠，先前也曾傳評估英特爾，關聯待確認。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "半導體封測",
+    "items": [
+     {
+      "date": "12/26",
+      "summary": "TrendForce 預估 2027 年 HBM 營收市占：三星由 34% 升至 40% 居首，SK 海力士由 45% 降至 32%，美光升至 23%。海力士出貨仍成長，占比下滑主因是與輝達的長期合作壓住合約價漲幅，整體 HBM 供給仍相對緊。",
+      "reply_note": "補充這是營收市占而非出貨量市占；2027 年三家合計僅 95%，原文未解釋差額，也未說明海力士報價比同業低多少。",
+      "post_url": "https://x.com/Leoskie_L/status/2136661528514601249",
+      "tw_stocks": [
+       {
+        "code": "3711",
+        "name": "日月光投控"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "SK 海力士",
+        "ticker": "000660.KS"
+       },
+       {
+        "name": "三星電子",
+        "ticker": "005930.KS"
+       },
+       {
+        "name": "美光 Micron",
+        "ticker": "MU"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "作者推論日月光投控等封測廠較跟出貨顆數走，而非記憶體廠的營收市占，三大廠出貨增加時受影響較小；此為推論，無訂單佐證。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/26",
+      "summary": "檢測設備商 Onto 在分析師日表示，2026 年先進封裝業務年增逾 80%，截至 12/14 在手訂單 15 億美元、相當於全年營收；面板級封裝設備 2026 年營收翻倍、2027 年再增逾 50%。",
+      "metrics": [
+       {
+        "label": "2026營收",
+        "value": "Onto 約14.9億美元，年增48%"
+       },
+       {
+        "label": "毛利率",
+        "value": "Onto 4Q26預估58.1%（2025財年54.6%）"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2136841795044839445",
+      "tw_stocks": [
+       {
+        "code": "3711",
+        "name": "日月光投控"
+       },
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Onto Innovation",
+        "ticker": "ONTO"
+       }
+      ],
+      "tw_note": "Onto 稱全球前五大封測廠與前五大半導體廠都是客戶（未具名）；設備訂單大增反映先進封裝擴產，與日月光投控、台積電的 CoWoS 等業務同方向。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "IC設計",
+    "items": [
+     {
+      "date": "12/26",
+      "summary": "OpenAI 的 GPT-Ada 除了控制機器人，也能從零設計 64 位元 RISC-V 處理器，模擬吞吐量達參考核心 5 倍，但尚未投片。文中認為機器人落地需要邊緣運算與網通晶片，模擬算力則可能成為輝達的第三種算力需求。",
+      "post_url": "https://x.com/QQ_Timmy/status/2136726960483291625",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       },
+       {
+        "code": "2379",
+        "name": "瑞昱"
+       },
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "原文列為理論受惠：聯發科（邊緣 AI 運算）、瑞昱（網通）、台積電（AI 晶片製造與封裝）；但 AI 自動設計晶片對設計業者也是長期變數。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/26",
+      "summary": "韓媒報導 SK 海力士內定商品規劃副社長姜旭成出任台灣 AI 研究中心研發高管，他曾規劃 HBM、HBF、CXL 與 PIM，目標是把合作擴大到台積電以外的台灣企業與學研。目前尚無任何台廠被證實開始共同研究。",
+      "reply_note": "作者強調「內定」與「據悉常駐」都非正式公告，聯合研究寫的是預計，不是已簽約。",
+      "post_url": "https://x.com/Leoskie_L/status/2136768231704862965",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       },
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "SK 海力士",
+        "ticker": "000660.KS"
+       }
+      ],
+      "tw_note": "聯發科是報導描述台灣聚落時舉的無晶圓廠例子，台積電為既有盟友；合作仍是預計階段。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "晶圓代工",
+    "items": [
+     {
+      "date": "12/27",
+      "summary": "摩根大通整理 AI 加速器的五種融資模式：博通與多家金融機構成立 630 億美元平台，購買自家設計的 XPU 租給 Anthropic，首期 350 億美元；輝達與多家機構推動逾 5,000 億美元算力融資；SpaceX 簽約約 400 億美元租用 Vera Rubin。報告也估 GPU 殘值到 2028 年降至 52%–64%。",
+      "post_url": "https://x.com/BlueJay87476298/status/2137064348514451945",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       },
+       {
+        "name": "Apollo",
+        "ticker": "APO"
+       },
+       {
+        "name": "SpaceX",
+        "ticker": "SPCX"
+       }
+      ],
+      "tw_note": "博通 XPU 與輝達 GPU 主要由台積電代工，融資到位有助支撐晶片採購；但殘值快速下滑與客戶信用是風險。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "AI伺服器ODM",
+    "items": [
+     {
+      "date": "12/27",
+      "summary": "美國伺服器類進口第三季合計 1,020 億美元，墨西哥 595 億（占 58%）、台灣 275 億（27%），但差距主要來自台廠在墨西哥做最後組裝的原產地計算。墨西哥提議改記為自台灣進口，尚未定案，台灣官員質疑可行性。",
+      "post_url": "https://x.com/Leoskie_L/status/2137137162692841654",
+      "tw_stocks": [
+       {
+        "code": "6669",
+        "name": "緯穎"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "緯穎與鴻海、廣達、緯創都是把最後組裝放在墨西哥的台廠；數字反映產地移轉而非掉單，後續留意原產地規則變化。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/26",
+      "summary": "SemiAnalysis 年終展望：2027 年新增 50GW 資料中心已成共識，焦點轉向 2028 年。領先指標顯示新建需求略降、中國客戶需求明顯消退，SpaceX 卻大量增加供給；預期部分新興雲端業者 2027 年陷入困境，CoreWeave 相對穩健。",
+      "post_url": "https://x.com/QQ_Timmy/status/2136705297159004264",
+      "tw_stocks": [
+       {
+        "code": "6669",
+        "name": "緯穎"
+       },
+       {
+        "code": "3017",
+        "name": "奇鋐"
+       },
+       {
+        "code": "2308",
+        "name": "台達電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "CoreWeave",
+        "ticker": "CRWV"
+       },
+       {
+        "name": "SpaceX",
+        "ticker": "SPCX"
+       },
+       {
+        "name": "Oracle",
+        "ticker": "ORCL"
+       }
+      ],
+      "tw_note": "緯穎（伺服器）、奇鋐（液冷）、台達電（電源）出貨跟著資料中心建置走：2027 年能見度高，2028 年需求降溫是觀察點。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "伺服器電源",
+    "items": [
+     {
+      "date": "12/27",
+      "summary": "摩根士丹利提出 2027 年十一大投資主題，七個直接與 AI 有關：2026–2028 年美國預計缺電 38GW，興建這段期間的 AI 產能需 5.1 兆美元，看好 Vertiv、GE Vernova 等電力與資料中心設備公司。",
+      "post_url": "https://x.com/QQ_Timmy/status/2137131478714912877",
+      "tw_stocks": [
+       {
+        "code": "2308",
+        "name": "台達電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Vertiv",
+        "ticker": "VRT"
+       },
+       {
+        "name": "GE Vernova",
+        "ticker": "GEV"
+       },
+       {
+        "name": "Bloom Energy",
+        "ticker": "BE"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "台達電供應 AI 伺服器與資料中心電源、散熱設備，與 Vertiv 屬同一設備領域，缺電與擴建題材方向一致；原文未點名台廠。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "資安/軟體",
+    "items": [
+     {
+      "date": "12/26",
+      "summary": "財報狗節目討論 AI 讓攻擊成本大降，防禦需求推升資安股與散戶熱度，近期需求集中在防火牆、端點偵測、弱點防護與事後復原；但實際營收貢獻仍小，不少後量子加密升級不另收費，且業者帶有系統整合與人力服務成分。",
+      "post_url": "https://x.com/QQ_Timmy/status/2136706812300902763",
+      "tw_stocks": [
+       {
+        "code": "7765",
+        "name": "中華資安"
+       }
+      ],
+      "tw_note": "節目點名中華資安等台灣資安股：題材熱，但營收尚未明顯反映，評價需留意。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/26",
+      "summary": "SemiAnalysis 分析師預測，到 2027 年底資安支出會大到成為政府支出中值得關注的一部分，並以法國為例押注成長 10 倍以上；同場另一方認為政府未必花得出去，押 9 倍以下。",
+      "post_url": "https://x.com/QQ_Timmy/status/2136705297159004264",
+      "tw_stocks": [
+       {
+        "code": "7765",
+        "name": "中華資安"
+       }
+      ],
+      "tw_note": "中華資安以政府與企業資安服務為主，各國政府提高資安預算有利產業需求；此為節目預測，非台灣預算數字。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   }
+  ]
  },
  "sector_flows": {
   "last_week": [
@@ -1773,51 +2380,51 @@
  },
  "today_focus": [
   {
+   "source": "鉅亨網",
    "tag": "總經",
    "text": "美國11月核心PCE年增3.4%，為2023年11月以來最大漲幅，市場押注Fed明年1月續升息的機率升至85%；Fed本週將公布12月會議紀要，美股本週只有四個交易日",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6705809"
   },
   {
+   "source": "自由財經",
    "tag": "國際",
    "text": "川普表示將簽署對中晶片出口管制法案，分析指北京可能以管制稀土、光模組出口及制裁配合企業三招反制；中國光模組占全球出貨量三分之二，若設限恐延宕美國新建AI資料中心",
-   "source": "自由財經",
    "url": "https://ec.ltn.com.tw/article/breakingnews/5685215"
   },
   {
+   "source": "工商時報",
    "tag": "美股",
    "text": "輝達計畫對區域型雲端業者的下一代Vera Rubin平台改採「只租不賣」並分潤GPU租金，條件仍在協商；法人指以大型CSP為主的台灣ODM廠影響較小，品牌廠面臨較高的出口審查與訂單不確定性",
-   "source": "工商時報",
    "url": "https://www.ctee.com.tw/news/20261227700535-430201"
   },
   {
+   "source": "鉅亨網",
    "tag": "台股",
    "text": "Counterpoint估台積電2026年營收達1,760億美元、年增約44%，並貢獻第四季全球純晶圓代工近九成新增營收；CoWoS需求持續超過供給，2027年2奈米系列產能預計增加一倍以上",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6705457"
   },
   {
+   "source": "鉅亨網",
    "tag": "美股",
    "text": "摩根大通統計主要AI實驗室已宣布的算力合作約43.86GW，輝達GPU占28%，博通客製晶片、亞馬遜Trainium與Google TPU合計約52.4%；此為規劃部署容量，不等於實際出貨市占",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6705441"
   },
   {
+   "source": "自由財經",
    "tag": "總經",
    "text": "高盛預測記憶體價格在今年飆漲約300%後，2027年第四季年增率將放緩至10%至15%，2028年第四季轉為年減約15%；AI相關成本目前約使美國核心PCE通膨增加0.5個百分點",
-   "source": "自由財經",
    "url": "https://ec.ltn.com.tw/article/breakingnews/5685023"
   },
   {
+   "source": "鉅亨網",
    "tag": "國際",
    "text": "美國軍艦出現在古巴北部海岸外僅12公里，逾12架空中加油機飛往佛州，川普政府對哈瓦那言論轉趨強硬；目前沒有官方消息證實即將動武，跨黨派議員反對未經國會授權出兵",
-   "source": "鉅亨網",
    "url": "https://news.cnyes.com/news/id/6705754"
   },
   {
+   "source": "經濟日報",
    "tag": "國際",
    "text": "以色列空襲貝魯特南部，真主黨證實參謀總長阿布伊薩身亡；這是以國新總理艾森科特12月10日上任以來首度對黎巴嫩發動重大攻擊，也是6月停火生效後最接近貝魯特的一次空襲",
-   "source": "經濟日報",
    "url": "https://money.udn.com/money/story/5599/9964693"
   }
  ],
