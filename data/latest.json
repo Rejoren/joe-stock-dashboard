@@ -1,2893 +1,1083 @@
 {
  "date": "2026-12-31",
  "generated_at": "2026-12-31T09:40:57Z",
- "otc_index": 302.22,
- "otc_change": 2.26,
- "otc_change_pct": 0.75,
- "otc_ma5": 296.4,
- "otc_ma20": 299.68,
- "otc_ma60": 334.24,
- "light": "green",
- "light_reason": "櫃買指數站上5MA與20MA，但仍在60MA之下約9.6%，均線空頭排列、季線續降，維持防禦",
- "today_focus": [
-  {
-   "tag": "總經",
-   "text": "Fed公布12月會議紀要偏鷹：所有與會官員支持當月升息1碼，幾乎全體認為仍需進一步升息，兩名官員曾考慮一次升2碼；利率期貨市場押注明年1月及3月各再升息1碼",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6709690"
-  },
-  {
-   "tag": "美股",
-   "text": "美股30日三大指數連3日收黑，道瓊跌493.43點失守5萬點，那斯達克跌0.83%、標普500跌0.84%、費半跌1.49%；輝達跌2.46%、Meta跌2.34%，台積電ADR跌0.35%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6709348"
-  },
-  {
-   "tag": "台股",
-   "text": "台股31日封關日一度重挫逾580點，終場跌240.64點收38835.27點，成交值5356.59億元；台積電最後一盤遭砍5265張、收跌1.15%報2150元。全年漲9871.67點、約34.1%，創史上最大年度漲點",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6710172"
-  },
-  {
-   "tag": "台股",
-   "text": "經濟部長龔明鑫談美國晶片管制法案：輸美AI伺服器多在台灣、墨西哥或美國組裝，東南亞組裝銷美比例極低，對台廠實際影響有限，後續關鍵在美國行政部門如何執行",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6710329"
-  },
-  {
-   "tag": "國際",
-   "text": "美國2027年1月1日起對進口精煉銅課徵15%關稅，2028年再升至30%，未來幾周並可能納入更多銅衍生產品；消息帶動倫敦銅價一度漲8.5%至每噸13029.5美元、紐約銅價一度大漲18%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6710123"
-  },
-  {
-   "tag": "國際",
-   "text": "美軍空襲古巴後兩天，川普30日再度召集國安高層商討伊朗下一步，知情人士稱正考慮數日內重啟大規模軍事行動、迫使德黑蘭重返談判，但尚未做出最終決定",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6709806"
-  },
-  {
-   "tag": "美股",
-   "text": "美光30日再跌1.98%收698.22美元，連8個交易日收黑、累計重挫18.8%，為逾11年最長跌勢；TrendForce估2027年第一季NAND合約價季跌3%至8%，傳統DRAM合約價季漲3%至8%",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6709748"
-  },
-  {
-   "tag": "總經",
-   "text": "新台幣31日封關收33.088元、貶3.8分，為2003年以來最低封關價，全年貶約5.2%；反映外資台股獲利了結並匯出，法人關注2027年是否下探33.8元",
-   "source": "鉅亨網",
-   "url": "https://news.cnyes.com/news/id/6710408"
-  }
- ],
- "upcoming_events": [
-  {
-   "date": "01/01",
-   "event": "元旦，台股與美股休市；台股1/4（一）為2027年開始交易日"
-  },
-  {
-   "date": "01/01",
-   "event": "川普揚言自1/1起將加拿大汽車及零組件關稅提高至50%，正式命令尚未簽署，期限可能短期延後"
-  },
-  {
-   "date": "01/01",
-   "event": "美國開始對進口精煉銅課徵15%關稅（2028年升至30%）"
-  },
-  {
-   "date": "01/02",
-   "event": "美國《2026年出口管制現代化法案》依彭博報導預計1/2正式成為法律（川普不簽署也不否決），中國表示將分階段反制"
-  },
-  {
-   "date": "01/03",
-   "event": "美國新一屆國會開議，民主黨掌眾院，首100小時議程含廢除川普關稅、終止對伊朗軍事行動"
-  },
-  {
-   "date": "01/04",
-   "event": "CES 2027媒體日與CES Unveiled（1/4–5，美國拉斯維加斯），正式展期1/6–9；AI、機器人與智慧汽車為主軸，媒體報導黃仁勳預計1/5舉辦媒體及分析師活動；鴻海首度參展"
-  },
-  {
-   "date": "01/04",
-   "event": "美國12月ISM製造業指數公布（台北時間23:00）"
-  },
-  {
-   "date": "01/05",
-   "event": "美國USTR新一輪關稅方案（14個貿易夥伴）書面意見截止"
-  },
-  {
-   "date": "01/07",
-   "event": "大立光線上法說會（14:30），說明第四季營運與第一季展望，CPO布局為焦點"
-  },
-  {
-   "date": "01/08",
-   "event": "美國12月非農就業與失業率公布（台北時間21:30）"
-  },
-  {
-   "date": "01/10",
-   "event": "美國暫緩實施出口管制「子公司規則」原訂到期日（美中貿易休兵已延至7/10，此規則是否同步展延未明）"
-  },
-  {
-   "date": "01/10",
-   "event": "台積電12月營收公布（依慣例每月10日前後，日期未正式公布）"
-  },
-  {
-   "date": "01/13",
-   "event": "美國12月CPI公布（台北時間21:30），為1月FOMC（1/26–27）前最後一份CPI"
-  },
-  {
-   "date": "01/13",
-   "event": "南亞科法說會，聚焦DRAM報價與5A新廠量產進度"
-  },
-  {
-   "date": "01/14",
-   "event": "台積電第四季法說會，聚焦2027年資本支出與先進製程報價"
-  },
-  {
-   "date": "01/18",
-   "event": "美國馬丁路德金恩日，美股休市"
-  },
-  {
-   "date": "01/20",
-   "event": "台指期貨/選擇權1月合約結算日（每月第三個星期三）"
-  },
-  {
-   "date": "01/22",
-   "event": "日本央行公布利率決議（1/21–22會議）"
-  },
-  {
-   "date": "01/25",
-   "event": "美國USTR新一輪關稅方案（14個貿易夥伴）公開聽證會開始"
-  },
-  {
-   "date": "01/28",
-   "event": "Fed公布FOMC利率決議（1/26–27會議，台北時間1/28凌晨），市場押注再升息1碼"
-  },
-  {
-   "date": "1月下旬",
-   "event": "美股科技巨頭財報季（Microsoft、Meta、Tesla等依慣例於1月下旬起陸續公布，外部網站預估約1/26–27，日期未正式公布），聚焦2027年AI資本支出展望"
-  }
- ],
- "rumors": {
-  "sources": [
-   "@QQ_Timmy",
-   "@BlueJay87476298",
-   "@mingchikuo",
-   "@Leoskie_L"
-  ],
-  "window": [
-   "2026-12-30",
-   "2026-12-31"
-  ],
-  "status": "pending",
-  "groups": []
- },
- "top50_sectors": [
-  {
-   "sector": "PCB/載板",
-   "count": 2,
-   "stocks": [
-    {
-     "code": "3037",
-     "name": "欣興"
-    },
-    {
-     "code": "3189",
-     "name": "景碩"
-    }
-   ]
-  },
-  {
-   "sector": "銅箔基板/PCB材料",
-   "count": 2,
-   "stocks": [
-    {
-     "code": "1303",
-     "name": "南亞"
-    },
-    {
-     "code": "2383",
-     "name": "台光電"
-    }
-   ]
-  },
-  {
-   "sector": "記憶體",
-   "count": 2,
-   "stocks": [
-    {
-     "code": "8299",
-     "name": "群聯"
-    },
-    {
-     "code": "2408",
-     "name": "南亞科"
-    }
-   ]
-  },
-  {
-   "sector": "IC設計",
-   "count": 4,
-   "stocks": [
-    {
-     "code": "2454",
-     "name": "聯發科"
-    },
-    {
-     "code": "2379",
-     "name": "瑞昱"
-    },
-    {
-     "code": "3443",
-     "name": "創意"
-    },
-    {
-     "code": "3661",
-     "name": "世芯-KY"
-    }
-   ]
-  },
-  {
-   "sector": "機器人/自動化",
-   "count": 2,
-   "stocks": [
-    {
-     "code": "2464",
-     "name": "盟立"
-    },
-    {
-     "code": "2049",
-     "name": "上銀"
-    }
-   ]
-  },
-  {
-   "sector": "網通設備",
-   "count": 2,
-   "stocks": [
-    {
-     "code": "6285",
-     "name": "啟碁"
-    },
-    {
-     "code": "2345",
-     "name": "智邦"
-    }
-   ]
-  }
- ],
- "top30": [
-  {
-   "rank": 1,
-   "code": "2330",
-   "market": "市",
-   "name": "台積電",
-   "price": 2150,
-   "open": 2140,
-   "high": 2165,
-   "low": 2135,
-   "change_pct": -1.15,
-   "turnover": "391.5億",
-   "market_cap": "55.75兆",
-   "theme": "晶圓代工(先進製程)",
-   "inst": {
-    "foreign_streak": -1,
-    "trust_streak": 5,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": -4.25,
-    "yoy": 63.52
-   }
-  },
-  {
-   "rank": 2,
-   "code": "3037",
-   "market": "市",
-   "name": "欣興",
-   "price": 627,
-   "open": 604,
-   "high": 646,
-   "low": 600,
-   "change_pct": -0.63,
-   "turnover": "196.6億",
-   "market_cap": "1.03兆",
-   "theme": "ABF載板",
-   "inst": {
-    "foreign_streak": -2,
-    "trust_streak": 2,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 4.03,
-    "yoy": 71.13
-   }
-  },
-  {
-   "rank": 3,
-   "code": "1303",
-   "market": "市",
-   "name": "南亞",
-   "price": 181.5,
-   "open": 186.5,
-   "high": 186.5,
-   "low": 178,
-   "change_pct": -6.44,
-   "turnover": "160.1億",
-   "market_cap": "1.44兆",
-   "theme": "電子材料(CCL/玻纖布)",
-   "rank_up": 8,
-   "inst": {
-    "foreign_streak": -1,
-    "trust_streak": -10,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 9.13,
-    "yoy": 80.46
-   }
-  },
-  {
-   "rank": 4,
-   "code": "8299",
-   "market": "櫃",
-   "name": "群聯",
-   "price": 1845,
-   "open": 1780,
-   "high": 1965,
-   "low": 1780,
-   "change_pct": 2.22,
-   "turnover": "155.3億",
-   "market_cap": "4085.6億",
-   "theme": "記憶體控制IC",
-   "rank_up": 13,
-   "inst": {
-    "foreign_streak": -2,
-    "trust_streak": 4,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": -4.17,
-    "yoy": 330.32
-   }
-  },
-  {
-   "rank": 5,
-   "code": "2454",
-   "market": "市",
-   "name": "聯發科",
-   "price": 3740,
-   "open": 3665,
-   "high": 3765,
-   "low": 3640,
-   "change_pct": 0.54,
-   "turnover": "145.6億",
-   "market_cap": "6.00兆",
-   "theme": "IC設計/AI ASIC",
-   "inst": {
-    "foreign_streak": -1,
-    "trust_streak": -1,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 29.94,
-    "yoy": 52.47
-   }
-  },
-  {
-   "rank": 6,
-   "code": "3105",
-   "market": "櫃",
-   "name": "穩懋",
-   "price": 562,
-   "open": 551,
-   "high": 575,
-   "low": 548,
-   "change_pct": -0.71,
-   "turnover": "142.4億",
-   "market_cap": "2382.5億",
-   "theme": "砷化鎵晶圓代工",
-   "inst": {
-    "foreign_streak": -1,
-    "trust_streak": 6,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 2.32,
-    "yoy": 29.84
-   }
-  },
-  {
-   "rank": 7,
-   "code": "6488",
-   "market": "櫃",
-   "name": "環球晶",
-   "price": 604,
-   "open": 571,
-   "high": 628,
-   "low": 567,
-   "change_pct": 5.78,
-   "turnover": "129.0億",
-   "market_cap": "3189.8億",
-   "theme": "矽晶圓",
-   "inst": {
-    "foreign_streak": 1,
-    "trust_streak": 4,
-    "foreign_turn": true,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 5.69,
-    "yoy": 6.87
-   }
-  },
-  {
-   "rank": 8,
-   "code": "2464",
-   "market": "市",
-   "name": "盟立",
-   "price": 207.5,
-   "open": 200,
-   "high": 223.5,
-   "low": 198.5,
-   "change_pct": 1.97,
-   "turnover": "127.4億",
-   "market_cap": "475.7億",
-   "theme": "自動化搬運/機器人",
-   "inst": {
-    "foreign_streak": 1,
-    "trust_streak": 10,
-    "foreign_turn": true,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 6.59,
-    "yoy": 109.94
-   }
-  },
-  {
-   "rank": 9,
-   "code": "6285",
-   "market": "市",
-   "name": "啟碁",
-   "price": 288,
-   "open": 266.5,
-   "high": 295,
-   "low": 263,
-   "change_pct": 6.08,
-   "turnover": "125.3億",
-   "market_cap": "1420.7億",
-   "theme": "低軌衛星終端/網通",
-   "inst": {
-    "foreign_streak": 1,
-    "trust_streak": 2,
-    "foreign_turn": true,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": -2.41,
-    "yoy": 98.15
-   }
-  },
-  {
-   "rank": 10,
-   "code": "2379",
-   "market": "市",
-   "name": "瑞昱",
-   "price": 959,
-   "open": 904,
-   "high": 959,
-   "low": 904,
-   "change_pct": 4.58,
-   "turnover": "109.7億",
-   "market_cap": "4944.1億",
-   "theme": "網通/PC連網IC",
-   "rank_up": 4,
-   "inst": {
-    "foreign_streak": 10,
-    "trust_streak": -2,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 15.09,
-    "yoy": 55.14
-   }
-  },
-  {
-   "rank": 11,
-   "code": "2345",
-   "market": "市",
-   "name": "智邦",
-   "price": 1875,
-   "open": 1840,
-   "high": 1875,
-   "low": 1750,
-   "change_pct": 9.97,
-   "turnover": "107.7億",
-   "market_cap": "1.05兆",
-   "theme": "AI網通交換器",
-   "is_new": true,
-   "inst": {
-    "foreign_streak": 1,
-    "trust_streak": 5,
-    "foreign_turn": true,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 4.33,
-    "yoy": 106.6
-   }
-  },
-  {
-   "rank": 12,
-   "code": "2049",
-   "market": "市",
-   "name": "上銀",
-   "price": 396.5,
-   "open": 384.5,
-   "high": 406.5,
-   "low": 375.5,
-   "change_pct": 2.72,
-   "turnover": "80.1億",
-   "market_cap": "1402.8億",
-   "theme": "線性滑軌/機器人",
-   "is_new": true,
-   "inst": {
-    "foreign_streak": -2,
-    "trust_streak": 2,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 1.82,
-    "yoy": 32.99
-   }
-  },
-  {
-   "rank": 13,
-   "code": "3443",
-   "market": "市",
-   "name": "創意",
-   "price": 6810,
-   "open": 6800,
-   "high": 6920,
-   "low": 6695,
-   "change_pct": -0.66,
-   "turnover": "79.4億",
-   "market_cap": "9126.2億",
-   "theme": "AI ASIC設計",
-   "inst": {
-    "foreign_streak": -2,
-    "trust_streak": -1,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 1.99,
-    "yoy": 118.52
-   }
-  },
-  {
-   "rank": 14,
-   "code": "2308",
-   "market": "市",
-   "name": "台達電",
-   "price": 1115,
-   "open": 1080,
-   "high": 1125,
-   "low": 1075,
-   "change_pct": 2.29,
-   "turnover": "76.6億",
-   "market_cap": "2.90兆",
-   "theme": "AI伺服器電源",
-   "rank_up": 1,
-   "inst": {
-    "foreign_streak": -2,
-    "trust_streak": 3,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": -3.62,
-    "yoy": 42.37
-   }
-  },
-  {
-   "rank": 15,
-   "code": "3189",
-   "market": "市",
-   "name": "景碩",
-   "price": 393.5,
-   "open": 380,
-   "high": 404.5,
-   "low": 377,
-   "change_pct": -0.51,
-   "turnover": "73.5億",
-   "market_cap": "2073.4億",
-   "theme": "ABF載板",
-   "inst": {
-    "foreign_streak": -3,
-    "trust_streak": -2,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 1.94,
-    "yoy": 55.39
-   }
-  },
-  {
-   "rank": 16,
-   "code": "3029",
-   "market": "市",
-   "name": "零壹",
-   "price": 194,
-   "open": 184.5,
-   "high": 199,
-   "low": 183,
-   "change_pct": 5.15,
-   "turnover": "72.8億",
-   "market_cap": "324.0億",
-   "theme": "資安解決方案代理",
-   "rank_up": 9,
-   "inst": {
-    "foreign_streak": 1,
-    "trust_streak": 1,
-    "foreign_turn": true,
-    "trust_turn": true
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 1.63,
-    "yoy": 120.01
-   }
-  },
-  {
-   "rank": 17,
-   "code": "3661",
-   "market": "市",
-   "name": "世芯-KY",
-   "price": 3965,
-   "open": 3850,
-   "high": 4040,
-   "low": 3835,
-   "change_pct": 1.15,
-   "turnover": "72.3億",
-   "market_cap": "3426.1億",
-   "theme": "AI ASIC設計",
-   "inst": {
-    "foreign_streak": -3,
-    "trust_streak": 2,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 2.77,
-    "yoy": 520.88
-   }
-  },
-  {
-   "rank": 18,
-   "code": "2408",
-   "market": "市",
-   "name": "南亞科",
-   "price": 272.5,
-   "open": 275,
-   "high": 280,
-   "low": 272.5,
-   "change_pct": -3.88,
-   "turnover": "67.2億",
-   "market_cap": "9401.8億",
-   "theme": "記憶體(DRAM)",
-   "inst": {
-    "foreign_streak": -2,
-    "trust_streak": -2,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 1.83,
-    "yoy": 365.43
-   }
-  },
-  {
-   "rank": 19,
-   "code": "2383",
-   "market": "市",
-   "name": "台光電",
-   "price": 3370,
-   "open": 3325,
-   "high": 3455,
-   "low": 3315,
-   "change_pct": -1.32,
-   "turnover": "66.6億",
-   "market_cap": "1.21兆",
-   "theme": "CCL銅箔基板",
-   "inst": {
-    "foreign_streak": -3,
-    "trust_streak": 3,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 8.33,
-    "yoy": 226.13
-   }
-  },
-  {
-   "rank": 20,
-   "code": "3008",
-   "market": "市",
-   "name": "大立光",
-   "price": 4355,
-   "open": 4150,
-   "high": 4470,
-   "low": 4150,
-   "change_pct": 3.44,
-   "turnover": "64.1億",
-   "market_cap": "5696.3億",
-   "theme": "CPO光學(FAU)",
-   "is_new": true,
-   "inst": {
-    "foreign_streak": -4,
-    "trust_streak": 4,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": -14.82,
-    "yoy": -6.28
-   }
-  },
-  {
-   "rank": 21,
-   "code": "2603",
-   "market": "市",
-   "name": "長榮",
-   "price": 271,
-   "open": 269.5,
-   "high": 272,
-   "low": 262.5,
-   "change_pct": 0.56,
-   "turnover": "63.2億",
-   "market_cap": "5867.3億",
-   "theme": "貨櫃航運",
-   "is_new": true,
-   "inst": {
-    "foreign_streak": 2,
-    "trust_streak": -1,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": -5.36,
-    "yoy": 83.56
-   }
-  },
-  {
-   "rank": 22,
-   "code": "3017",
-   "market": "市",
-   "name": "奇鋐",
-   "price": 2385,
-   "open": 2415,
-   "high": 2420,
-   "low": 2320,
-   "change_pct": -2.25,
-   "turnover": "61.8億",
-   "market_cap": "9408.3億",
-   "theme": "散熱模組(液冷)",
-   "rank_up": 2,
-   "inst": {
-    "foreign_streak": 2,
-    "trust_streak": -2,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 9.17,
-    "yoy": 38.82
-   }
-  },
-  {
-   "rank": 23,
-   "code": "3529",
-   "market": "櫃",
-   "name": "力旺",
-   "price": 4035,
-   "open": 3980,
-   "high": 4080,
-   "low": 3905,
-   "change_pct": 1.38,
-   "turnover": "60.2億",
-   "market_cap": "3013.6億",
-   "theme": "IP矽智財",
-   "inst": {
-    "foreign_streak": -4,
-    "trust_streak": 8,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": -47.75,
-    "yoy": 9.73
-   }
-  },
-  {
-   "rank": 24,
-   "code": "3163",
-   "market": "櫃",
-   "name": "波若威",
-   "price": 404.5,
-   "open": 405,
-   "high": 424,
-   "low": 398,
-   "change_pct": 3.59,
-   "turnover": "58.6億",
-   "market_cap": "382.8億",
-   "theme": "光纖被動元件",
-   "is_new": true,
-   "inst": {
-    "foreign_streak": 4,
-    "trust_streak": -1,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 50.2,
-    "yoy": 45.83
-   }
-  },
-  {
-   "rank": 25,
-   "code": "2887",
-   "market": "市",
-   "name": "台新新光金",
-   "price": 30.65,
-   "open": 31.35,
-   "high": 31.35,
-   "low": 29.9,
-   "change_pct": -2.7,
-   "turnover": "58.4億",
-   "market_cap": "7697.8億",
-   "theme": "金控(壽險/銀行)",
-   "is_new": true,
-   "inst": {
-    "foreign_streak": 1,
-    "trust_streak": -1,
-    "foreign_turn": true,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": -30.09,
-    "yoy": -54.91
-   }
-  },
-  {
-   "rank": 26,
-   "code": "2368",
-   "market": "市",
-   "name": "金像電",
-   "price": 619,
-   "open": 601,
-   "high": 624,
-   "low": 596,
-   "change_pct": -0.48,
-   "turnover": "55.3億",
-   "market_cap": "3284.4億",
-   "theme": "伺服器PCB",
-   "rank_up": 2,
-   "inst": {
-    "foreign_streak": 1,
-    "trust_streak": -9,
-    "foreign_turn": true,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": -5.48,
-    "yoy": 71.8
-   }
-  },
-  {
-   "rank": 27,
-   "code": "2881",
-   "market": "市",
-   "name": "富邦金",
-   "price": 127,
-   "open": 126.5,
-   "high": 129,
-   "low": 124.5,
-   "change_pct": -0.78,
-   "turnover": "52.1億",
-   "market_cap": "1.78兆",
-   "theme": "金控(壽險/銀行)",
-   "is_new": true,
-   "inst": {
-    "foreign_streak": -2,
-    "trust_streak": 3,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 19.03,
-    "yoy": -71.05
-   }
-  },
-  {
-   "rank": 28,
-   "code": "4979",
-   "market": "櫃",
-   "name": "華星光",
-   "price": 305,
-   "open": 309.5,
-   "high": 318.5,
-   "low": 305,
-   "change_pct": -3.17,
-   "turnover": "52.1億",
-   "market_cap": "436.8億",
-   "theme": "光通訊模組",
-   "inst": {
-    "foreign_streak": -1,
-    "trust_streak": -1,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 2.42,
-    "yoy": 37.88
-   }
-  },
-  {
-   "rank": 29,
-   "code": "2303",
-   "market": "市",
-   "name": "聯電",
-   "price": 83,
-   "open": 82.6,
-   "high": 84.3,
-   "low": 82.4,
-   "change_pct": -1.19,
-   "turnover": "50.6億",
-   "market_cap": "1.05兆",
-   "theme": "成熟製程晶圓代工",
-   "is_new": true,
-   "inst": {
-    "foreign_streak": -2,
-    "trust_streak": 1,
-    "foreign_turn": false,
-    "trust_turn": true
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": -0.98,
-    "yoy": 17.49
-   }
-  },
-  {
-   "rank": 30,
-   "code": "4576",
-   "market": "市",
-   "name": "大銀微系統",
-   "price": 317.5,
-   "open": 296,
-   "high": 329.5,
-   "low": 294,
-   "change_pct": 4.79,
-   "turnover": "49.5億",
-   "market_cap": "380.4億",
-   "theme": "精密運動平台/直驅馬達",
-   "is_new": true,
-   "inst": {
-    "foreign_streak": -5,
-    "trust_streak": 1,
-    "foreign_turn": false,
-    "trust_turn": false
-   },
-   "revenue": {
-    "ym": "2026-11",
-    "mom": 4.46,
-    "yoy": 84.02
-   }
-  }
- ],
- "sector_flows": {
-  "today": [
-   {
-    "group": "記憶體",
-    "count": 2,
-    "net_yi": 34.61,
-    "avg_pct": -0.83,
-    "stocks": [
-     {
-      "code": "8299",
-      "name": "群聯",
-      "net_yi": 51.82,
-      "pct": 2.22
-     },
-     {
-      "code": "2408",
-      "name": "南亞科",
-      "net_yi": -17.21,
-      "pct": -3.88
-     }
-    ]
-   },
-   {
-    "group": "網通設備",
-    "count": 2,
-    "net_yi": 20.14,
-    "avg_pct": 8.03,
-    "stocks": [
-     {
-      "code": "2345",
-      "name": "智邦",
-      "net_yi": 12.89,
-      "pct": 9.97
-     },
-     {
-      "code": "6285",
-      "name": "啟碁",
-      "net_yi": 7.25,
-      "pct": 6.08
-     }
-    ]
-   },
-   {
-    "group": "機器人/自動化",
-    "count": 3,
-    "net_yi": 4.01,
-    "avg_pct": 3.16,
-    "stocks": [
-     {
-      "code": "2464",
-      "name": "盟立",
-      "net_yi": 6.17,
-      "pct": 1.97
-     },
-     {
-      "code": "2049",
-      "name": "上銀",
-      "net_yi": 1.36,
-      "pct": 2.72
-     },
-     {
-      "code": "4576",
-      "name": "大銀微系統",
-      "net_yi": -3.52,
-      "pct": 4.79
-     }
-    ]
-   },
-   {
-    "group": "CPO/光通訊",
-    "count": 3,
-    "net_yi": -6.02,
-    "avg_pct": 1.29,
-    "stocks": [
-     {
-      "code": "3163",
-      "name": "波若威",
-      "net_yi": -1.3,
-      "pct": 3.59
-     },
-     {
-      "code": "3008",
-      "name": "大立光",
-      "net_yi": -1.72,
-      "pct": 3.44
-     },
-     {
-      "code": "4979",
-      "name": "華星光",
-      "net_yi": -3.0,
-      "pct": -3.17
-     }
-    ]
-   },
-   {
-    "group": "IC設計",
-    "count": 5,
-    "net_yi": -7.43,
-    "avg_pct": 1.4,
-    "stocks": [
-     {
-      "code": "3529",
-      "name": "力旺",
-      "net_yi": 8.69,
-      "pct": 1.38
-     },
-     {
-      "code": "3661",
-      "name": "世芯-KY",
-      "net_yi": -1.02,
-      "pct": 1.15
-     },
-     {
-      "code": "2379",
-      "name": "瑞昱",
-      "net_yi": -1.54,
-      "pct": 4.58
-     },
-     {
-      "code": "3443",
-      "name": "創意",
-      "net_yi": -5.02,
-      "pct": -0.66
-     },
-     {
-      "code": "2454",
-      "name": "聯發科",
-      "net_yi": -8.54,
-      "pct": 0.54
-     }
-    ]
-   },
-   {
-    "group": "金融",
-    "count": 2,
-    "net_yi": -9.59,
-    "avg_pct": -1.74,
-    "stocks": [
-     {
-      "code": "2881",
-      "name": "富邦金",
-      "net_yi": -2.77,
-      "pct": -0.78
-     },
-     {
-      "code": "2887",
-      "name": "台新新光金",
-      "net_yi": -6.82,
-      "pct": -2.7
-     }
-    ]
-   },
-   {
-    "group": "PCB/載板",
-    "count": 3,
-    "net_yi": -15.84,
-    "avg_pct": -0.54,
-    "stocks": [
-     {
-      "code": "3189",
-      "name": "景碩",
-      "net_yi": 0.88,
-      "pct": -0.51
-     },
-     {
-      "code": "2368",
-      "name": "金像電",
-      "net_yi": -6.14,
-      "pct": -0.48
-     },
-     {
-      "code": "3037",
-      "name": "欣興",
-      "net_yi": -10.58,
-      "pct": -0.63
-     }
-    ]
-   },
-   {
-    "group": "銅箔基板/PCB材料",
-    "count": 2,
-    "net_yi": -38.47,
-    "avg_pct": -3.88,
-    "stocks": [
-     {
-      "code": "2383",
-      "name": "台光電",
-      "net_yi": -3.15,
-      "pct": -1.32
-     },
-     {
-      "code": "1303",
-      "name": "南亞",
-      "net_yi": -35.32,
-      "pct": -6.44
-     }
-    ]
-   },
-   {
-    "group": "晶圓代工",
-    "count": 2,
-    "net_yi": -66.84,
-    "avg_pct": -1.17,
-    "stocks": [
-     {
-      "code": "2303",
-      "name": "聯電",
-      "net_yi": -1.4,
-      "pct": -1.19
-     },
-     {
-      "code": "2330",
-      "name": "台積電",
-      "net_yi": -65.44,
-      "pct": -1.15
-     }
-    ]
-   }
-  ],
-  "this_week": [
-   {
-    "group": "記憶體",
-    "count": 2,
-    "net_yi": 110.55,
-    "avg_pct": 7.76,
-    "stocks": [
-     {
-      "code": "8299",
-      "name": "群聯",
-      "net_yi": 107.15,
-      "pct": 14.6
-     },
-     {
-      "code": "2408",
-      "name": "南亞科",
-      "net_yi": 3.4,
-      "pct": 0.93
-     }
-    ]
-   },
-   {
-    "group": "IC設計",
-    "count": 5,
-    "net_yi": 75.81,
-    "avg_pct": 6.73,
-    "stocks": [
-     {
-      "code": "2454",
-      "name": "聯發科",
-      "net_yi": 65.39,
-      "pct": 6.4
-     },
-     {
-      "code": "3529",
-      "name": "力旺",
-      "net_yi": 9.94,
-      "pct": 9.95
-     },
-     {
-      "code": "2379",
-      "name": "瑞昱",
-      "net_yi": 5.88,
-      "pct": 15.54
-     },
-     {
-      "code": "3443",
-      "name": "創意",
-      "net_yi": 5.05,
-      "pct": 5.66
-     },
-     {
-      "code": "3661",
-      "name": "世芯-KY",
-      "net_yi": -10.45,
-      "pct": -3.88
-     }
-    ]
-   },
-   {
-    "group": "網通設備",
-    "count": 2,
-    "net_yi": 23.13,
-    "avg_pct": 10.67,
-    "stocks": [
-     {
-      "code": "2345",
-      "name": "智邦",
-      "net_yi": 21.87,
-      "pct": 17.92
-     },
-     {
-      "code": "6285",
-      "name": "啟碁",
-      "net_yi": 1.26,
-      "pct": 3.41
-     }
-    ]
-   },
-   {
-    "group": "晶圓代工",
-    "count": 2,
-    "net_yi": 5.83,
-    "avg_pct": 1.14,
-    "stocks": [
-     {
-      "code": "2303",
-      "name": "聯電",
-      "net_yi": 11.15,
-      "pct": 0.85
-     },
-     {
-      "code": "2330",
-      "name": "台積電",
-      "net_yi": -5.32,
-      "pct": 1.42
-     }
-    ]
-   },
-   {
-    "group": "CPO/光通訊",
-    "count": 3,
-    "net_yi": 5.33,
-    "avg_pct": 15.25,
-    "stocks": [
-     {
-      "code": "3163",
-      "name": "波若威",
-      "net_yi": 3.85,
-      "pct": 19.85
-     },
-     {
-      "code": "4979",
-      "name": "華星光",
-      "net_yi": 3.48,
-      "pct": 13.38
-     },
-     {
-      "code": "3008",
-      "name": "大立光",
-      "net_yi": -2.0,
-      "pct": 12.53
-     }
-    ]
-   },
-   {
-    "group": "機器人/自動化",
-    "count": 3,
-    "net_yi": -0.18,
-    "avg_pct": 6.63,
-    "stocks": [
-     {
-      "code": "2464",
-      "name": "盟立",
-      "net_yi": 9.88,
-      "pct": 10.08
-     },
-     {
-      "code": "2049",
-      "name": "上銀",
-      "net_yi": -2.01,
-      "pct": 0.51
-     },
-     {
-      "code": "4576",
-      "name": "大銀微系統",
-      "net_yi": -8.05,
-      "pct": 9.29
-     }
-    ]
-   },
-   {
-    "group": "PCB/載板",
-    "count": 3,
-    "net_yi": -10.0,
-    "avg_pct": 7.66,
-    "stocks": [
-     {
-      "code": "3037",
-      "name": "欣興",
-      "net_yi": 8.25,
-      "pct": 11.76
-     },
-     {
-      "code": "2368",
-      "name": "金像電",
-      "net_yi": -5.07,
-      "pct": 1.14
-     },
-     {
-      "code": "3189",
-      "name": "景碩",
-      "net_yi": -13.18,
-      "pct": 10.07
-     }
-    ]
-   },
-   {
-    "group": "金融",
-    "count": 2,
-    "net_yi": -13.53,
-    "avg_pct": -1.25,
-    "stocks": [
-     {
-      "code": "2881",
-      "name": "富邦金",
-      "net_yi": -5.17,
-      "pct": 2.01
-     },
-     {
-      "code": "2887",
-      "name": "台新新光金",
-      "net_yi": -8.36,
-      "pct": -4.52
-     }
-    ]
-   },
-   {
-    "group": "銅箔基板/PCB材料",
-    "count": 2,
-    "net_yi": -16.16,
-    "avg_pct": 1.3,
-    "stocks": [
-     {
-      "code": "2383",
-      "name": "台光電",
-      "net_yi": 10.93,
-      "pct": 3.69
-     },
-     {
-      "code": "1303",
-      "name": "南亞",
-      "net_yi": -27.09,
-      "pct": -1.09
-     }
-    ]
-   }
-  ],
-  "last_week": [
-   {
-    "group": "IC設計",
-    "count": 5,
-    "net_yi": 183.43,
-    "avg_pct": 1.19,
-    "stocks": [
-     {
-      "code": "2454",
-      "name": "聯發科",
-      "net_yi": 74.81,
-      "pct": -3.17
-     },
-     {
-      "code": "2379",
-      "name": "瑞昱",
-      "net_yi": 44.35,
-      "pct": 18.07
-     },
-     {
-      "code": "3443",
-      "name": "創意",
-      "net_yi": 39.63,
-      "pct": -4.66
-     },
-     {
-      "code": "3529",
-      "name": "力旺",
-      "net_yi": 16.34,
-      "pct": 5.76
-     },
-     {
-      "code": "3661",
-      "name": "世芯-KY",
-      "net_yi": 8.3,
-      "pct": -10.03
-     }
-    ]
-   },
-   {
-    "group": "晶圓代工",
-    "count": 2,
-    "net_yi": 88.62,
-    "avg_pct": -2.27,
-    "stocks": [
-     {
-      "code": "2330",
-      "name": "台積電",
-      "net_yi": 93.68,
-      "pct": -0.24
-     },
-     {
-      "code": "2303",
-      "name": "聯電",
-      "net_yi": -5.06,
-      "pct": -4.3
-     }
-    ]
-   },
-   {
-    "group": "網通設備",
-    "count": 2,
-    "net_yi": 40.16,
-    "avg_pct": -1.54,
-    "stocks": [
-     {
-      "code": "6285",
-      "name": "啟碁",
-      "net_yi": 59.27,
-      "pct": 10.52
-     },
-     {
-      "code": "2345",
-      "name": "智邦",
-      "net_yi": -19.11,
-      "pct": -13.59
-     }
-    ]
-   },
-   {
-    "group": "記憶體",
-    "count": 2,
-    "net_yi": 7.34,
-    "avg_pct": 0.21,
-    "stocks": [
-     {
-      "code": "8299",
-      "name": "群聯",
-      "net_yi": 26.35,
-      "pct": 6.98
-     },
-     {
-      "code": "2408",
-      "name": "南亞科",
-      "net_yi": -19.01,
-      "pct": -6.57
-     }
-    ]
-   },
-   {
-    "group": "銅箔基板/PCB材料",
-    "count": 2,
-    "net_yi": 4.67,
-    "avg_pct": -10.43,
-    "stocks": [
-     {
-      "code": "1303",
-      "name": "南亞",
-      "net_yi": 8.33,
-      "pct": -6.85
-     },
-     {
-      "code": "2383",
-      "name": "台光電",
-      "net_yi": -3.66,
-      "pct": -14.02
-     }
-    ]
-   },
-   {
-    "group": "機器人/自動化",
-    "count": 3,
-    "net_yi": 4.57,
-    "avg_pct": 3.06,
-    "stocks": [
-     {
-      "code": "2049",
-      "name": "上銀",
-      "net_yi": 15.89,
-      "pct": 13.36
-     },
-     {
-      "code": "4576",
-      "name": "大銀微系統",
-      "net_yi": 1.01,
-      "pct": 0.87
-     },
-     {
-      "code": "2464",
-      "name": "盟立",
-      "net_yi": -12.33,
-      "pct": -5.04
-     }
-    ]
-   },
-   {
-    "group": "CPO/光通訊",
-    "count": 3,
-    "net_yi": -1.02,
-    "avg_pct": -2.17,
-    "stocks": [
-     {
-      "code": "3008",
-      "name": "大立光",
-      "net_yi": 10.99,
-      "pct": -3.97
-     },
-     {
-      "code": "4979",
-      "name": "華星光",
-      "net_yi": -4.65,
-      "pct": -0.37
-     },
-     {
-      "code": "3163",
-      "name": "波若威",
-      "net_yi": -7.36,
-      "pct": -2.17
-     }
-    ]
-   },
-   {
-    "group": "PCB/載板",
-    "count": 3,
-    "net_yi": -6.93,
-    "avg_pct": -11.46,
-    "stocks": [
-     {
-      "code": "2368",
-      "name": "金像電",
-      "net_yi": 21.8,
-      "pct": -10.0
-     },
-     {
-      "code": "3189",
-      "name": "景碩",
-      "net_yi": 0.26,
-      "pct": -13.02
-     },
-     {
-      "code": "3037",
-      "name": "欣興",
-      "net_yi": -28.99,
-      "pct": -11.37
-     }
-    ]
-   },
-   {
-    "group": "金融",
-    "count": 2,
-    "net_yi": -7.03,
-    "avg_pct": 0.98,
-    "stocks": [
-     {
-      "code": "2887",
-      "name": "台新新光金",
-      "net_yi": 2.33,
-      "pct": 5.07
-     },
-     {
-      "code": "2881",
-      "name": "富邦金",
-      "net_yi": -9.36,
-      "pct": -3.11
-     }
-    ]
-   }
-  ]
- },
- "sector_flows_range": {
-  "today": [
-   "2026-12-31",
-   "2026-12-31"
-  ],
-  "this_week": [
-   "2026-12-28",
-   "2026-12-31"
-  ],
-  "last_week": [
-   "2026-12-21",
-   "2026-12-24"
-  ]
- },
- "top5": [
-  {
-   "rank": 1,
-   "code": "2379",
-   "name": "瑞昱",
-   "sector": "網通/PC連網IC",
-   "theme_reason": "題材30分：IC設計主流族群（前20名含聯發科、瑞昱、創意、世芯-KY）；產業機遇10（近7日無新催化）；需求側10：〈陸光通訊模組漲價 掌握關鍵晶片DSP 需求 達發、瑞昱搭上發財車〉(經濟日報 12/30)；供給側0；獲利上修5：〈規格升級添增動能 法人調升瑞昱獲利預估值及目標價〉(經濟日報 12/30)；本益比33.15低於同族群12檔中位數45.30 5。",
-   "fundamentals": "2026-11營收 MoM +15.09%、YoY +55.14%（累計YoY +20.18%）",
-   "chips_signal": "外資買超約1,875張（連5日買超）、投信賣超約2,054張（連2日賣超）；今日量為5日均量1.19倍",
-   "buy_strategy": "保守守城：綠燈防禦期，雖均線多頭排列並突破20日高點，量能僅5日均量1.19倍且投信連2日賣超，不追高，只在大盤重挫3%以上、量增時分3筆承接。",
-   "score": 73,
-   "streak": 2,
-   "news": [
-    {
-     "title": "AI應用從雲端走向邊緣 瑞昱CES秀全場域布局、導入PQC",
-     "url": "https://ec.ltn.com.tw/article/breakingnews/5689140",
-     "source": "自由財經",
-     "time": "12/31 16:42"
-    },
-    {
-     "title": "瑞昱限制員工權利增資新股訂116/1/12起上市並採無實體發行",
-     "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4471e523-f10b-46bf-a078-0dd79baf07bc",
-     "source": "MoneyDJ",
-     "time": "12/31 09:56"
-    },
-    {
-     "title": "規格升級添增動能 法人調升瑞昱獲利預估值及目標價",
-     "url": "https://money.udn.com/money/story/5710/9970772",
-     "source": "經濟日報",
-     "time": "12/30 13:15"
-    }
-   ]
-  },
-  {
-   "rank": 2,
-   "code": "2464",
-   "name": "盟立",
-   "sector": "自動化搬運/機器人",
-   "theme_reason": "題材25分：機器人/自動化主流族群（前20名含盟立、上銀）；產業機遇10（近7日無新催化）；需求側10：〈盟立明年產能滿載，半導體訂單能見度達2030年〉(MoneyDJ 12/10)；供給側5：〈盟立可望受惠轉單效益 股價升溫〉(經濟日報 12/02)；獲利上修0；本益比68.03不低於同族群5檔中位數44.95 0。",
-   "fundamentals": "2026-11營收 MoM +6.59%、YoY +109.94%（累計YoY +48.85%）",
-   "chips_signal": "外資買超約356張（由賣超轉買超）、投信買超約2,712張（連5日買超），外資投信同買；今日量為5日均量1.05倍",
-   "buy_strategy": "保守守城：綠燈防禦期，均線多頭排列、逼近20日高點且投信連5買，但距高點近不追價，只在大盤重挫3%以上、量增時分3筆布局。",
-   "score": 66,
-   "streak": 1,
-   "news": [
-    {
-     "title": "熱門股》盟立爆量留上影線 200元站不上",
-     "url": "https://ec.ltn.com.tw/article/paper/1784108",
-     "source": "自由財經",
-     "time": "12/29 05:30"
-    }
-   ]
-  },
-  {
-   "rank": 3,
-   "code": "2345",
-   "name": "智邦",
-   "sector": "AI網通交換器",
-   "theme_reason": "題材21分：網通設備主流族群（前20名含啟碁、智邦）；產業機遇10（近7日無新催化）；需求側6：〈智邦11月營收續創高、月增4%，前11月年增七成〉(MoneyDJ 12/08)；供給側0；獲利上修0；本益比25.67低於同族群10檔中位數28.20 5。",
-   "fundamentals": "2026-11營收 MoM +4.33%、YoY +106.60%（累計YoY +69.94%）",
-   "chips_signal": "外資買超約283張（由賣超轉買超）、投信買超約295張（連5日買超），外資投信同買；今日量為5日均量1.37倍",
-   "buy_strategy": "保守守城：綠燈防禦期，出口管制疑慮解除後漲停、MACD負轉正，不追漲停價，只在大盤重挫3%以上、主力站賣方時分3筆承接。",
-   "score": 63,
-   "streak": 1,
-   "news": [
-    {
-     "title": "智邦 智邦科技宣布美國 BIS 已正式公告確認智邦並非實體清單受限制企業之別名",
-     "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5b5d4f35-0cff-4519-9853-0a263082cb77",
-     "source": "MoneyDJ",
-     "time": "12/31 15:54"
-    }
-   ]
-  },
-  {
-   "rank": 4,
-   "code": "6285",
-   "name": "啟碁",
-   "sector": "低軌衛星終端/網通",
-   "theme_reason": "題材26分：網通設備主流族群（前20名含啟碁、智邦）；產業機遇10（近7日無新催化）；需求側6：〈明年營收可望維持雙位數成長？啟碁：以公告為準〉(MoneyDJ 12/21)；供給側0；獲利上修5：〈2027年上半年營運淡季不淡 法人調升啟碁目標價〉(經濟日報 12/08)；本益比23.84低於同族群10檔中位數29.11 5。",
-   "fundamentals": "2026-11營收 MoM -2.41%、YoY +98.15%（累計YoY +49.07%）",
-   "chips_signal": "外資買超約1,372張（由賣超轉買超）、投信買超約953張（連2日買超），外資投信同買；今日量為5日均量1.27倍",
-   "buy_strategy": "保守守城：綠燈防禦期，均線多頭排列但MACD紅柱縮短，量能為5日均量1.27倍，只在大盤重挫3%以上、量增時分3筆分批買進。",
-   "score": 58,
-   "streak": 1,
-   "news": [
-    {
-     "title": "啟碁CES聚焦AI連網跨域融合，展示三領域應用",
-     "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=daf21e3d-ec63-47ec-94ab-3ed32f938e8d",
-     "source": "MoneyDJ",
-     "time": "12/29 09:44"
-    }
-   ]
-  },
-  {
-   "rank": 5,
-   "code": "3029",
-   "name": "零壹",
-   "sector": "資安解決方案代理",
-   "theme_reason": "題材15分：資安/軟體非今日主流族群；產業機遇0；需求側10：〈亞馬遜算力漲價 伊雲谷、零壹、邁達特迎商機〉(經濟日報 12/31)；供給側0；獲利上修0；本益比25.94低於同族群13檔中位數39.81 5。",
-   "fundamentals": "2026-11營收 MoM +1.63%、YoY +120.01%（累計YoY +35.77%）",
-   "chips_signal": "外資買超約161張（由賣超轉買超）、投信買超約130張（由賣超轉買超），外資投信同買；今日量為5日均量2.13倍",
-   "buy_strategy": "保守守城：綠燈防禦期，雖帶量突破20日高點（5日均量2.13倍），但動能突破只適用紅燈，僅在大盤重挫3%以上時分3筆小量布局。",
-   "score": 58,
-   "streak": 1,
-   "news": [
-    {
-     "title": "焦點股》零壹：資安商機續熱 帶量勁揚",
-     "url": "https://ec.ltn.com.tw/article/breakingnews/5688817",
-     "source": "自由財經",
-     "time": "12/31 12:06"
-    },
-    {
-     "title": "亞馬遜算力漲價 伊雲谷、零壹、邁達特迎商機",
-     "url": "https://money.udn.com/money/story/5612/9971924",
-     "source": "經濟日報",
-     "time": "12/31 03:11"
-    }
-   ]
-  }
- ],
  "hot_list": {
-  "date": "2026-12-31",
-  "top": 100,
-  "news_days": 7,
   "count": 30,
+  "date": "2026-12-31",
+  "news_days": 7,
   "stocks": [
    {
-    "code": "8299",
-    "name": "群聯",
-    "market": "櫃",
-    "price": 1845,
     "change_pct": 2.22,
-    "value_yi": 155.3,
-    "value_rank": 4,
+    "code": "8299",
+    "group": "記憶體",
+    "inst": {
+     "foreign_streak": -2,
+     "foreign_turn": false,
+     "trust_streak": 4,
+     "trust_turn": false
+    },
+    "market": "櫃",
+    "name": "群聯",
+    "news": [
+     {
+      "source": "MoneyDJ",
+      "time": "12/30 09:31",
+      "title": "中環12/11~29處分群聯218張，獲利約736萬元",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e333804e-0d03-410b-b9d4-a286eadbe364"
+     },
+     {
+      "source": "鉅亨網",
+      "time": "12/28 18:13",
+      "title": "〈ETF成分股調整〉00929換股聚焦半導體！台積電、群聯入列 鴻海、廣達遭剔除",
+      "url": "https://news.cnyes.com/news/id/6706734"
+     },
+     {
+      "source": "經濟日報",
+      "time": "12/28 10:02",
+      "title": "致理攜手群聯與銀行 打造 Mini Data Center 與 Pre-Sandbox 加速金融業 AI 落地",
+      "url": "https://money.udn.com/money/story/5723/9964758"
+     }
+    ],
+    "price": 1845,
+    "revenue": {
+     "mom": -4.17,
+     "ym": "2026-11",
+     "yoy": 330.32
+    },
+    "theme": "記憶體控制IC",
     "turnover_pct": 3.74,
     "turnover_rank": 100,
-    "group": "記憶體",
-    "theme": "記憶體控制IC",
-    "news": [
-     {
-      "title": "中環12/11~29處分群聯218張，獲利約736萬元",
-      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e333804e-0d03-410b-b9d4-a286eadbe364",
-      "source": "MoneyDJ",
-      "time": "12/30 09:31"
-     },
-     {
-      "title": "〈ETF成分股調整〉00929換股聚焦半導體！台積電、群聯入列 鴻海、廣達遭剔除",
-      "url": "https://news.cnyes.com/news/id/6706734",
-      "source": "鉅亨網",
-      "time": "12/28 18:13"
-     },
-     {
-      "title": "致理攜手群聯與銀行 打造 Mini Data Center 與 Pre-Sandbox 加速金融業 AI 落地",
-      "url": "https://money.udn.com/money/story/5723/9964758",
-      "source": "經濟日報",
-      "time": "12/28 10:02"
-     }
-    ],
-    "inst": {
-     "foreign_streak": -2,
-     "trust_streak": 4,
-     "foreign_turn": false,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": -4.17,
-     "yoy": 330.32
-    }
+    "value_rank": 4,
+    "value_yi": 155.3
    },
    {
-    "code": "3105",
-    "name": "穩懋",
-    "market": "櫃",
-    "price": 562,
     "change_pct": -0.71,
-    "value_yi": 142.4,
-    "value_rank": 6,
+    "code": "3105",
+    "group": "化合物半導體",
+    "inst": {
+     "foreign_streak": -1,
+     "foreign_turn": false,
+     "trust_streak": 6,
+     "trust_turn": false
+    },
+    "market": "櫃",
+    "name": "穩懋",
+    "news": [
+     {
+      "source": "經濟日報",
+      "time": "12/31 02:15",
+      "title": "SpaceX 月球建星鏈 法人看好穩懋、華通等業績有望升空",
+      "url": "https://money.udn.com/money/story/11162/9971949"
+     },
+     {
+      "source": "MoneyDJ",
+      "time": "12/30 09:32",
+      "title": "中環12/17~29處分穩懋640張，獲利約880萬元",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1f5a0ae2-f91a-4fbc-a54a-51e7391f12a5"
+     },
+     {
+      "source": "MoneyDJ",
+      "time": "12/29 15:14",
+      "title": "英業達董事會決議處分穩懋4,062,686股，處分結果計入資產負債表權益項",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bd72ae1b-4e2f-4082-8f59-9abcbc6f11ad"
+     }
+    ],
+    "price": 562,
+    "revenue": {
+     "mom": 2.32,
+     "ym": "2026-11",
+     "yoy": 29.84
+    },
+    "theme": "砷化鎵晶圓代工",
     "turnover_pct": 5.96,
     "turnover_rank": 66,
-    "group": "化合物半導體",
-    "theme": "砷化鎵晶圓代工",
-    "news": [
-     {
-      "title": "SpaceX 月球建星鏈 法人看好穩懋、華通等業績有望升空",
-      "url": "https://money.udn.com/money/story/11162/9971949",
-      "source": "經濟日報",
-      "time": "12/31 02:15"
-     },
-     {
-      "title": "中環12/17~29處分穩懋640張，獲利約880萬元",
-      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1f5a0ae2-f91a-4fbc-a54a-51e7391f12a5",
-      "source": "MoneyDJ",
-      "time": "12/30 09:32"
-     },
-     {
-      "title": "英業達董事會決議處分穩懋4,062,686股，處分結果計入資產負債表權益項",
-      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bd72ae1b-4e2f-4082-8f59-9abcbc6f11ad",
-      "source": "MoneyDJ",
-      "time": "12/29 15:14"
-     }
-    ],
-    "inst": {
-     "foreign_streak": -1,
-     "trust_streak": 6,
-     "foreign_turn": false,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": 2.32,
-     "yoy": 29.84
-    }
+    "value_rank": 6,
+    "value_yi": 142.4
    },
    {
-    "code": "6488",
-    "name": "環球晶",
-    "market": "櫃",
-    "price": 604,
     "change_pct": 5.78,
-    "value_yi": 129.0,
-    "value_rank": 7,
+    "code": "6488",
+    "group": "矽晶圓",
+    "inst": {
+     "foreign_streak": 1,
+     "foreign_turn": true,
+     "trust_streak": 4,
+     "trust_turn": false
+    },
+    "market": "櫃",
+    "name": "環球晶",
+    "news": [
+     {
+      "source": "鉅亨網",
+      "time": "12/31 14:51",
+      "title": "《價值型投資 最新產業研究報告》環球晶 (6488-TW) 十二吋矽晶圓漲幅最大 新長約一月起生效",
+      "url": "https://news.cnyes.com/news/id/6710221"
+     },
+     {
+      "source": "自由財經",
+      "time": "12/31 10:49",
+      "title": "焦點股》環球晶：逆勢飆漲 叩關漲停",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5688741"
+     },
+     {
+      "source": "自由財經",
+      "time": "12/30 05:30",
+      "title": "熱門股》開盤跳空秒填息 環球晶緊鎖漲停",
+      "url": "https://ec.ltn.com.tw/article/paper/1784221"
+     }
+    ],
+    "price": 604,
+    "revenue": {
+     "mom": 5.69,
+     "ym": "2026-11",
+     "yoy": 6.87
+    },
+    "theme": "矽晶圓",
     "turnover_pct": 4.01,
     "turnover_rank": 90,
-    "group": "矽晶圓",
-    "theme": "矽晶圓",
-    "news": [
-     {
-      "title": "《價值型投資 最新產業研究報告》環球晶 (6488-TW) 十二吋矽晶圓漲幅最大 新長約一月起生效",
-      "url": "https://news.cnyes.com/news/id/6710221",
-      "source": "鉅亨網",
-      "time": "12/31 14:51"
-     },
-     {
-      "title": "焦點股》環球晶：逆勢飆漲 叩關漲停",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5688741",
-      "source": "自由財經",
-      "time": "12/31 10:49"
-     },
-     {
-      "title": "熱門股》開盤跳空秒填息 環球晶緊鎖漲停",
-      "url": "https://ec.ltn.com.tw/article/paper/1784221",
-      "source": "自由財經",
-      "time": "12/30 05:30"
-     }
-    ],
-    "inst": {
-     "foreign_streak": 1,
-     "trust_streak": 4,
-     "foreign_turn": true,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": 5.69,
-     "yoy": 6.87
-    }
+    "value_rank": 7,
+    "value_yi": 129
    },
    {
-    "code": "2464",
-    "name": "盟立",
-    "market": "市",
-    "price": 207.5,
     "change_pct": 1.97,
-    "value_yi": 127.4,
-    "value_rank": 8,
+    "code": "2464",
+    "group": "機器人/自動化",
+    "inst": {
+     "foreign_streak": 1,
+     "foreign_turn": true,
+     "trust_streak": 10,
+     "trust_turn": false
+    },
+    "market": "市",
+    "name": "盟立",
+    "news": [
+     {
+      "source": "自由財經",
+      "time": "12/29 05:30",
+      "title": "熱門股》盟立爆量留上影線 200元站不上",
+      "url": "https://ec.ltn.com.tw/article/paper/1784108"
+     }
+    ],
+    "price": 207.5,
+    "revenue": {
+     "mom": 6.59,
+     "ym": "2026-11",
+     "yoy": 109.94
+    },
+    "theme": "自動化搬運/機器人",
     "turnover_pct": 25.95,
     "turnover_rank": 9,
-    "group": "機器人/自動化",
-    "theme": "自動化搬運/機器人",
-    "news": [
-     {
-      "title": "熱門股》盟立爆量留上影線 200元站不上",
-      "url": "https://ec.ltn.com.tw/article/paper/1784108",
-      "source": "自由財經",
-      "time": "12/29 05:30"
-     }
-    ],
-    "inst": {
-     "foreign_streak": 1,
-     "trust_streak": 10,
-     "foreign_turn": true,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": 6.59,
-     "yoy": 109.94
-    }
+    "value_rank": 8,
+    "value_yi": 127.4
    },
    {
-    "code": "6285",
-    "name": "啟碁",
-    "market": "市",
-    "price": 288,
     "change_pct": 6.08,
-    "value_yi": 125.3,
-    "value_rank": 9,
+    "code": "6285",
+    "group": "網通設備",
+    "inst": {
+     "foreign_streak": 1,
+     "foreign_turn": true,
+     "trust_streak": 2,
+     "trust_turn": false
+    },
+    "market": "市",
+    "name": "啟碁",
+    "news": [
+     {
+      "source": "MoneyDJ",
+      "time": "12/29 09:44",
+      "title": "啟碁CES聚焦AI連網跨域融合，展示三領域應用",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=daf21e3d-ec63-47ec-94ab-3ed32f938e8d"
+     }
+    ],
+    "price": 288,
+    "revenue": {
+     "mom": -2.41,
+     "ym": "2026-11",
+     "yoy": 98.15
+    },
+    "theme": "低軌衛星終端/網通",
     "turnover_pct": 8.96,
     "turnover_rank": 39,
-    "group": "網通設備",
-    "theme": "低軌衛星終端/網通",
-    "news": [
-     {
-      "title": "啟碁CES聚焦AI連網跨域融合，展示三領域應用",
-      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=daf21e3d-ec63-47ec-94ab-3ed32f938e8d",
-      "source": "MoneyDJ",
-      "time": "12/29 09:44"
-     }
-    ],
-    "inst": {
-     "foreign_streak": 1,
-     "trust_streak": 2,
-     "foreign_turn": true,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": -2.41,
-     "yoy": 98.15
-    }
+    "value_rank": 9,
+    "value_yi": 125.3
    },
    {
-    "code": "2049",
-    "name": "上銀",
-    "market": "市",
-    "price": 396.5,
     "change_pct": 2.72,
-    "value_yi": 80.1,
-    "value_rank": 12,
+    "code": "2049",
+    "group": "機器人/自動化",
+    "inst": {
+     "foreign_streak": -2,
+     "foreign_turn": false,
+     "trust_streak": 2,
+     "trust_turn": false
+    },
+    "market": "市",
+    "name": "上銀",
+    "news": [
+     {
+      "source": "經濟日報",
+      "time": "12/30 23:41",
+      "title": "上銀加速布局高階工具機",
+      "url": "https://money.udn.com/money/story/5710/9971663"
+     },
+     {
+      "source": "MoneyDJ",
+      "time": "12/30 15:42",
+      "title": "上銀取得邁萃斯精密35,920,902股，計約3.59億元",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f984dd95-7d2a-4f82-be54-c41f3085c71c"
+     },
+     {
+      "source": "財報狗",
+      "time": "12/29",
+      "title": "上銀線性滑軌交期從 4 至 6 個月拉長至逾 7 個月",
+      "url": "https://statementdog.com/news/18474"
+     }
+    ],
+    "price": 396.5,
+    "revenue": {
+     "mom": 1.82,
+     "ym": "2026-11",
+     "yoy": 32.99
+    },
+    "theme": "線性滑軌/機器人",
     "turnover_pct": 5.7,
     "turnover_rank": 68,
-    "group": "機器人/自動化",
-    "theme": "線性滑軌/機器人",
-    "news": [
-     {
-      "title": "上銀加速布局高階工具機",
-      "url": "https://money.udn.com/money/story/5710/9971663",
-      "source": "經濟日報",
-      "time": "12/30 23:41"
-     },
-     {
-      "title": "上銀取得邁萃斯精密35,920,902股，計約3.59億元",
-      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f984dd95-7d2a-4f82-be54-c41f3085c71c",
-      "source": "MoneyDJ",
-      "time": "12/30 15:42"
-     },
-     {
-      "title": "上銀線性滑軌交期從 4 至 6 個月拉長至逾 7 個月",
-      "url": "https://statementdog.com/news/18474",
-      "source": "財報狗",
-      "time": "12/29"
-     }
-    ],
-    "inst": {
-     "foreign_streak": -2,
-     "trust_streak": 2,
-     "foreign_turn": false,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": 1.82,
-     "yoy": 32.99
-    }
+    "value_rank": 12,
+    "value_yi": 80.1
    },
    {
-    "code": "3029",
-    "name": "零壹",
-    "market": "市",
-    "price": 194,
     "change_pct": 5.15,
-    "value_yi": 72.8,
-    "value_rank": 16,
+    "code": "3029",
+    "group": "資安/軟體",
+    "inst": {
+     "foreign_streak": 1,
+     "foreign_turn": true,
+     "trust_streak": 1,
+     "trust_turn": true
+    },
+    "market": "市",
+    "name": "零壹",
+    "news": [
+     {
+      "source": "自由財經",
+      "time": "12/31 12:06",
+      "title": "焦點股》零壹：資安商機續熱 帶量勁揚",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5688817"
+     },
+     {
+      "source": "經濟日報",
+      "time": "12/31 03:11",
+      "title": "亞馬遜算力漲價 伊雲谷、零壹、邁達特迎商機",
+      "url": "https://money.udn.com/money/story/5612/9971924"
+     }
+    ],
+    "price": 194,
+    "revenue": {
+     "mom": 1.63,
+     "ym": "2026-11",
+     "yoy": 120.01
+    },
+    "theme": "資安解決方案代理",
     "turnover_pct": 22.71,
     "turnover_rank": 11,
-    "group": "資安/軟體",
-    "theme": "資安解決方案代理",
-    "news": [
-     {
-      "title": "焦點股》零壹：資安商機續熱 帶量勁揚",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5688817",
-      "source": "自由財經",
-      "time": "12/31 12:06"
-     },
-     {
-      "title": "亞馬遜算力漲價 伊雲谷、零壹、邁達特迎商機",
-      "url": "https://money.udn.com/money/story/5612/9971924",
-      "source": "經濟日報",
-      "time": "12/31 03:11"
-     }
-    ],
-    "inst": {
-     "foreign_streak": 1,
-     "trust_streak": 1,
-     "foreign_turn": true,
-     "trust_turn": true
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": 1.63,
-     "yoy": 120.01
-    }
+    "value_rank": 16,
+    "value_yi": 72.8
    },
    {
-    "code": "3163",
-    "name": "波若威",
-    "market": "櫃",
-    "price": 404.5,
     "change_pct": 3.59,
-    "value_yi": 58.6,
-    "value_rank": 24,
-    "turnover_pct": 15.1,
-    "turnover_rank": 17,
+    "code": "3163",
     "group": "CPO/光通訊",
-    "theme": "光纖被動元件",
-    "news": [
-     {
-      "title": "〈焦點股〉中國光通訊模組2027報價喊漲！ 波若威、東典聯袂飆漲逾8%",
-      "url": "https://news.cnyes.com/news/id/6710162",
-      "source": "鉅亨網",
-      "time": "12/31 13:28"
-     },
-     {
-      "title": "焦點股》波若威：輝達首款CPO產品量產！股價連兩日強攻",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5688649",
-      "source": "自由財經",
-      "time": "12/31 09:46"
-     }
-    ],
     "inst": {
      "foreign_streak": 4,
-     "trust_streak": -1,
      "foreign_turn": false,
+     "trust_streak": -1,
      "trust_turn": false
     },
+    "market": "櫃",
+    "name": "波若威",
+    "news": [
+     {
+      "source": "鉅亨網",
+      "time": "12/31 13:28",
+      "title": "〈焦點股〉中國光通訊模組2027報價喊漲！ 波若威、東典聯袂飆漲逾8%",
+      "url": "https://news.cnyes.com/news/id/6710162"
+     },
+     {
+      "source": "自由財經",
+      "time": "12/31 09:46",
+      "title": "焦點股》波若威：輝達首款CPO產品量產！股價連兩日強攻",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5688649"
+     }
+    ],
+    "price": 404.5,
     "revenue": {
-     "ym": "2026-11",
      "mom": 50.2,
+     "ym": "2026-11",
      "yoy": 45.83
-    }
+    },
+    "theme": "光纖被動元件",
+    "turnover_pct": 15.1,
+    "turnover_rank": 17,
+    "value_rank": 24,
+    "value_yi": 58.6
    },
    {
-    "code": "4979",
-    "name": "華星光",
-    "market": "櫃",
-    "price": 305,
     "change_pct": -3.17,
-    "value_yi": 52.1,
-    "value_rank": 28,
+    "code": "4979",
+    "group": "CPO/光通訊",
+    "inst": {
+     "foreign_streak": -1,
+     "foreign_turn": false,
+     "trust_streak": -1,
+     "trust_turn": false
+    },
+    "market": "櫃",
+    "name": "華星光",
+    "news": [
+     {
+      "source": "經濟日報",
+      "time": "12/30 02:50",
+      "title": "大陸光通訊模組漲價 上漲10％至30％ 華星光、眾達等營運可望熱轉",
+      "url": "https://money.udn.com/money/story/5612/9969656"
+     },
+     {
+      "source": "經濟日報",
+      "time": "12/28 20:31",
+      "title": "韭菜翻車！櫃買市場再爆違約交割 穩懋五度、華星光二度違約",
+      "url": "https://money.udn.com/money/story/11074/9967071"
+     }
+    ],
+    "price": 305,
+    "revenue": {
+     "mom": 2.42,
+     "ym": "2026-11",
+     "yoy": 37.88
+    },
+    "theme": "光通訊模組",
     "turnover_pct": 11.7,
     "turnover_rank": 29,
-    "group": "CPO/光通訊",
-    "theme": "光通訊模組",
-    "news": [
-     {
-      "title": "大陸光通訊模組漲價 上漲10％至30％ 華星光、眾達等營運可望熱轉",
-      "url": "https://money.udn.com/money/story/5612/9969656",
-      "source": "經濟日報",
-      "time": "12/30 02:50"
-     },
-     {
-      "title": "韭菜翻車！櫃買市場再爆違約交割 穩懋五度、華星光二度違約",
-      "url": "https://money.udn.com/money/story/11074/9967071",
-      "source": "經濟日報",
-      "time": "12/28 20:31"
-     }
-    ],
-    "inst": {
-     "foreign_streak": -1,
-     "trust_streak": -1,
-     "foreign_turn": false,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": 2.42,
-     "yoy": 37.88
-    }
+    "value_rank": 28,
+    "value_yi": 52.1
    },
    {
-    "code": "4576",
-    "name": "大銀微系統",
-    "market": "市",
-    "price": 317.5,
     "change_pct": 4.79,
-    "value_yi": 49.5,
-    "value_rank": 30,
-    "turnover_pct": 13.15,
-    "turnover_rank": 25,
+    "code": "4576",
     "group": "機器人/自動化",
-    "theme": "精密運動平台/直驅馬達",
-    "news": [
-     {
-      "title": "大銀微系統矽光子訂單看到明年中，Q1再擴產",
-      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=aeb0d2b8-a896-446d-a498-03cf7e6012d5",
-      "source": "MoneyDJ",
-      "time": "12/31 09:53"
-     }
-    ],
     "inst": {
      "foreign_streak": -5,
-     "trust_streak": 1,
      "foreign_turn": false,
+     "trust_streak": 1,
      "trust_turn": false
     },
+    "market": "市",
+    "name": "大銀微系統",
+    "news": [
+     {
+      "source": "MoneyDJ",
+      "time": "12/31 09:53",
+      "title": "大銀微系統矽光子訂單看到明年中，Q1再擴產",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=aeb0d2b8-a896-446d-a498-03cf7e6012d5"
+     }
+    ],
+    "price": 317.5,
     "revenue": {
-     "ym": "2026-11",
      "mom": 4.46,
+     "ym": "2026-11",
      "yoy": 84.02
-    }
+    },
+    "theme": "精密運動平台/直驅馬達",
+    "turnover_pct": 13.15,
+    "turnover_rank": 25,
+    "value_rank": 30,
+    "value_yi": 49.5
    },
    {
-    "code": "6416",
-    "name": "瑞祺電通",
-    "market": "市",
-    "price": 227,
     "change_pct": 2.95,
-    "value_yi": 48.5,
-    "value_rank": 32,
+    "code": "6416",
+    "group": "網通設備",
+    "inst": {
+     "foreign_streak": -1,
+     "foreign_turn": false,
+     "trust_streak": 0,
+     "trust_turn": false
+    },
+    "market": "市",
+    "name": "瑞祺電通",
+    "news": [
+     {
+      "source": "MoneyDJ",
+      "time": "12/30 10:05",
+      "title": "樺漢將整合瑞祺電通與NERA，未來想像空間大",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a1fc70d0-d2f9-4e89-b87d-de826fce05d4"
+     },
+     {
+      "source": "經濟日報",
+      "time": "12/28 12:15",
+      "title": "通信網路4檔漲停 瑞祺電通股價創新高飆194.5元、明年雙引擎齊發",
+      "url": "https://money.udn.com/money/story/5710/9966025"
+     },
+     {
+      "source": "MoneyDJ",
+      "time": "12/28 09:43",
+      "title": "瑞祺電通攻網安服務/PQC新品，5年合約入袋",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c622beb7-e010-4bac-b049-13856672323f"
+     }
+    ],
+    "price": 227,
+    "revenue": {
+     "mom": -11.45,
+     "ym": "2026-11",
+     "yoy": 61.76
+    },
+    "theme": "網安設備硬體平台",
     "turnover_pct": 29.02,
     "turnover_rank": 5,
-    "group": "網通設備",
-    "theme": "網安設備硬體平台",
-    "news": [
-     {
-      "title": "樺漢將整合瑞祺電通與NERA，未來想像空間大",
-      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a1fc70d0-d2f9-4e89-b87d-de826fce05d4",
-      "source": "MoneyDJ",
-      "time": "12/30 10:05"
-     },
-     {
-      "title": "通信網路4檔漲停 瑞祺電通股價創新高飆194.5元、明年雙引擎齊發",
-      "url": "https://money.udn.com/money/story/5710/9966025",
-      "source": "經濟日報",
-      "time": "12/28 12:15"
-     },
-     {
-      "title": "瑞祺電通攻網安服務/PQC新品，5年合約入袋",
-      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c622beb7-e010-4bac-b049-13856672323f",
-      "source": "MoneyDJ",
-      "time": "12/28 09:43"
-     }
-    ],
-    "inst": {
-     "foreign_streak": -1,
-     "trust_streak": 0,
-     "foreign_turn": false,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": -11.45,
-     "yoy": 61.76
-    }
+    "value_rank": 32,
+    "value_yi": 48.5
    },
    {
-    "code": "6245",
-    "name": "立端",
-    "market": "櫃",
-    "price": 166,
     "change_pct": 0.3,
-    "value_yi": 43.1,
-    "value_rank": 37,
-    "turnover_pct": 17.5,
-    "turnover_rank": 14,
+    "code": "6245",
     "group": "網通設備",
-    "theme": "網安設備硬體平台",
-    "news": [
-     {
-      "title": "立端上月每股賺0.68元",
-      "url": "https://money.udn.com/money/story/11074/9969311",
-      "source": "經濟日報",
-      "time": "12/29 23:29"
-     },
-     {
-      "title": "AI資安需求升溫 兆豐00943前十大持股立端、敦陽科入列",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5685877",
-      "source": "自由財經",
-      "time": "12/28 15:38"
-     }
-    ],
     "inst": {
      "foreign_streak": -4,
-     "trust_streak": 0,
      "foreign_turn": false,
+     "trust_streak": 0,
      "trust_turn": false
     },
+    "market": "櫃",
+    "name": "立端",
+    "news": [
+     {
+      "source": "經濟日報",
+      "time": "12/29 23:29",
+      "title": "立端上月每股賺0.68元",
+      "url": "https://money.udn.com/money/story/11074/9969311"
+     },
+     {
+      "source": "自由財經",
+      "time": "12/28 15:38",
+      "title": "AI資安需求升溫 兆豐00943前十大持股立端、敦陽科入列",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5685877"
+     }
+    ],
+    "price": 166,
     "revenue": {
-     "ym": "2026-11",
      "mom": -3.73,
+     "ym": "2026-11",
      "yoy": 67.42
-    }
+    },
+    "theme": "網安設備硬體平台",
+    "turnover_pct": 17.5,
+    "turnover_rank": 14,
+    "value_rank": 37,
+    "value_yi": 43.1
    },
    {
-    "code": "2480",
-    "name": "敦陽科",
-    "market": "市",
-    "price": 255.5,
     "change_pct": 9.89,
-    "value_yi": 40.4,
-    "value_rank": 39,
+    "code": "2480",
+    "group": "資安/軟體",
+    "inst": {
+     "foreign_streak": -2,
+     "foreign_turn": false,
+     "trust_streak": 3,
+     "trust_turn": false
+    },
+    "market": "市",
+    "name": "敦陽科",
+    "news": [
+     {
+      "source": "自由財經",
+      "time": "12/28 15:38",
+      "title": "AI資安需求升溫 兆豐00943前十大持股立端、敦陽科入列",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5685877"
+     }
+    ],
+    "price": 255.5,
+    "revenue": {
+     "mom": -27.17,
+     "ym": "2026-11",
+     "yoy": 41.49
+    },
+    "theme": "IT系統整合/資安",
     "turnover_pct": 15.49,
     "turnover_rank": 16,
-    "group": "資安/軟體",
-    "theme": "IT系統整合/資安",
-    "news": [
-     {
-      "title": "AI資安需求升溫 兆豐00943前十大持股立端、敦陽科入列",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5685877",
-      "source": "自由財經",
-      "time": "12/28 15:38"
-     }
-    ],
-    "inst": {
-     "foreign_streak": -2,
-     "trust_streak": 3,
-     "foreign_turn": false,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": -27.17,
-     "yoy": 41.49
-    }
+    "value_rank": 39,
+    "value_yi": 40.4
    },
    {
-    "code": "6182",
-    "name": "合晶",
-    "market": "櫃",
-    "price": 62.9,
     "change_pct": 1.29,
-    "value_yi": 39.0,
-    "value_rank": 42,
+    "code": "6182",
+    "group": "矽晶圓",
+    "inst": {
+     "foreign_streak": -2,
+     "foreign_turn": false,
+     "trust_streak": 0,
+     "trust_turn": false
+    },
+    "market": "櫃",
+    "name": "合晶",
+    "news": [],
+    "price": 62.9,
+    "revenue": {
+     "mom": 1.9,
+     "ym": "2026-11",
+     "yoy": 29.26
+    },
+    "theme": "矽晶圓",
     "turnover_pct": 9.46,
     "turnover_rank": 37,
-    "group": "矽晶圓",
-    "theme": "矽晶圓",
-    "news": [],
-    "inst": {
-     "foreign_streak": -2,
-     "trust_streak": 0,
-     "foreign_turn": false,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": 1.9,
-     "yoy": 29.26
-    }
+    "value_rank": 42,
+    "value_yi": 39
    },
    {
-    "code": "3704",
-    "name": "合勤控",
-    "market": "市",
-    "price": 57.3,
     "change_pct": -2.55,
-    "value_yi": 36.1,
-    "value_rank": 46,
+    "code": "3704",
+    "group": "網通設備",
+    "inst": {
+     "foreign_streak": -2,
+     "foreign_turn": false,
+     "trust_streak": 0,
+     "trust_turn": false
+    },
+    "market": "市",
+    "name": "合勤控",
+    "news": [
+     {
+      "source": "MoneyDJ",
+      "time": "12/31 16:35",
+      "title": "合勤控參展CES，秀新世代端對端連網解決方案",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b725086b-165e-46cc-8d20-ec8b0bd45613"
+     },
+     {
+      "source": "自由財經",
+      "time": "12/31 05:30",
+      "title": "熱門股》PQC題材加持 合勤控3年多新高",
+      "url": "https://ec.ltn.com.tw/article/paper/1784335"
+     },
+     {
+      "source": "經濟日報",
+      "time": "12/29 16:43",
+      "title": "合勤控搶攻後量子資安商機 已量產出貨",
+      "url": "https://money.udn.com/money/story/5612/9968949"
+     }
+    ],
+    "price": 57.3,
+    "revenue": {
+     "mom": 35.02,
+     "ym": "2026-11",
+     "yoy": 78.47
+    },
+    "theme": "網通設備/後量子資安",
     "turnover_pct": 14.74,
     "turnover_rank": 19,
-    "group": "網通設備",
-    "theme": "網通設備/後量子資安",
-    "news": [
-     {
-      "title": "合勤控參展CES，秀新世代端對端連網解決方案",
-      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b725086b-165e-46cc-8d20-ec8b0bd45613",
-      "source": "MoneyDJ",
-      "time": "12/31 16:35"
-     },
-     {
-      "title": "熱門股》PQC題材加持 合勤控3年多新高",
-      "url": "https://ec.ltn.com.tw/article/paper/1784335",
-      "source": "自由財經",
-      "time": "12/31 05:30"
-     },
-     {
-      "title": "合勤控搶攻後量子資安商機 已量產出貨",
-      "url": "https://money.udn.com/money/story/5612/9968949",
-      "source": "經濟日報",
-      "time": "12/29 16:43"
-     }
-    ],
-    "inst": {
-     "foreign_streak": -2,
-     "trust_streak": 0,
-     "foreign_turn": false,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": 35.02,
-     "yoy": 78.47
-    }
+    "value_rank": 46,
+    "value_yi": 36.1
    },
    {
-    "code": "3014",
-    "name": "聯陽",
-    "market": "市",
-    "price": 158.5,
     "change_pct": 6.73,
-    "value_yi": 35.5,
-    "value_rank": 48,
-    "turnover_pct": 13.96,
-    "turnover_rank": 20,
+    "code": "3014",
     "group": "IC設計",
-    "theme": "PC EC晶片/後量子安全IC",
-    "news": [
-     {
-      "title": "今日最夯股／聯陽跳空爆量衝漲停 有何題材？",
-      "url": "https://money.udn.com/money/story/5607/9971772",
-      "source": "經濟日報",
-      "time": "12/30 21:38"
-     },
-     {
-      "title": "聯陽後量子安全晶片獲大廠採用，明年Q1上市",
-      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=83c564e0-4aa0-4960-a2dc-9a05ef056b0f",
-      "source": "MoneyDJ",
-      "time": "12/30 11:04"
-     }
-    ],
     "inst": {
      "foreign_streak": 1,
-     "trust_streak": 1,
      "foreign_turn": true,
+     "trust_streak": 1,
      "trust_turn": true
     },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": -17.44,
-     "yoy": -13.55
-    }
-   },
-   {
-    "code": "3715",
-    "name": "定穎投控",
     "market": "市",
-    "price": 163.5,
-    "change_pct": 3.81,
-    "value_yi": 33.6,
-    "value_rank": 50,
-    "turnover_pct": 7.33,
-    "turnover_rank": 56,
-    "group": "PCB/載板",
-    "theme": "車用/AI伺服器PCB",
+    "name": "聯陽",
     "news": [
      {
-      "title": "定穎投控旗下大陸上市公司》超穎擴增泰國PCB產能",
-      "url": "https://www.ctee.com.tw/news/20261231700094-430502",
-      "source": "工商時報",
-      "time": "12/31 03:00"
+      "source": "經濟日報",
+      "time": "12/30 21:38",
+      "title": "今日最夯股／聯陽跳空爆量衝漲停 有何題材？",
+      "url": "https://money.udn.com/money/story/5607/9971772"
      },
      {
-      "title": "三大業務動能強勁 法人調升定穎投控投資評等及目標價",
-      "url": "https://money.udn.com/money/story/5607/9966179",
-      "source": "經濟日報",
-      "time": "12/28 13:22"
+      "source": "MoneyDJ",
+      "time": "12/30 11:04",
+      "title": "聯陽後量子安全晶片獲大廠採用，明年Q1上市",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=83c564e0-4aa0-4960-a2dc-9a05ef056b0f"
      }
     ],
+    "price": 158.5,
+    "revenue": {
+     "mom": -17.44,
+     "ym": "2026-11",
+     "yoy": -13.55
+    },
+    "theme": "PC EC晶片/後量子安全IC",
+    "turnover_pct": 13.96,
+    "turnover_rank": 20,
+    "value_rank": 48,
+    "value_yi": 35.5
+   },
+   {
+    "change_pct": 3.81,
+    "code": "3715",
+    "group": "PCB/載板",
     "inst": {
      "foreign_streak": 3,
-     "trust_streak": 0,
      "foreign_turn": false,
+     "trust_streak": 0,
      "trust_turn": false
     },
+    "market": "市",
+    "name": "定穎投控",
+    "news": [
+     {
+      "source": "工商時報",
+      "time": "12/31 03:00",
+      "title": "定穎投控旗下大陸上市公司》超穎擴增泰國PCB產能",
+      "url": "https://www.ctee.com.tw/news/20261231700094-430502"
+     },
+     {
+      "source": "經濟日報",
+      "time": "12/28 13:22",
+      "title": "三大業務動能強勁 法人調升定穎投控投資評等及目標價",
+      "url": "https://money.udn.com/money/story/5607/9966179"
+     }
+    ],
+    "price": 163.5,
     "revenue": {
-     "ym": "2026-11",
      "mom": 6.28,
+     "ym": "2026-11",
      "yoy": 122.25
-    }
+    },
+    "theme": "車用/AI伺服器PCB",
+    "turnover_pct": 7.33,
+    "turnover_rank": 56,
+    "value_rank": 50,
+    "value_yi": 33.6
    },
    {
-    "code": "2359",
-    "name": "所羅門",
-    "market": "市",
-    "price": 124.5,
     "change_pct": 1.22,
-    "value_yi": 32.6,
-    "value_rank": 53,
+    "code": "2359",
+    "group": "機器人/自動化",
+    "inst": {
+     "foreign_streak": -1,
+     "foreign_turn": false,
+     "trust_streak": 0,
+     "trust_turn": false
+    },
+    "market": "市",
+    "name": "所羅門",
+    "news": [],
+    "price": 124.5,
+    "revenue": {
+     "mom": 39.56,
+     "ym": "2026-11",
+     "yoy": 44.12
+    },
+    "theme": "AI視覺/機器人",
     "turnover_pct": 14.88,
     "turnover_rank": 18,
-    "group": "機器人/自動化",
-    "theme": "AI視覺/機器人",
-    "news": [],
-    "inst": {
-     "foreign_streak": -1,
-     "trust_streak": 0,
-     "foreign_turn": false,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": 39.56,
-     "yoy": 44.12
-    }
+    "value_rank": 53,
+    "value_yi": 32.6
    },
    {
+    "change_pct": 1,
     "code": "2466",
-    "name": "冠西電",
-    "market": "市",
-    "price": 454.5,
-    "change_pct": 1.0,
-    "value_yi": 30.8,
-    "value_rank": 56,
-    "turnover_pct": 3.83,
-    "turnover_rank": 99,
     "group": "CPO/光通訊",
-    "theme": "光收發模組(800G)",
-    "news": [
-     {
-      "title": "冠西電2027業績將攀升",
-      "url": "https://money.udn.com/money/story/5710/9962664",
-      "source": "經濟日報",
-      "time": "12/25 23:02"
-     }
-    ],
     "inst": {
      "foreign_streak": 5,
-     "trust_streak": 0,
      "foreign_turn": false,
+     "trust_streak": 0,
      "trust_turn": false
     },
+    "market": "市",
+    "name": "冠西電",
+    "news": [
+     {
+      "source": "經濟日報",
+      "time": "12/25 23:02",
+      "title": "冠西電2027業績將攀升",
+      "url": "https://money.udn.com/money/story/5710/9962664"
+     }
+    ],
+    "price": 454.5,
     "revenue": {
-     "ym": "2026-11",
      "mom": -3.27,
+     "ym": "2026-11",
      "yoy": 18.55
-    }
+    },
+    "theme": "光收發模組(800G)",
+    "turnover_pct": 3.83,
+    "turnover_rank": 99,
+    "value_rank": 56,
+    "value_yi": 30.8
    },
    {
-    "code": "3147",
-    "name": "大綜",
-    "market": "櫃",
-    "price": 395,
     "change_pct": 5.05,
-    "value_yi": 27.4,
-    "value_rank": 62,
-    "turnover_pct": 15.96,
-    "turnover_rank": 15,
+    "code": "3147",
     "group": "資安/軟體",
-    "theme": "企業資安系統整合",
-    "news": [],
     "inst": {
      "foreign_streak": -3,
-     "trust_streak": 0,
      "foreign_turn": false,
+     "trust_streak": 0,
      "trust_turn": false
     },
+    "market": "櫃",
+    "name": "大綜",
+    "news": [],
+    "price": 395,
     "revenue": {
-     "ym": "2026-11",
      "mom": 16.38,
+     "ym": "2026-11",
      "yoy": 287.88
-    }
+    },
+    "theme": "企業資安系統整合",
+    "turnover_pct": 15.96,
+    "turnover_rank": 15,
+    "value_rank": 62,
+    "value_yi": 27.4
    },
    {
-    "code": "2468",
-    "name": "華經",
-    "market": "市",
-    "price": 69,
     "change_pct": 6.15,
-    "value_yi": 25.6,
-    "value_rank": 69,
+    "code": "2468",
+    "group": "資安/軟體",
+    "inst": {
+     "foreign_streak": -2,
+     "foreign_turn": false,
+     "trust_streak": 0,
+     "trust_turn": false
+    },
+    "market": "市",
+    "name": "華經",
+    "news": [
+     {
+      "source": "自由財經",
+      "time": "12/31 11:32",
+      "title": "焦點股》華經：AI、資安雙題材 股價走強",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5688813"
+     }
+    ],
+    "price": 69,
+    "revenue": {
+     "mom": 15.16,
+     "ym": "2026-11",
+     "yoy": 23.24
+    },
+    "theme": "資安/系統整合",
     "turnover_pct": 53.63,
     "turnover_rank": 1,
-    "group": "資安/軟體",
-    "theme": "資安/系統整合",
-    "news": [
-     {
-      "title": "焦點股》華經：AI、資安雙題材 股價走強",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5688813",
-      "source": "自由財經",
-      "time": "12/31 11:32"
-     }
-    ],
-    "inst": {
-     "foreign_streak": -2,
-     "trust_streak": 0,
-     "foreign_turn": false,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": 15.16,
-     "yoy": 23.24
-    }
+    "value_rank": 69,
+    "value_yi": 25.6
    },
    {
-    "code": "4540",
-    "name": "全球傳動",
-    "market": "市",
-    "price": 81.1,
     "change_pct": 9.89,
-    "value_yi": 25.3,
-    "value_rank": 70,
+    "code": "4540",
+    "group": "機器人/自動化",
+    "inst": {
+     "foreign_streak": 1,
+     "foreign_turn": true,
+     "trust_streak": 0,
+     "trust_turn": false
+    },
+    "market": "市",
+    "name": "全球傳動",
+    "news": [
+     {
+      "source": "MoneyDJ",
+      "time": "12/30 10:04",
+      "title": "全球傳動增產微型螺桿，2027年推上肢模組",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5fa79328-847f-42fd-9253-a38ea1c2ed55"
+     },
+     {
+      "source": "經濟日報",
+      "time": "12/28 20:41",
+      "title": "今日最夯股／全球傳動訂單滿手 為何外資還在賣？",
+      "url": "https://money.udn.com/money/story/5607/9967078"
+     },
+     {
+      "source": "MoneyDJ",
+      "time": "12/28 11:03",
+      "title": "全球傳動明年H1能見度明朗；Q1大溪廠處分案入帳",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9e5c667c-61ac-4755-a3f5-a9f334898a61"
+     }
+    ],
+    "price": 81.1,
+    "revenue": {
+     "mom": -1.18,
+     "ym": "2026-11",
+     "yoy": 18.37
+    },
+    "theme": "滾珠螺桿/線性滑軌",
     "turnover_pct": 27.63,
     "turnover_rank": 7,
-    "group": "機器人/自動化",
-    "theme": "滾珠螺桿/線性滑軌",
-    "news": [
-     {
-      "title": "全球傳動增產微型螺桿，2027年推上肢模組",
-      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5fa79328-847f-42fd-9253-a38ea1c2ed55",
-      "source": "MoneyDJ",
-      "time": "12/30 10:04"
-     },
-     {
-      "title": "今日最夯股／全球傳動訂單滿手 為何外資還在賣？",
-      "url": "https://money.udn.com/money/story/5607/9967078",
-      "source": "經濟日報",
-      "time": "12/28 20:41"
-     },
-     {
-      "title": "全球傳動明年H1能見度明朗；Q1大溪廠處分案入帳",
-      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9e5c667c-61ac-4755-a3f5-a9f334898a61",
-      "source": "MoneyDJ",
-      "time": "12/28 11:03"
-     }
-    ],
-    "inst": {
-     "foreign_streak": 1,
-     "trust_streak": 0,
-     "foreign_turn": true,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": -1.18,
-     "yoy": 18.37
-    }
+    "value_rank": 70,
+    "value_yi": 25.3
    },
    {
-    "code": "6690",
-    "name": "安碁資訊",
-    "market": "櫃",
-    "price": 449.5,
     "change_pct": 9.9,
-    "value_yi": 24.9,
-    "value_rank": 71,
+    "code": "6690",
+    "group": "資安/軟體",
+    "inst": {
+     "foreign_streak": 2,
+     "foreign_turn": false,
+     "trust_streak": 1,
+     "trust_turn": false
+    },
+    "market": "櫃",
+    "name": "安碁資訊",
+    "news": [
+     {
+      "source": "經濟日報",
+      "time": "12/31 13:29",
+      "title": "資安題材點火封關行情 宏碁老虎隊安碁資訊、智聯服務漲停",
+      "url": "https://money.udn.com/money/story/5607/9972980"
+     }
+    ],
+    "price": 449.5,
+    "revenue": {
+     "mom": 38.97,
+     "ym": "2026-11",
+     "yoy": 25.79
+    },
+    "theme": "資安SOC/滲透測試",
     "turnover_pct": 18.68,
     "turnover_rank": 13,
-    "group": "資安/軟體",
-    "theme": "資安SOC/滲透測試",
-    "news": [
-     {
-      "title": "資安題材點火封關行情 宏碁老虎隊安碁資訊、智聯服務漲停",
-      "url": "https://money.udn.com/money/story/5607/9972980",
-      "source": "經濟日報",
-      "time": "12/31 13:29"
-     }
-    ],
-    "inst": {
-     "foreign_streak": 2,
-     "trust_streak": 1,
-     "foreign_turn": false,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": 38.97,
-     "yoy": 25.79
-    }
+    "value_rank": 71,
+    "value_yi": 24.9
    },
    {
-    "code": "3596",
-    "name": "智易",
-    "market": "市",
-    "price": 226,
     "change_pct": 9.98,
-    "value_yi": 24.6,
-    "value_rank": 72,
-    "turnover_pct": 5.06,
-    "turnover_rank": 76,
+    "code": "3596",
     "group": "網通設備",
-    "theme": "寬頻閘道器/WiFi",
-    "news": [
-     {
-      "title": "2027年營收成長幅度可望遠高於近年的個位數成長？智易：以公告為準",
-      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8035bfb6-9535-4862-ad3a-994f4223d576",
-      "source": "MoneyDJ",
-      "time": "12/28 10:40"
-     },
-     {
-      "title": "智易強攻企業級網通 2027營運添柴火",
-      "url": "https://money.udn.com/money/story/5710/9964981",
-      "source": "經濟日報",
-      "time": "12/28 01:01"
-     },
-     {
-      "title": "網通廠前進 CES 啓碁、智易等精銳盡出 搶 AI 訂單",
-      "url": "https://money.udn.com/money/story/5612/9962838",
-      "source": "經濟日報",
-      "time": "12/26 01:12"
-     }
-    ],
     "inst": {
      "foreign_streak": -1,
-     "trust_streak": 2,
      "foreign_turn": false,
+     "trust_streak": 2,
      "trust_turn": false
     },
+    "market": "市",
+    "name": "智易",
+    "news": [
+     {
+      "source": "MoneyDJ",
+      "time": "12/28 10:40",
+      "title": "2027年營收成長幅度可望遠高於近年的個位數成長？智易：以公告為準",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8035bfb6-9535-4862-ad3a-994f4223d576"
+     },
+     {
+      "source": "經濟日報",
+      "time": "12/28 01:01",
+      "title": "智易強攻企業級網通 2027營運添柴火",
+      "url": "https://money.udn.com/money/story/5710/9964981"
+     },
+     {
+      "source": "經濟日報",
+      "time": "12/26 01:12",
+      "title": "網通廠前進 CES 啓碁、智易等精銳盡出 搶 AI 訂單",
+      "url": "https://money.udn.com/money/story/5612/9962838"
+     }
+    ],
+    "price": 226,
     "revenue": {
-     "ym": "2026-11",
      "mom": -4.29,
+     "ym": "2026-11",
      "yoy": 8.65
-    }
+    },
+    "theme": "寬頻閘道器/WiFi",
+    "turnover_pct": 5.06,
+    "turnover_rank": 76,
+    "value_rank": 72,
+    "value_yi": 24.6
    },
    {
-    "code": "6166",
-    "name": "凌華",
-    "market": "市",
-    "price": 139,
     "change_pct": 1.09,
-    "value_yi": 23.6,
-    "value_rank": 76,
-    "turnover_pct": 7.46,
-    "turnover_rank": 54,
+    "code": "6166",
     "group": "工業電腦",
-    "theme": "工業電腦/機器人控制",
-    "news": [],
     "inst": {
      "foreign_streak": 2,
-     "trust_streak": 0,
      "foreign_turn": false,
+     "trust_streak": 0,
      "trust_turn": false
     },
+    "market": "市",
+    "name": "凌華",
+    "news": [],
+    "price": 139,
     "revenue": {
-     "ym": "2026-11",
      "mom": 2.75,
+     "ym": "2026-11",
      "yoy": 50.69
-    }
+    },
+    "theme": "工業電腦/機器人控制",
+    "turnover_pct": 7.46,
+    "turnover_rank": 54,
+    "value_rank": 76,
+    "value_yi": 23.6
    },
    {
-    "code": "3363",
-    "name": "上詮",
-    "market": "櫃",
-    "price": 251,
     "change_pct": -6.34,
-    "value_yi": 23.5,
-    "value_rank": 77,
+    "code": "3363",
+    "group": "CPO/光通訊",
+    "inst": {
+     "foreign_streak": -2,
+     "foreign_turn": false,
+     "trust_streak": 0,
+     "trust_turn": false
+    },
+    "market": "櫃",
+    "name": "上詮",
+    "news": [
+     {
+      "source": "MoneyDJ",
+      "time": "12/31 09:25",
+      "title": "中環11/10~12/30處分上詮1,098張，損失約3181萬元",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d53b3bfe-a5e9-4d06-b766-f85f58657c5c"
+     },
+     {
+      "source": "鉅亨網",
+      "time": "12/30 13:14",
+      "title": "〈焦點股〉輝達CPO產品量產大利多 波若威、上詮亮燈衝上漲停板",
+      "url": "https://news.cnyes.com/news/id/6708969"
+     },
+     {
+      "source": "鉅亨網",
+      "time": "12/28 18:02",
+      "title": "搶1.7兆大餅！矽光子國家隊20廠成軍 上詮打入台積電CPO拚市占50%",
+      "url": "https://news.cnyes.com/news/id/6706722"
+     }
+    ],
+    "price": 251,
+    "revenue": {
+     "mom": -6.26,
+     "ym": "2026-11",
+     "yoy": 70.95
+    },
+    "theme": "CPO光纖連接(FAU)",
     "turnover_pct": 8.06,
     "turnover_rank": 48,
-    "group": "CPO/光通訊",
-    "theme": "CPO光纖連接(FAU)",
-    "news": [
-     {
-      "title": "中環11/10~12/30處分上詮1,098張，損失約3181萬元",
-      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d53b3bfe-a5e9-4d06-b766-f85f58657c5c",
-      "source": "MoneyDJ",
-      "time": "12/31 09:25"
-     },
-     {
-      "title": "〈焦點股〉輝達CPO產品量產大利多 波若威、上詮亮燈衝上漲停板",
-      "url": "https://news.cnyes.com/news/id/6708969",
-      "source": "鉅亨網",
-      "time": "12/30 13:14"
-     },
-     {
-      "title": "搶1.7兆大餅！矽光子國家隊20廠成軍 上詮打入台積電CPO拚市占50%",
-      "url": "https://news.cnyes.com/news/id/6706722",
-      "source": "鉅亨網",
-      "time": "12/28 18:02"
-     }
-    ],
-    "inst": {
-     "foreign_streak": -2,
-     "trust_streak": 0,
-     "foreign_turn": false,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": -6.26,
-     "yoy": 70.95
-    }
+    "value_rank": 77,
+    "value_yi": 23.5
    },
    {
-    "code": "8099",
-    "name": "大世科",
-    "market": "櫃",
-    "price": 232,
     "change_pct": 9.95,
-    "value_yi": 22.9,
-    "value_rank": 80,
+    "code": "8099",
+    "group": "資安/軟體",
+    "inst": {
+     "foreign_streak": 1,
+     "foreign_turn": true,
+     "trust_streak": 0,
+     "trust_turn": false
+    },
+    "market": "櫃",
+    "name": "大世科",
+    "news": [],
+    "price": 232,
+    "revenue": {
+     "mom": -33.73,
+     "ym": "2026-11",
+     "yoy": -24.24
+    },
+    "theme": "AI算力/資安系統整合",
     "turnover_pct": 10.27,
     "turnover_rank": 34,
-    "group": "資安/軟體",
-    "theme": "AI算力/資安系統整合",
-    "news": [],
-    "inst": {
-     "foreign_streak": 1,
-     "trust_streak": 0,
-     "foreign_turn": true,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": -33.73,
-     "yoy": -24.24
-    }
+    "value_rank": 80,
+    "value_yi": 22.9
    },
    {
-    "code": "3450",
-    "name": "聯鈞",
-    "market": "市",
-    "price": 287.5,
     "change_pct": 4.74,
-    "value_yi": 21.1,
-    "value_rank": 85,
-    "turnover_pct": 5.13,
-    "turnover_rank": 74,
+    "code": "3450",
     "group": "CPO/光通訊",
-    "theme": "CPO光通訊",
-    "news": [],
     "inst": {
      "foreign_streak": -2,
-     "trust_streak": 0,
      "foreign_turn": false,
+     "trust_streak": 0,
      "trust_turn": false
     },
+    "market": "市",
+    "name": "聯鈞",
+    "news": [],
+    "price": 287.5,
     "revenue": {
-     "ym": "2026-11",
      "mom": -0.19,
+     "ym": "2026-11",
      "yoy": 92.95
-    }
+    },
+    "theme": "CPO光通訊",
+    "turnover_pct": 5.13,
+    "turnover_rank": 74,
+    "value_rank": 85,
+    "value_yi": 21.1
    },
    {
-    "code": "6811",
-    "name": "宏碁資訊",
-    "market": "櫃",
-    "price": 342.5,
     "change_pct": 8.39,
-    "value_yi": 19.4,
-    "value_rank": 89,
+    "code": "6811",
+    "group": "資安/軟體",
+    "inst": {
+     "foreign_streak": 1,
+     "foreign_turn": true,
+     "trust_streak": 0,
+     "trust_turn": false
+    },
+    "market": "櫃",
+    "name": "宏碁資訊",
+    "news": [],
+    "price": 342.5,
+    "revenue": {
+     "mom": -27.4,
+     "ym": "2026-11",
+     "yoy": 62.32
+    },
+    "theme": "IT系統整合/維運服務",
     "turnover_pct": 13.95,
     "turnover_rank": 21,
-    "group": "資安/軟體",
-    "theme": "IT系統整合/維運服務",
-    "news": [],
-    "inst": {
-     "foreign_streak": 1,
-     "trust_streak": 0,
-     "foreign_turn": true,
-     "trust_turn": false
-    },
-    "revenue": {
-     "ym": "2026-11",
-     "mom": -27.4,
-     "yoy": 62.32
-    }
+    "value_rank": 89,
+    "value_yi": 19.4
    },
    {
-    "code": "7765",
-    "name": "中華資安",
-    "market": "市",
-    "price": 854,
     "change_pct": 9.91,
-    "value_yi": 16.9,
-    "value_rank": 98,
-    "turnover_pct": 4.9,
-    "turnover_rank": 81,
+    "code": "7765",
     "group": "資安/軟體",
-    "theme": "資安服務",
-    "news": [
-     {
-      "title": "6檔台股 ETF 換股壓軸登場 鴻海、聯電、中華資安等入列",
-      "url": "https://money.udn.com/money/story/5618/9973595",
-      "source": "經濟日報",
-      "time": "12/31 17:23"
-     },
-     {
-      "title": "中華資安股價漲逾2倍還可以買？ 分析師喊第1檔千元資安軟體股要來了",
-      "url": "https://money.udn.com/money/story/5607/9972728",
-      "source": "經濟日報",
-      "time": "12/31 11:50"
-     },
-     {
-      "title": "資安股狂飆 中華資安飆777元、奧義賽博攻漲停",
-      "url": "https://money.udn.com/money/story/5607/9970619",
-      "source": "經濟日報",
-      "time": "12/30 12:22"
-     }
-    ],
     "inst": {
      "foreign_streak": 1,
-     "trust_streak": 1,
      "foreign_turn": true,
+     "trust_streak": 1,
      "trust_turn": false
     },
+    "market": "市",
+    "name": "中華資安",
+    "news": [
+     {
+      "source": "經濟日報",
+      "time": "12/31 17:23",
+      "title": "6檔台股 ETF 換股壓軸登場 鴻海、聯電、中華資安等入列",
+      "url": "https://money.udn.com/money/story/5618/9973595"
+     },
+     {
+      "source": "經濟日報",
+      "time": "12/31 11:50",
+      "title": "中華資安股價漲逾2倍還可以買？ 分析師喊第1檔千元資安軟體股要來了",
+      "url": "https://money.udn.com/money/story/5607/9972728"
+     },
+     {
+      "source": "經濟日報",
+      "time": "12/30 12:22",
+      "title": "資安股狂飆 中華資安飆777元、奧義賽博攻漲停",
+      "url": "https://money.udn.com/money/story/5607/9970619"
+     }
+    ],
+    "price": 854,
     "revenue": {
-     "ym": "2026-11",
      "mom": 21.49,
+     "ym": "2026-11",
      "yoy": 29.99
-    }
+    },
+    "theme": "資安服務",
+    "turnover_pct": 4.9,
+    "turnover_rank": 81,
+    "value_rank": 98,
+    "value_yi": 16.9
    }
-  ]
+  ],
+  "top": 100
  },
  "inst_lookback": 10,
- "revenue_month": "2026-11",
+ "light": "green",
  "light_history": [
   {
    "date": "2026-12-17",
@@ -2930,1412 +1120,10 @@
    "light": "green"
   }
  ],
- "track_record": {
-  "months": [
-   {
-    "month": "2026-10",
-    "status": "settled",
-    "settle_date": "2026-10-30",
-    "count": 26,
-    "counted": 26,
-    "win_rate": 11.5,
-    "avg_return": -11.84,
-    "picks": [
-     {
-      "code": "2344",
-      "name": "華邦電",
-      "start": "2026-10-28",
-      "entry_date": "2026-10-28",
-      "entry": 172.0,
-      "exit": 164.5,
-      "ret": -4.36,
-      "relist": [],
-      "days": 2,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "6770",
-      "name": "力積電",
-      "start": "2026-10-28",
-      "entry_date": "2026-10-28",
-      "entry": 71.3,
-      "exit": 66.6,
-      "ret": -6.59,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3231",
-      "name": "緯創",
-      "start": "2026-10-21",
-      "entry_date": "2026-10-21",
-      "entry": 195.0,
-      "exit": 183.5,
-      "ret": -5.9,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "6269",
-      "name": "台郡",
-      "start": "2026-10-19",
-      "entry_date": "2026-10-19",
-      "entry": 80.3,
-      "exit": 69.0,
-      "ret": -14.07,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "8046",
-      "name": "南電",
-      "start": "2026-10-15",
-      "entry_date": "2026-10-15",
-      "entry": 1345.0,
-      "exit": 1190.0,
-      "ret": -11.52,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "6278",
-      "name": "台表科",
-      "start": "2026-10-15",
-      "entry_date": "2026-10-15",
-      "entry": 303.0,
-      "exit": 252.5,
-      "ret": -16.67,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "1802",
-      "name": "台玻",
-      "start": "2026-10-14",
-      "entry_date": "2026-10-14",
-      "entry": 67.0,
-      "exit": 62.3,
-      "ret": -7.01,
-      "relist": [
-       "2026-10-19",
-       "2026-10-22"
-      ],
-      "days": 4,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2368",
-      "name": "金像電",
-      "start": "2026-10-13",
-      "entry_date": "2026-10-13",
-      "entry": 1170.0,
-      "exit": 1020.0,
-      "ret": -12.82,
-      "relist": [],
-      "days": 5,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3711",
-      "name": "日月光投控",
-      "start": "2026-10-12",
-      "entry_date": "2026-10-12",
-      "entry": 762.0,
-      "exit": 668.0,
-      "ret": -12.34,
-      "relist": [
-       "2026-10-30"
-      ],
-      "days": 2,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "7769",
-      "name": "鴻勁",
-      "start": "2026-10-12",
-      "entry_date": "2026-10-12",
-      "entry": 6490.0,
-      "exit": 4950.0,
-      "ret": -23.73,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2383",
-      "name": "台光電",
-      "start": "2026-10-12",
-      "entry_date": "2026-10-12",
-      "entry": 6150.0,
-      "exit": 4675.0,
-      "ret": -23.98,
-      "relist": [
-       "2026-10-22"
-      ],
-      "days": 3,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2408",
-      "name": "南亞科",
-      "start": "2026-10-08",
-      "entry_date": "2026-10-08",
-      "entry": 532.0,
-      "exit": 454.5,
-      "ret": -14.57,
-      "relist": [
-       "2026-10-29"
-      ],
-      "days": 2,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "4958",
-      "name": "臻鼎-KY",
-      "start": "2026-10-08",
-      "entry_date": "2026-10-08",
-      "entry": 592.0,
-      "exit": 486.0,
-      "ret": -17.91,
-      "relist": [
-       "2026-10-13",
-       "2026-10-16",
-       "2026-10-20"
-      ],
-      "days": 7,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "1815",
-      "name": "富喬",
-      "start": "2026-10-07",
-      "entry_date": "2026-10-07",
-      "entry": 132.5,
-      "exit": 126.5,
-      "ret": -4.53,
-      "relist": [
-       "2026-10-14",
-       "2026-10-16"
-      ],
-      "days": 7,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2327",
-      "name": "國巨*",
-      "start": "2026-10-07",
-      "entry_date": "2026-10-07",
-      "entry": 647.0,
-      "exit": 502.0,
-      "ret": -22.41,
-      "relist": [
-       "2026-10-30"
-      ],
-      "days": 2,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "1303",
-      "name": "南亞",
-      "start": "2026-10-06",
-      "entry_date": "2026-10-06",
-      "entry": 293.0,
-      "exit": 296.0,
-      "ret": 1.02,
-      "relist": [
-       "2026-10-13",
-       "2026-10-27"
-      ],
-      "days": 14,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3661",
-      "name": "世芯-KY",
-      "start": "2026-10-06",
-      "entry_date": "2026-10-06",
-      "entry": 4180.0,
-      "exit": 3425.0,
-      "ret": -18.06,
-      "relist": [],
-      "days": 5,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2313",
-      "name": "華通",
-      "start": "2026-10-06",
-      "entry_date": "2026-10-06",
-      "entry": 252.0,
-      "exit": 202.0,
-      "ret": -19.84,
-      "relist": [
-       "2026-10-12"
-      ],
-      "days": 2,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "6274",
-      "name": "台燿",
-      "start": "2026-10-06",
-      "entry_date": "2026-10-06",
-      "entry": 1755.0,
-      "exit": 1265.0,
-      "ret": -27.92,
-      "relist": [
-       "2026-10-13",
-       "2026-10-30"
-      ],
-      "days": 6,
-      "carried_in": false,
-      "carried_out": true,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "8358",
-      "name": "金居",
-      "start": "2026-10-05",
-      "entry_date": "2026-10-05",
-      "entry": 570.0,
-      "exit": 405.0,
-      "ret": -28.95,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3105",
-      "name": "穩懋",
-      "start": "2026-10-02",
-      "entry_date": "2026-10-02",
-      "entry": 591.0,
-      "exit": 578.0,
-      "ret": -2.2,
-      "relist": [
-       "2026-10-29"
-      ],
-      "days": 4,
-      "carried_in": false,
-      "carried_out": true,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2492",
-      "name": "華新科",
-      "start": "2026-10-01",
-      "entry_date": "2026-10-01",
-      "entry": 329.0,
-      "exit": 381.0,
-      "ret": 15.81,
-      "relist": [
-       "2026-10-07",
-       "2026-10-29"
-      ],
-      "days": 4,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3026",
-      "name": "禾伸堂",
-      "start": "2026-10-01",
-      "entry_date": "2026-10-01",
-      "entry": 852.0,
-      "exit": 707.0,
-      "ret": -17.02,
-      "relist": [
-       "2026-10-08"
-      ],
-      "days": 2,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3037",
-      "name": "欣興",
-      "start": "2026-10-01",
-      "entry_date": "2026-10-01",
-      "entry": 1215.0,
-      "exit": 989.0,
-      "ret": -18.6,
-      "relist": [
-       "2026-10-27"
-      ],
-      "days": 5,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "6213",
-      "name": "聯茂",
-      "start": "2026-09-29",
-      "entry_date": "2026-09-30",
-      "entry": 623.0,
-      "exit": 687.0,
-      "ret": 10.27,
-      "relist": [
-       "2026-10-20",
-       "2026-10-22"
-      ],
-      "days": 9,
-      "carried_in": true,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3189",
-      "name": "景碩",
-      "start": "2026-09-24",
-      "entry_date": "2026-09-30",
-      "entry": 970.0,
-      "exit": 932.0,
-      "ret": -3.92,
-      "relist": [
-       "2026-10-21",
-       "2026-10-28"
-      ],
-      "days": 8,
-      "carried_in": true,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     }
-    ]
-   },
-   {
-    "month": "2026-11",
-    "status": "settled",
-    "settle_date": "2026-11-30",
-    "count": 27,
-    "counted": 26,
-    "win_rate": 46.2,
-    "avg_return": -2.2,
-    "picks": [
-     {
-      "code": "8046",
-      "name": "南電",
-      "start": "2026-11-30",
-      "entry_date": "2026-11-30",
-      "entry": 747.0,
-      "exit": 747.0,
-      "ret": 0.0,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": true
-     },
-     {
-      "code": "3189",
-      "name": "景碩",
-      "start": "2026-11-25",
-      "entry_date": "2026-11-25",
-      "entry": 495.0,
-      "exit": 579.0,
-      "ret": 16.97,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2368",
-      "name": "金像電",
-      "start": "2026-11-25",
-      "entry_date": "2026-11-25",
-      "entry": 905.0,
-      "exit": 1020.0,
-      "ret": 12.71,
-      "relist": [],
-      "days": 3,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2379",
-      "name": "瑞昱",
-      "start": "2026-11-24",
-      "entry_date": "2026-11-24",
-      "entry": 694.0,
-      "exit": 736.0,
-      "ret": 6.05,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2618",
-      "name": "長榮航",
-      "start": "2026-11-24",
-      "entry_date": "2026-11-24",
-      "entry": 48.6,
-      "exit": 49.95,
-      "ret": 2.78,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2412",
-      "name": "中華電",
-      "start": "2026-11-24",
-      "entry_date": "2026-11-24",
-      "entry": 164.5,
-      "exit": 165.0,
-      "ret": 0.3,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2603",
-      "name": "長榮",
-      "start": "2026-11-24",
-      "entry_date": "2026-11-24",
-      "entry": 257.0,
-      "exit": 254.5,
-      "ret": -0.97,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2344",
-      "name": "華邦電",
-      "start": "2026-11-20",
-      "entry_date": "2026-11-20",
-      "entry": 89.2,
-      "exit": 114.0,
-      "ret": 27.8,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3665",
-      "name": "貿聯-KY",
-      "start": "2026-11-19",
-      "entry_date": "2026-11-19",
-      "entry": 1440.0,
-      "exit": 1825.0,
-      "ret": 26.74,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3653",
-      "name": "健策",
-      "start": "2026-11-18",
-      "entry_date": "2026-11-18",
-      "entry": 4570.0,
-      "exit": 5210.0,
-      "ret": 14.0,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3661",
-      "name": "世芯-KY",
-      "start": "2026-11-10",
-      "entry_date": "2026-11-10",
-      "entry": 3420.0,
-      "exit": 3950.0,
-      "ret": 15.5,
-      "relist": [
-       "2026-11-25"
-      ],
-      "days": 12,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "8299",
-      "name": "群聯",
-      "start": "2026-11-10",
-      "entry_date": "2026-11-10",
-      "entry": 1675.0,
-      "exit": 1735.0,
-      "ret": 3.58,
-      "relist": [
-       "2026-11-19",
-       "2026-11-26"
-      ],
-      "days": 4,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2330",
-      "name": "台積電",
-      "start": "2026-11-09",
-      "entry_date": "2026-11-09",
-      "entry": 2235.0,
-      "exit": 2280.0,
-      "ret": 2.01,
-      "relist": [
-       "2026-11-19",
-       "2026-11-30"
-      ],
-      "days": 4,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2303",
-      "name": "聯電",
-      "start": "2026-11-09",
-      "entry_date": "2026-11-09",
-      "entry": 96.7,
-      "exit": 91.6,
-      "ret": -5.27,
-      "relist": [
-       "2026-11-17",
-       "2026-11-19",
-       "2026-11-26"
-      ],
-      "days": 7,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2408",
-      "name": "南亞科",
-      "start": "2026-11-06",
-      "entry_date": "2026-11-06",
-      "entry": 343.5,
-      "exit": 338.5,
-      "ret": -1.46,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "4958",
-      "name": "臻鼎-KY",
-      "start": "2026-11-05",
-      "entry_date": "2026-11-05",
-      "entry": 394.0,
-      "exit": 381.0,
-      "ret": -3.3,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2383",
-      "name": "台光電",
-      "start": "2026-11-04",
-      "entry_date": "2026-11-04",
-      "entry": 4555.0,
-      "exit": 3965.0,
-      "ret": -12.95,
-      "relist": [],
-      "days": 3,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "1815",
-      "name": "富喬",
-      "start": "2026-11-04",
-      "entry_date": "2026-11-04",
-      "entry": 135.0,
-      "exit": 113.5,
-      "ret": -15.93,
-      "relist": [
-       "2026-11-10"
-      ],
-      "days": 4,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "1303",
-      "name": "南亞",
-      "start": "2026-11-03",
-      "entry_date": "2026-11-03",
-      "entry": 271.0,
-      "exit": 259.0,
-      "ret": -4.43,
-      "relist": [
-       "2026-11-05",
-       "2026-11-25",
-       "2026-11-30"
-      ],
-      "days": 13,
-      "carried_in": false,
-      "carried_out": true,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "1802",
-      "name": "台玻",
-      "start": "2026-11-03",
-      "entry_date": "2026-11-03",
-      "entry": 67.7,
-      "exit": 62.0,
-      "ret": -8.42,
-      "relist": [
-       "2026-11-11"
-      ],
-      "days": 5,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3443",
-      "name": "創意",
-      "start": "2026-11-03",
-      "entry_date": "2026-11-03",
-      "entry": 6795.0,
-      "exit": 5595.0,
-      "ret": -17.66,
-      "relist": [
-       "2026-11-11",
-       "2026-11-16",
-       "2026-11-23"
-      ],
-      "days": 9,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "6213",
-      "name": "聯茂",
-      "start": "2026-11-03",
-      "entry_date": "2026-11-03",
-      "entry": 600.0,
-      "exit": 447.0,
-      "ret": -25.5,
-      "relist": [],
-      "days": 2,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2454",
-      "name": "聯發科",
-      "start": "2026-11-02",
-      "entry_date": "2026-11-02",
-      "entry": 3970.0,
-      "exit": 3995.0,
-      "ret": 0.63,
-      "relist": [
-       "2026-11-10",
-       "2026-11-13",
-       "2026-11-18"
-      ],
-      "days": 5,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2317",
-      "name": "鴻海",
-      "start": "2026-11-02",
-      "entry_date": "2026-11-02",
-      "entry": 251.0,
-      "exit": 227.5,
-      "ret": -9.36,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3037",
-      "name": "欣興",
-      "start": "2026-11-02",
-      "entry_date": "2026-11-02",
-      "entry": 997.0,
-      "exit": 710.0,
-      "ret": -28.79,
-      "relist": [
-       "2026-11-05",
-       "2026-11-23"
-      ],
-      "days": 5,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "6274",
-      "name": "台燿",
-      "start": "2026-10-30",
-      "entry_date": "2026-10-30",
-      "entry": 1265.0,
-      "exit": 800.0,
-      "ret": -36.76,
-      "relist": [
-       "2026-11-09",
-       "2026-11-18",
-       "2026-11-23",
-       "2026-11-25"
-      ],
-      "days": 9,
-      "carried_in": true,
-      "carried_out": true,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3105",
-      "name": "穩懋",
-      "start": "2026-10-29",
-      "entry_date": "2026-10-30",
-      "entry": 578.0,
-      "exit": 488.5,
-      "ret": -15.48,
-      "relist": [
-       "2026-11-13"
-      ],
-      "days": 6,
-      "carried_in": true,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     }
-    ]
-   },
-   {
-    "month": "2026-12",
-    "status": "open",
-    "settle_date": "2026-12-31",
-    "count": 30,
-    "counted": 30,
-    "win_rate": 50.0,
-    "avg_return": -1.28,
-    "picks": [
-     {
-      "code": "8299",
-      "name": "群聯",
-      "start": "2026-12-29",
-      "entry_date": "2026-12-29",
-      "entry": 1785.0,
-      "exit": 1845.0,
-      "ret": 3.36,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "8046",
-      "name": "南電",
-      "start": "2026-12-24",
-      "entry_date": "2026-12-24",
-      "entry": 459.5,
-      "exit": 484.5,
-      "ret": 5.44,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2330",
-      "name": "台積電",
-      "start": "2026-12-24",
-      "entry_date": "2026-12-24",
-      "entry": 2120.0,
-      "exit": 2150.0,
-      "ret": 1.42,
-      "relist": [
-       "2026-12-30"
-      ],
-      "days": 2,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "5388",
-      "name": "中磊",
-      "start": "2026-12-23",
-      "entry_date": "2026-12-23",
-      "entry": 102.0,
-      "exit": 120.0,
-      "ret": 17.65,
-      "relist": [
-       "2026-12-28"
-      ],
-      "days": 2,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "6446",
-      "name": "藥華藥",
-      "start": "2026-12-23",
-      "entry_date": "2026-12-23",
-      "entry": 1445.0,
-      "exit": 1445.0,
-      "ret": 0.0,
-      "relist": [],
-      "days": 2,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2379",
-      "name": "瑞昱",
-      "start": "2026-12-22",
-      "entry_date": "2026-12-22",
-      "entry": 850.0,
-      "exit": 959.0,
-      "ret": 12.82,
-      "relist": [
-       "2026-12-28",
-       "2026-12-30"
-      ],
-      "days": 4,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": true,
-      "month_end": false
-     },
-     {
-      "code": "2464",
-      "name": "盟立",
-      "start": "2026-12-21",
-      "entry_date": "2026-12-21",
-      "entry": 195.5,
-      "exit": 207.5,
-      "ret": 6.14,
-      "relist": [
-       "2026-12-28"
-      ],
-      "days": 3,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2049",
-      "name": "上銀",
-      "start": "2026-12-21",
-      "entry_date": "2026-12-21",
-      "entry": 382.5,
-      "exit": 396.5,
-      "ret": 3.66,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "6285",
-      "name": "啟碁",
-      "start": "2026-12-18",
-      "entry_date": "2026-12-18",
-      "entry": 252.0,
-      "exit": 288.0,
-      "ret": 14.29,
-      "relist": [
-       "2026-12-28"
-      ],
-      "days": 5,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2344",
-      "name": "華邦電",
-      "start": "2026-12-17",
-      "entry_date": "2026-12-17",
-      "entry": 112.5,
-      "exit": 98.0,
-      "ret": -12.89,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2408",
-      "name": "南亞科",
-      "start": "2026-12-17",
-      "entry_date": "2026-12-17",
-      "entry": 317.5,
-      "exit": 272.5,
-      "ret": -14.17,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2368",
-      "name": "金像電",
-      "start": "2026-12-15",
-      "entry_date": "2026-12-15",
-      "entry": 623.0,
-      "exit": 619.0,
-      "ret": -0.64,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "7765",
-      "name": "中華資安",
-      "start": "2026-12-11",
-      "entry_date": "2026-12-11",
-      "entry": 416.0,
-      "exit": 854.0,
-      "ret": 105.29,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2454",
-      "name": "聯發科",
-      "start": "2026-12-11",
-      "entry_date": "2026-12-11",
-      "entry": 3485.0,
-      "exit": 3740.0,
-      "ret": 7.32,
-      "relist": [
-       "2026-12-16",
-       "2026-12-18",
-       "2026-12-24",
-       "2026-12-30"
-      ],
-      "days": 8,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "1802",
-      "name": "台玻",
-      "start": "2026-12-10",
-      "entry_date": "2026-12-10",
-      "entry": 64.6,
-      "exit": 51.6,
-      "ret": -20.12,
-      "relist": [],
-      "days": 2,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3529",
-      "name": "力旺",
-      "start": "2026-12-08",
-      "entry_date": "2026-12-08",
-      "entry": 2950.0,
-      "exit": 4035.0,
-      "ret": 36.78,
-      "relist": [
-       "2026-12-22"
-      ],
-      "days": 3,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2317",
-      "name": "鴻海",
-      "start": "2026-12-07",
-      "entry_date": "2026-12-07",
-      "entry": 214.0,
-      "exit": 224.5,
-      "ret": 4.91,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2383",
-      "name": "台光電",
-      "start": "2026-12-07",
-      "entry_date": "2026-12-07",
-      "entry": 4025.0,
-      "exit": 3370.0,
-      "ret": -16.27,
-      "relist": [
-       "2026-12-09"
-      ],
-      "days": 2,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3443",
-      "name": "創意",
-      "start": "2026-12-04",
-      "entry_date": "2026-12-04",
-      "entry": 6730.0,
-      "exit": 6810.0,
-      "ret": 1.19,
-      "relist": [
-       "2026-12-14",
-       "2026-12-29"
-      ],
-      "days": 12,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "5274",
-      "name": "信驊",
-      "start": "2026-12-04",
-      "entry_date": "2026-12-04",
-      "entry": 12135.0,
-      "exit": 9915.0,
-      "ret": -18.29,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "6213",
-      "name": "聯茂",
-      "start": "2026-12-04",
-      "entry_date": "2026-12-04",
-      "entry": 586.0,
-      "exit": 421.0,
-      "ret": -28.16,
-      "relist": [],
-      "days": 2,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3189",
-      "name": "景碩",
-      "start": "2026-12-03",
-      "entry_date": "2026-12-03",
-      "entry": 620.0,
-      "exit": 393.5,
-      "ret": -36.53,
-      "relist": [
-       "2026-12-08",
-       "2026-12-15",
-       "2026-12-29"
-      ],
-      "days": 5,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2355",
-      "name": "敬鵬",
-      "start": "2026-12-02",
-      "entry_date": "2026-12-02",
-      "entry": 69.8,
-      "exit": 59.0,
-      "ret": -15.47,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3037",
-      "name": "欣興",
-      "start": "2026-12-02",
-      "entry_date": "2026-12-02",
-      "entry": 759.0,
-      "exit": 627.0,
-      "ret": -17.39,
-      "relist": [
-       "2026-12-17",
-       "2026-12-29"
-      ],
-      "days": 5,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "2313",
-      "name": "華通",
-      "start": "2026-12-02",
-      "entry_date": "2026-12-02",
-      "entry": 226.0,
-      "exit": 183.0,
-      "ret": -19.03,
-      "relist": [],
-      "days": 1,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3105",
-      "name": "穩懋",
-      "start": "2026-12-01",
-      "entry_date": "2026-12-01",
-      "entry": 537.0,
-      "exit": 562.0,
-      "ret": 4.66,
-      "relist": [
-       "2026-12-18"
-      ],
-      "days": 4,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3653",
-      "name": "健策",
-      "start": "2026-12-01",
-      "entry_date": "2026-12-01",
-      "entry": 5305.0,
-      "exit": 5460.0,
-      "ret": 2.92,
-      "relist": [
-       "2026-12-11",
-       "2026-12-28"
-      ],
-      "days": 4,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "3661",
-      "name": "世芯-KY",
-      "start": "2026-12-01",
-      "entry_date": "2026-12-01",
-      "entry": 4230.0,
-      "exit": 3965.0,
-      "ret": -6.26,
-      "relist": [
-       "2026-12-14"
-      ],
-      "days": 16,
-      "carried_in": false,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "1303",
-      "name": "南亞",
-      "start": "2026-11-30",
-      "entry_date": "2026-11-30",
-      "entry": 259.0,
-      "exit": 181.5,
-      "ret": -29.92,
-      "relist": [
-       "2026-12-03",
-       "2026-12-08",
-       "2026-12-16",
-       "2026-12-24"
-      ],
-      "days": 11,
-      "carried_in": true,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     },
-     {
-      "code": "6274",
-      "name": "台燿",
-      "start": "2026-11-25",
-      "entry_date": "2026-11-30",
-      "entry": 800.0,
-      "exit": 552.0,
-      "ret": -31.0,
-      "relist": [
-       "2026-12-09",
-       "2026-12-15"
-      ],
-      "days": 7,
-      "carried_in": true,
-      "carried_out": false,
-      "listed": false,
-      "month_end": false
-     }
-    ]
-   }
-  ]
- },
+ "light_reason": "櫃買指數站上5MA與20MA，但仍在60MA之下約9.6%，均線空頭排列、季線續降，維持防禦",
+ "otc_change": 2.26,
+ "otc_change_pct": 0.75,
+ "otc_index": 302.22,
  "otc_kline": [
   [
    "2026-04-13",
@@ -5597,5 +2385,4060 @@
    297.03,
    302.22
   ]
+ ],
+ "otc_ma20": 299.68,
+ "otc_ma5": 296.4,
+ "otc_ma60": 334.24,
+ "revenue_month": "2026-11",
+ "rumors": {
+  "sources": [
+   "@QQ_Timmy",
+   "@BlueJay87476298",
+   "@mingchikuo",
+   "@Leoskie_L"
+  ],
+  "window": [
+   "2026-12-30",
+   "2026-12-31"
+  ],
+  "status": "ok",
+  "updated_at": "2026-12-31 18:09",
+  "groups": [
+   {
+    "industry": "晶圓代工",
+    "items": [
+     {
+      "date": "12/30",
+      "summary": "美系大行調研：設備短缺限制晶圓產能，明年營收預估低於市場共識，但需求遠高於產能；維持2027、2028年資本支出預估830億、920億美元，高於共識，並表示長期成長與毛利率指引有上調機會，重申正向。",
+      "metrics": [
+       {
+        "label": "毛利率",
+        "value": "4Q26 66.7%、1Q27 66.6%（預估）"
+       },
+       {
+        "label": "EPS預估",
+        "value": "2027年148.6元、2028年189.8元"
+       },
+       {
+        "label": "2027年營收",
+        "value": "年增34%（預估）"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2138067306454655321",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "tw_note": "點名台積電，代工漲價與AI需求可望抵銷手機、PC淡季；法說會關注出口管制、先進封裝與德州廠規劃。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/31",
+      "summary": "美系券商看晶片出口管制更新：政策壓抑部分地區的產能擴張，台積電仍是結構性受惠者；美國主要CSP與一線模型公司的訂單不受影響，Neocloud風險較高，需防出貨遞延與地緣政治報復。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138427075161985482",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       },
+       {
+        "code": "2303",
+        "name": "聯電"
+       }
+      ],
+      "tw_note": "券商對台積電、日月光、鴻海維持正向；聯電、世界先進可能間接受惠。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/31",
+      "summary": "分析師整理台積電營收結構：2021至2025年HPC貢獻80%的營收增量，2026年前9月占營收超過65%，並認為公司將輕鬆超越至2029年的5年營收年複合成長25%目標。",
+      "metrics": [
+       {
+        "label": "HPC",
+        "value": "2021–2026年營收增至5.6倍，CAGR 40.9%"
+       },
+       {
+        "label": "總營收",
+        "value": "2021–2026年增至3.1倍，CAGR 25.5%"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2138304803604492746",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "tw_note": "點名台積電，成長主力集中在HPC。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/30",
+      "summary": "外媒報導Oracle安排向Broadcom借款最高157億美元，採購OpenAI客製化推論晶片Jalapeño；兩家財報揭露了同額貸款條件，但未提及OpenAI或晶片名稱，截至11月底尚未動用。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138269410666389691",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Oracle",
+        "ticker": "ORCL"
+       },
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       }
+      ],
+      "tw_note": "交叉比對：OpenAI與Broadcom 6月發表的Jalapeño由台積電代工，融資若落實有助投片需求；路透表示尚無法查證。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/30",
+      "summary": "路透：Google預期2027年在台積電等代工廠的AI晶片產量將與NVIDIA大致相當，Meta也同意租下Crux AI大部分的2027年TPU產能；買家更願意考慮AMD與Google方案，NVIDIA則稱需求仍大於供給。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138070790939840995",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Google",
+        "ticker": "GOOGL"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       },
+       {
+        "name": "AMD",
+        "ticker": "AMD"
+       },
+       {
+        "name": "Meta",
+        "ticker": "META"
+       }
+      ],
+      "tw_note": "報導點名台積電為Google自研晶片代工廠，無論GPU或TPU勝出都在其投片；台積電不評論個別客戶。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/30",
+      "summary": "Epoch AI估算，2027年第二季NVIDIA AI晶片將用掉全球約8.7%的EUV產能，其中HBM約5.0%、GPU邏輯約3.6%；記憶體開始與先進邏輯搶同一批機台。",
+      "reply_note": "數字是模型推估，95%區間為6.40%至11.60%，並非ASML或NVIDIA公布的實際用量。",
+      "post_url": "https://x.com/Leoskie_L/status/2138172484851515527",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       },
+       {
+        "name": "ASML",
+        "ticker": "ASML"
+       },
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       }
+      ],
+      "tw_note": "台積電為NVIDIA代工邏輯晶粒，EUV機台供給會影響擴產速度。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "IC設計",
+    "items": [
+     {
+      "date": "12/30",
+      "summary": "路透：Google預期2027年AI晶片產量與NVIDIA大致相當，並把自研晶片賣到自家資料中心以外的客戶，Meta已同意租用大量TPU產能。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138070790939840995",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Google",
+        "ticker": "GOOGL"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       },
+       {
+        "name": "Meta",
+        "ticker": "META"
+       }
+      ],
+      "tw_note": "交叉比對：聯發科承接Google TPU設計案，外資估2027年為主要放量年，但各家出貨預估差距大。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/30",
+      "summary": "經濟部長龔明鑫證實台灣IC設計全球市占被中國超越、降至第三，將以晶創計畫搶攻AI客製化晶片，目標2030年重回第二；並認為1/2生效的美國晶片法案對台影響中性。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138092815217475760",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       }
+      ],
+      "tw_note": "部長舉例，聯發科近期現金增資有多家美國企業主動參與。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/31",
+      "summary": "美國NSA、NIST、CISA等單位發布後量子密碼後續聯合聲明，要求以更高急迫性加速遷移，列出DSA、P-256、Ed25519等應優先汰換的演算法，國家安全系統應遷移到CNSA 2.0。",
+      "reply_note": "PQC晶片與IP、HSM、憑證管理和網通設備的換代需求可能提前。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138460650670326074",
+      "tw_stocks": [
+       {
+        "code": "3529",
+        "name": "力旺"
+       }
+      ],
+      "tw_note": "交叉比對：力旺子公司熵碼的PQC矽智財已獲伺服器管理晶片與HPC客戶導入，但量產權利金預期2028至2029年才逐漸貢獻。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "記憶體",
+    "items": [
+     {
+      "date": "12/30",
+      "summary": "TrendForce預估1Q27一般型DRAM合約價季增3–8%，漲幅較上季的10–15%收斂；NAND整體轉為季減3–8%，2027年供過於求，只有企業級SSD可望持平，Wafer跌幅最深。",
+      "metrics": [
+       {
+        "label": "DRAM合約價",
+        "value": "1Q27季增3–8%（4Q26季增10–15%）"
+       },
+       {
+        "label": "NAND合約價",
+        "value": "1Q27季減3–8%（4Q26季增8–13%）"
+       },
+       {
+        "label": "HBM價格",
+        "value": "1Q27季增10–15%"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2137943853332332567",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "8299",
+        "name": "群聯"
+       }
+      ],
+      "tw_note": "南亞科、華邦電面對消費型DRAM大致持平；群聯等NAND模組廠面臨報價下跌與去庫存壓力。",
+      "sentiment": "利空",
+      "is_new": true
+     },
+     {
+      "date": "12/30",
+      "summary": "SK海力士向ASML採購65.3億歐元DUV曝光機，2028年底前交機，用於支援記憶體生產；Omdia估可支應每月約20萬片晶圓產能，龍仁新廠預計明年初啟用。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138267461367582763",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       },
+       {
+        "name": "ASML",
+        "ticker": "ASML"
+       }
+      ],
+      "tw_note": "同業大幅擴產，中長期增加DRAM供給，對南亞科、華邦電的報價環境不利；設備分兩年到位，短期影響有限。",
+      "sentiment": "利空",
+      "is_new": true
+     },
+     {
+      "date": "12/30",
+      "summary": "三星西安NAND廠、SK海力士無錫DRAM與大連NAND廠的美國設備年度許可12/31到期，截至30日上午尚無核准消息；出現空窗也不會立刻停產，但若範圍限於維修，製程升級將受阻。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138267775743488323",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "8299",
+        "name": "群聯"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Samsung Electronics",
+        "ticker": "005930.KS"
+       },
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       }
+      ],
+      "tw_note": "無錫廠占SK海力士DRAM產量30–40%、西安廠占三星NAND 30–35%，許可結果牽動DRAM與NAND供給。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/30",
+      "summary": "德明利推出PCIe 6.0企業級SSD，循序讀取28GB/s、比上一代快一倍，提供3.84TB與7.68TB容量，鎖定AI資料中心；尚未公布售價與出貨時程。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138267958241853885",
+      "tw_stocks": [
+       {
+        "code": "8299",
+        "name": "群聯"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "德明利 TWSC",
+        "ticker": "001309.SZ"
+       }
+      ],
+      "tw_note": "群聯同樣經營企業級SSD，屬直接競爭產品；對手尚無出貨時程，實際影響待觀察。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/31",
+      "summary": "蘋果與美光合作在美生產LPDDR5X，包含約85億美元採購承諾，但馬納薩斯廠要到2028年才量產；作者認為手機廠將跟進簽長約，記憶體廠議價力提升。",
+      "reply_note": "一般型DRAM漲幅收斂且部分長約限制漲價，要分產品看合約價。",
+      "post_url": "https://x.com/Leoskie_L/status/2138489573957410843",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Apple",
+        "ticker": "AAPL"
+       },
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       }
+      ],
+      "tw_note": "南亞科、華邦電做標準型DRAM，買方搶長約有利議價，但仍要看各產品報價。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/30",
+      "summary": "長鑫存儲被移出美國國防部1260H名單，作者指出這是遵從禾賽案判決的程序處理，只鬆綁聯邦採購，設備出口管制與2027年12月起的聯邦採購禁令都沒變。",
+      "reply_note": "五角大廈保留重新列入的權利；美光當日下跌也反映1/1生效的出口管制法。",
+      "post_url": "https://x.com/Leoskie_L/status/2138202683697697248",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       },
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       }
+      ],
+      "tw_note": "南亞科、華邦電可能受長鑫殺價預期干擾股價，但長鑫擴產限制未解除。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/31",
+      "summary": "轉述亞洲避險基金年末看法：看空半導體、看多AI應用，共識是2028年資本支出下修；最看空瓶頸題材，並以未來兩年NAND嚴重供過於求為由看空SanDisk。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138533535749386583",
+      "tw_stocks": [
+       {
+        "code": "8299",
+        "name": "群聯"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "SanDisk",
+        "ticker": "SNDK"
+       },
+       {
+        "name": "AXT",
+        "ticker": "AXTI"
+       }
+      ],
+      "tw_note": "群聯業務以NAND控制晶片與模組為主，NAND供過於求的看法對其不利。",
+      "sentiment": "利空",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "PCB/載板",
+    "items": [
+     {
+      "date": "12/31",
+      "summary": "市場傳Ibiden供應NVIDIA Rubin的載板良率不佳，欣興有望取得更多訂單，但轉單尚未證實；欣興12/8把2027年資本預算增至約891億元，作者認為良率才是分單關鍵。",
+      "metrics": [
+       {
+        "label": "毛利率",
+        "value": "欣興3Q26 28.8%，前一季24.8%"
+       },
+       {
+        "label": "3Q26營收",
+        "value": "欣興季增23%"
+       }
+      ],
+      "reply_note": "漲價會推高毛利、新設備折舊會壓低毛利；欣興第三季折舊及攤提52億元，去年同期46.99億元。",
+      "post_url": "https://x.com/Leoskie_L/status/2138502156919714094",
+      "tw_stocks": [
+       {
+        "code": "3037",
+        "name": "欣興"
+       },
+       {
+        "code": "3189",
+        "name": "景碩"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Ibiden",
+        "ticker": "4062.T"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       },
+       {
+        "name": "Samsung Electro-Mechanics",
+        "ticker": "009150.KS"
+       }
+      ],
+      "tw_note": "點名欣興，南電、景碩同為ABF載板廠；Ibiden新廠從投資到產出至少4年，短期供給難補上。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/30",
+      "summary": "燿華表示CCL交期長者超過16週、上游頻頻漲價，板廠接到的是排隊單；上游產能往高階配置，部分舊世代板材反而更容易缺料。",
+      "reply_note": "文中台廠為產業相關公司，不代表供應特定美國客戶。",
+      "post_url": "https://x.com/Leoskie_L/status/2138149835299774918",
+      "tw_stocks": [
+       {
+        "code": "2368",
+        "name": "金像電"
+       }
+      ],
+      "tw_note": "金像電、華通等板廠訂單滿，但出貨與成本受CCL交期和漲價牽制。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "銅箔基板/PCB材料",
+    "items": [
+     {
+      "date": "12/30",
+      "summary": "燿華表示CCL交期短則6–8週、長則超過16週，至少到明年第一季難舒緩，上游幾乎每1–2個月談一次漲價；Prismark估2026至2027年HVLP4銅箔供給只能滿足約七成需求。",
+      "reply_note": "HVLP4供給約七成是Prismark估計；台光電預估Low-DK布2027年下半年緩解，缺口不一定延續到2028年。",
+      "post_url": "https://x.com/Leoskie_L/status/2138149835299774918",
+      "tw_stocks": [
+       {
+        "code": "2383",
+        "name": "台光電"
+       },
+       {
+        "code": "1303",
+        "name": "南亞"
+       }
+      ],
+      "tw_note": "材料吃緊有利台光電、聯茂等CCL廠議價；台光電壓機交期拉長到18–24個月，擴產不易。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/31",
+      "summary": "白宮宣布精煉銅產品自2027/1/1起加徵15%關稅，2028/1/1起提高到30%，疊加在既有關稅之上；完成貿易協定的國家可暫停或調整。",
+      "reply_note": "美國境內外銅價差可能擴大；台灣CCL與PCB屬衍生品，須等商務部後續清單。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138478669719101651",
+      "tw_stocks": [
+       {
+        "code": "2383",
+        "name": "台光電"
+       },
+       {
+        "code": "1303",
+        "name": "南亞"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Freeport-McMoRan",
+        "ticker": "FCX"
+       },
+       {
+        "name": "Southern Copper",
+        "ticker": "SCCO"
+       }
+      ],
+      "tw_note": "銅是CCL與PCB的主要原料；台廠產品若輸美屬衍生品，影響要看之後的清單。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "CPO/光通訊",
+    "items": [
+     {
+      "date": "12/31",
+      "summary": "中國廠商800G光模組傳漲10%、1.6T傳漲25–30%，目前以通路急單為主；作者認為雷射是真正瓶頸，Lumentum已售罄到2029年初，泰谷70mW連續波雷射晶粒預計2027年第二季量產。",
+      "metrics": [
+       {
+        "label": "光模組報價",
+        "value": "800G漲10%、1.6T漲25–30%（傳）"
+       }
+      ],
+      "reply_note": "業界也有說法認為漲價主要由PCB、DSP等零組件帶動，要分清是全面漲價還是只有急單。",
+      "post_url": "https://x.com/Leoskie_L/status/2138514739907187139",
+      "tw_stocks": [
+       {
+        "code": "4979",
+        "name": "華星光"
+       },
+       {
+        "code": "3105",
+        "name": "穩懋"
+       },
+       {
+        "code": "3163",
+        "name": "波若威"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Lumentum",
+        "ticker": "LITE"
+       },
+       {
+        "name": "Coherent",
+        "ticker": "COHR"
+       },
+       {
+        "name": "Marvell",
+        "ticker": "MRVL"
+       },
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       }
+      ],
+      "tw_note": "華星光、眾達-KY、前鼎被點名有機會承接非中國供應鏈需求；穩懋位於雷射代工環節，波若威為光被動元件廠，同屬光通訊鏈。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/30",
+      "summary": "Counterpoint評比27家雷射供應商，指AI光通訊的瓶頸在產能：11家在製造掌控拿到最高分，產能最高分只有2家；Lumentum表示產能已賣到2029年初，Marvell已同意以全股票收購Lumentum。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138165585863487814",
+      "tw_stocks": [
+       {
+        "code": "3105",
+        "name": "穩懋"
+       },
+       {
+        "code": "4979",
+        "name": "華星光"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Lumentum",
+        "ticker": "LITE"
+       },
+       {
+        "name": "Marvell",
+        "ticker": "MRVL"
+       },
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       },
+       {
+        "name": "Coherent",
+        "ticker": "COHR"
+       }
+      ],
+      "tw_note": "交叉比對：聯亞做磷化銦雷射磊晶、穩懋做光電元件代工，屬同一供應瓶頸環節；報告未點名這兩家。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/30",
+      "summary": "華福證券報告指4吋磷化銦基板報價單週漲52.8%至每片人民幣11,000元，今年以來漲155.5%；市場預期中美出口管制升級，放大稀缺溢價。",
+      "metrics": [
+       {
+        "label": "4吋InP基板",
+        "value": "人民幣11,000元，單週漲52.8%"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2138259562465763748",
+      "tw_stocks": [
+       {
+        "code": "3105",
+        "name": "穩懋"
+       },
+       {
+        "code": "4979",
+        "name": "華星光"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "AXT",
+        "ticker": "AXTI"
+       },
+       {
+        "name": "Sivers Semiconductors",
+        "ticker": "SIVE.ST"
+       }
+      ],
+      "tw_note": "交叉比對：聯亞、穩懋、全新是磷化銦基板的下游用戶，漲價推升成本，但缺料也支撐磊晶報價，方向好壞參半。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "12/30",
+      "summary": "JPM看Marvell：FY28營收展望上修到逾220億美元，較前一季預估多逾40億美元，資料中心年增接近翻倍；動能來自1.6T光互連、擴展光學元件提前量產與客製化晶片。",
+      "metrics": [
+       {
+        "label": "FY28營收展望",
+        "value": "Marvell逾220億美元"
+       },
+       {
+        "label": "毛利率",
+        "value": "Marvell FY28 59–60%，先前約58%"
+       }
+      ],
+      "post_url": "https://x.com/BlueJay87476298/status/2138262321583821192",
+      "tw_stocks": [
+       {
+        "code": "4979",
+        "name": "華星光"
+       },
+       {
+        "code": "3163",
+        "name": "波若威"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Marvell",
+        "ticker": "MRVL"
+       }
+      ],
+      "tw_note": "1.6T光互連需求上修，有利光通訊族群的華星光、波若威；兩家與Marvell的直接供貨關係未獲證實。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "散熱",
+    "items": [
+     {
+      "date": "12/31",
+      "summary": "Broadcom與Frore合作為3,000W級新一代XPU開發客製化液冷板，採3.5D XDSiP封裝；一座72顆XPU的機櫃光加速器功耗就超過216kW，數千瓦等級設計幾乎必須採用液冷。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138316930440470954",
+      "tw_stocks": [
+       {
+        "code": "3017",
+        "name": "奇鋐"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Broadcom",
+        "ticker": "AVGO"
+       }
+      ],
+      "tw_note": "交叉比對：奇鋐、雙鴻是主要水冷板廠，健策做均熱片；液冷需求增加，但客製冷板由Frore切入也帶來競爭，且無台廠取得此案的證據。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "矽晶圓",
+    "items": [
+     {
+      "date": "12/31",
+      "summary": "環球晶私募可轉債上限5億美元，洽定由美光認購，最低轉換價每股900元，並搭配10年供應協議；董事長表示2027年產能幾乎售罄，部分客戶先預付約半年貨款。",
+      "metrics": [
+       {
+        "label": "前11月營收",
+        "value": "環球晶538.69億元，年減2.2%"
+       }
+      ],
+      "reply_note": "作者自算若全額以最低價轉換，約增加1,831萬股、占轉換後股數約3.35%，實際條件未定。",
+      "post_url": "https://x.com/Leoskie_L/status/2138444275549364543",
+      "tw_stocks": [
+       {
+        "code": "6488",
+        "name": "環球晶"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       }
+      ],
+      "tw_note": "點名環球晶，長約與預付款鎖定產能；但公司稱漲價尚未完全覆蓋成本。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "網通設備",
+    "items": [
+     {
+      "date": "12/31",
+      "summary": "美國BIS更正12/22實體清單規則，確認智邦是獨立法律實體，將從華運國際物流的別名中刪除；正式更正前，相關限制也不適用於智邦。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138438716381347934",
+      "tw_stocks": [
+       {
+        "code": "2345",
+        "name": "智邦"
+       }
+      ],
+      "tw_note": "點名智邦，誤列實體清單的疑慮解除。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/31",
+      "summary": "投審會12/30核准重大投資案，其中啟碁以1億美元增資美國子公司，製造電腦、電子與光學製品。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138460129070928239",
+      "tw_stocks": [
+       {
+        "code": "6285",
+        "name": "啟碁"
+       }
+      ],
+      "tw_note": "點名啟碁擴大美國製造布局，公告未揭露訂單或營收影響。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "伺服器電源",
+    "items": [
+     {
+      "date": "12/31",
+      "summary": "投審會12/30核准重大投資案，其中台達電以5.1億美元增資香港子公司，用途為改善財務結構。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138460129070928239",
+      "tw_stocks": [
+       {
+        "code": "2308",
+        "name": "台達電"
+       }
+      ],
+      "tw_note": "點名台達電，屬財務安排，未涉及訂單或擴產。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "機器人/自動化",
+    "items": [
+     {
+      "date": "12/31",
+      "summary": "轉述亞洲避險基金年末看法：看多機器人與具身智能，認為模型壓縮讓終端應用可行，2027年可能是AI消費電子與具身智能爆發元年，但多數標的不在美國上市。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138533535749386583",
+      "tw_stocks": [
+       {
+        "code": "2049",
+        "name": "上銀"
+       },
+       {
+        "code": "2464",
+        "name": "盟立"
+       },
+       {
+        "code": "4576",
+        "name": "大銀微系統"
+       }
+      ],
+      "tw_note": "上銀、大銀微系統供應線性傳動與精密運動元件，盟立做自動化整合，屬機器人供應鏈；貼文未點名台廠。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "12/30",
+      "summary": "作者引述大摩：2027年人形機器人可能讓人失望，但另一份報告中機器人模型的任務成功率由19.6%升到41.2%；機器人ETF自5月高點跌近25%，作者視為休整而非反轉。",
+      "post_url": "https://x.com/Leoskie_L/status/2138225332834672670",
+      "tw_stocks": [
+       {
+        "code": "2049",
+        "name": "上銀"
+       },
+       {
+        "code": "2464",
+        "name": "盟立"
+       },
+       {
+        "code": "4576",
+        "name": "大銀微系統"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Global X Robotics & AI ETF",
+        "ticker": "BOTZ"
+       }
+      ],
+      "tw_note": "上銀、大銀微系統、盟立屬機器人與自動化題材，商用進度的看法分歧；貼文未點名台廠。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   }
+  ]
+ },
+ "sector_flows": {
+  "last_week": [
+   {
+    "avg_pct": 1.19,
+    "count": 5,
+    "group": "IC設計",
+    "net_yi": 183.43,
+    "stocks": [
+     {
+      "code": "2454",
+      "name": "聯發科",
+      "net_yi": 74.81,
+      "pct": -3.17
+     },
+     {
+      "code": "2379",
+      "name": "瑞昱",
+      "net_yi": 44.35,
+      "pct": 18.07
+     },
+     {
+      "code": "3443",
+      "name": "創意",
+      "net_yi": 39.63,
+      "pct": -4.66
+     },
+     {
+      "code": "3529",
+      "name": "力旺",
+      "net_yi": 16.34,
+      "pct": 5.76
+     },
+     {
+      "code": "3661",
+      "name": "世芯-KY",
+      "net_yi": 8.3,
+      "pct": -10.03
+     }
+    ]
+   },
+   {
+    "avg_pct": -2.27,
+    "count": 2,
+    "group": "晶圓代工",
+    "net_yi": 88.62,
+    "stocks": [
+     {
+      "code": "2330",
+      "name": "台積電",
+      "net_yi": 93.68,
+      "pct": -0.24
+     },
+     {
+      "code": "2303",
+      "name": "聯電",
+      "net_yi": -5.06,
+      "pct": -4.3
+     }
+    ]
+   },
+   {
+    "avg_pct": -1.54,
+    "count": 2,
+    "group": "網通設備",
+    "net_yi": 40.16,
+    "stocks": [
+     {
+      "code": "6285",
+      "name": "啟碁",
+      "net_yi": 59.27,
+      "pct": 10.52
+     },
+     {
+      "code": "2345",
+      "name": "智邦",
+      "net_yi": -19.11,
+      "pct": -13.59
+     }
+    ]
+   },
+   {
+    "avg_pct": 0.21,
+    "count": 2,
+    "group": "記憶體",
+    "net_yi": 7.34,
+    "stocks": [
+     {
+      "code": "8299",
+      "name": "群聯",
+      "net_yi": 26.35,
+      "pct": 6.98
+     },
+     {
+      "code": "2408",
+      "name": "南亞科",
+      "net_yi": -19.01,
+      "pct": -6.57
+     }
+    ]
+   },
+   {
+    "avg_pct": -10.43,
+    "count": 2,
+    "group": "銅箔基板/PCB材料",
+    "net_yi": 4.67,
+    "stocks": [
+     {
+      "code": "1303",
+      "name": "南亞",
+      "net_yi": 8.33,
+      "pct": -6.85
+     },
+     {
+      "code": "2383",
+      "name": "台光電",
+      "net_yi": -3.66,
+      "pct": -14.02
+     }
+    ]
+   },
+   {
+    "avg_pct": 3.06,
+    "count": 3,
+    "group": "機器人/自動化",
+    "net_yi": 4.57,
+    "stocks": [
+     {
+      "code": "2049",
+      "name": "上銀",
+      "net_yi": 15.89,
+      "pct": 13.36
+     },
+     {
+      "code": "4576",
+      "name": "大銀微系統",
+      "net_yi": 1.01,
+      "pct": 0.87
+     },
+     {
+      "code": "2464",
+      "name": "盟立",
+      "net_yi": -12.33,
+      "pct": -5.04
+     }
+    ]
+   },
+   {
+    "avg_pct": -2.17,
+    "count": 3,
+    "group": "CPO/光通訊",
+    "net_yi": -1.02,
+    "stocks": [
+     {
+      "code": "3008",
+      "name": "大立光",
+      "net_yi": 10.99,
+      "pct": -3.97
+     },
+     {
+      "code": "4979",
+      "name": "華星光",
+      "net_yi": -4.65,
+      "pct": -0.37
+     },
+     {
+      "code": "3163",
+      "name": "波若威",
+      "net_yi": -7.36,
+      "pct": -2.17
+     }
+    ]
+   },
+   {
+    "avg_pct": -11.46,
+    "count": 3,
+    "group": "PCB/載板",
+    "net_yi": -6.93,
+    "stocks": [
+     {
+      "code": "2368",
+      "name": "金像電",
+      "net_yi": 21.8,
+      "pct": -10
+     },
+     {
+      "code": "3189",
+      "name": "景碩",
+      "net_yi": 0.26,
+      "pct": -13.02
+     },
+     {
+      "code": "3037",
+      "name": "欣興",
+      "net_yi": -28.99,
+      "pct": -11.37
+     }
+    ]
+   },
+   {
+    "avg_pct": 0.98,
+    "count": 2,
+    "group": "金融",
+    "net_yi": -7.03,
+    "stocks": [
+     {
+      "code": "2887",
+      "name": "台新新光金",
+      "net_yi": 2.33,
+      "pct": 5.07
+     },
+     {
+      "code": "2881",
+      "name": "富邦金",
+      "net_yi": -9.36,
+      "pct": -3.11
+     }
+    ]
+   }
+  ],
+  "this_week": [
+   {
+    "avg_pct": 7.76,
+    "count": 2,
+    "group": "記憶體",
+    "net_yi": 110.55,
+    "stocks": [
+     {
+      "code": "8299",
+      "name": "群聯",
+      "net_yi": 107.15,
+      "pct": 14.6
+     },
+     {
+      "code": "2408",
+      "name": "南亞科",
+      "net_yi": 3.4,
+      "pct": 0.93
+     }
+    ]
+   },
+   {
+    "avg_pct": 6.73,
+    "count": 5,
+    "group": "IC設計",
+    "net_yi": 75.81,
+    "stocks": [
+     {
+      "code": "2454",
+      "name": "聯發科",
+      "net_yi": 65.39,
+      "pct": 6.4
+     },
+     {
+      "code": "3529",
+      "name": "力旺",
+      "net_yi": 9.94,
+      "pct": 9.95
+     },
+     {
+      "code": "2379",
+      "name": "瑞昱",
+      "net_yi": 5.88,
+      "pct": 15.54
+     },
+     {
+      "code": "3443",
+      "name": "創意",
+      "net_yi": 5.05,
+      "pct": 5.66
+     },
+     {
+      "code": "3661",
+      "name": "世芯-KY",
+      "net_yi": -10.45,
+      "pct": -3.88
+     }
+    ]
+   },
+   {
+    "avg_pct": 10.67,
+    "count": 2,
+    "group": "網通設備",
+    "net_yi": 23.13,
+    "stocks": [
+     {
+      "code": "2345",
+      "name": "智邦",
+      "net_yi": 21.87,
+      "pct": 17.92
+     },
+     {
+      "code": "6285",
+      "name": "啟碁",
+      "net_yi": 1.26,
+      "pct": 3.41
+     }
+    ]
+   },
+   {
+    "avg_pct": 1.14,
+    "count": 2,
+    "group": "晶圓代工",
+    "net_yi": 5.83,
+    "stocks": [
+     {
+      "code": "2303",
+      "name": "聯電",
+      "net_yi": 11.15,
+      "pct": 0.85
+     },
+     {
+      "code": "2330",
+      "name": "台積電",
+      "net_yi": -5.32,
+      "pct": 1.42
+     }
+    ]
+   },
+   {
+    "avg_pct": 15.25,
+    "count": 3,
+    "group": "CPO/光通訊",
+    "net_yi": 5.33,
+    "stocks": [
+     {
+      "code": "3163",
+      "name": "波若威",
+      "net_yi": 3.85,
+      "pct": 19.85
+     },
+     {
+      "code": "4979",
+      "name": "華星光",
+      "net_yi": 3.48,
+      "pct": 13.38
+     },
+     {
+      "code": "3008",
+      "name": "大立光",
+      "net_yi": -2,
+      "pct": 12.53
+     }
+    ]
+   },
+   {
+    "avg_pct": 6.63,
+    "count": 3,
+    "group": "機器人/自動化",
+    "net_yi": -0.18,
+    "stocks": [
+     {
+      "code": "2464",
+      "name": "盟立",
+      "net_yi": 9.88,
+      "pct": 10.08
+     },
+     {
+      "code": "2049",
+      "name": "上銀",
+      "net_yi": -2.01,
+      "pct": 0.51
+     },
+     {
+      "code": "4576",
+      "name": "大銀微系統",
+      "net_yi": -8.05,
+      "pct": 9.29
+     }
+    ]
+   },
+   {
+    "avg_pct": 7.66,
+    "count": 3,
+    "group": "PCB/載板",
+    "net_yi": -10,
+    "stocks": [
+     {
+      "code": "3037",
+      "name": "欣興",
+      "net_yi": 8.25,
+      "pct": 11.76
+     },
+     {
+      "code": "2368",
+      "name": "金像電",
+      "net_yi": -5.07,
+      "pct": 1.14
+     },
+     {
+      "code": "3189",
+      "name": "景碩",
+      "net_yi": -13.18,
+      "pct": 10.07
+     }
+    ]
+   },
+   {
+    "avg_pct": -1.25,
+    "count": 2,
+    "group": "金融",
+    "net_yi": -13.53,
+    "stocks": [
+     {
+      "code": "2881",
+      "name": "富邦金",
+      "net_yi": -5.17,
+      "pct": 2.01
+     },
+     {
+      "code": "2887",
+      "name": "台新新光金",
+      "net_yi": -8.36,
+      "pct": -4.52
+     }
+    ]
+   },
+   {
+    "avg_pct": 1.3,
+    "count": 2,
+    "group": "銅箔基板/PCB材料",
+    "net_yi": -16.16,
+    "stocks": [
+     {
+      "code": "2383",
+      "name": "台光電",
+      "net_yi": 10.93,
+      "pct": 3.69
+     },
+     {
+      "code": "1303",
+      "name": "南亞",
+      "net_yi": -27.09,
+      "pct": -1.09
+     }
+    ]
+   }
+  ],
+  "today": [
+   {
+    "avg_pct": -0.83,
+    "count": 2,
+    "group": "記憶體",
+    "net_yi": 34.61,
+    "stocks": [
+     {
+      "code": "8299",
+      "name": "群聯",
+      "net_yi": 51.82,
+      "pct": 2.22
+     },
+     {
+      "code": "2408",
+      "name": "南亞科",
+      "net_yi": -17.21,
+      "pct": -3.88
+     }
+    ]
+   },
+   {
+    "avg_pct": 8.03,
+    "count": 2,
+    "group": "網通設備",
+    "net_yi": 20.14,
+    "stocks": [
+     {
+      "code": "2345",
+      "name": "智邦",
+      "net_yi": 12.89,
+      "pct": 9.97
+     },
+     {
+      "code": "6285",
+      "name": "啟碁",
+      "net_yi": 7.25,
+      "pct": 6.08
+     }
+    ]
+   },
+   {
+    "avg_pct": 3.16,
+    "count": 3,
+    "group": "機器人/自動化",
+    "net_yi": 4.01,
+    "stocks": [
+     {
+      "code": "2464",
+      "name": "盟立",
+      "net_yi": 6.17,
+      "pct": 1.97
+     },
+     {
+      "code": "2049",
+      "name": "上銀",
+      "net_yi": 1.36,
+      "pct": 2.72
+     },
+     {
+      "code": "4576",
+      "name": "大銀微系統",
+      "net_yi": -3.52,
+      "pct": 4.79
+     }
+    ]
+   },
+   {
+    "avg_pct": 1.29,
+    "count": 3,
+    "group": "CPO/光通訊",
+    "net_yi": -6.02,
+    "stocks": [
+     {
+      "code": "3163",
+      "name": "波若威",
+      "net_yi": -1.3,
+      "pct": 3.59
+     },
+     {
+      "code": "3008",
+      "name": "大立光",
+      "net_yi": -1.72,
+      "pct": 3.44
+     },
+     {
+      "code": "4979",
+      "name": "華星光",
+      "net_yi": -3,
+      "pct": -3.17
+     }
+    ]
+   },
+   {
+    "avg_pct": 1.4,
+    "count": 5,
+    "group": "IC設計",
+    "net_yi": -7.43,
+    "stocks": [
+     {
+      "code": "3529",
+      "name": "力旺",
+      "net_yi": 8.69,
+      "pct": 1.38
+     },
+     {
+      "code": "3661",
+      "name": "世芯-KY",
+      "net_yi": -1.02,
+      "pct": 1.15
+     },
+     {
+      "code": "2379",
+      "name": "瑞昱",
+      "net_yi": -1.54,
+      "pct": 4.58
+     },
+     {
+      "code": "3443",
+      "name": "創意",
+      "net_yi": -5.02,
+      "pct": -0.66
+     },
+     {
+      "code": "2454",
+      "name": "聯發科",
+      "net_yi": -8.54,
+      "pct": 0.54
+     }
+    ]
+   },
+   {
+    "avg_pct": -1.74,
+    "count": 2,
+    "group": "金融",
+    "net_yi": -9.59,
+    "stocks": [
+     {
+      "code": "2881",
+      "name": "富邦金",
+      "net_yi": -2.77,
+      "pct": -0.78
+     },
+     {
+      "code": "2887",
+      "name": "台新新光金",
+      "net_yi": -6.82,
+      "pct": -2.7
+     }
+    ]
+   },
+   {
+    "avg_pct": -0.54,
+    "count": 3,
+    "group": "PCB/載板",
+    "net_yi": -15.84,
+    "stocks": [
+     {
+      "code": "3189",
+      "name": "景碩",
+      "net_yi": 0.88,
+      "pct": -0.51
+     },
+     {
+      "code": "2368",
+      "name": "金像電",
+      "net_yi": -6.14,
+      "pct": -0.48
+     },
+     {
+      "code": "3037",
+      "name": "欣興",
+      "net_yi": -10.58,
+      "pct": -0.63
+     }
+    ]
+   },
+   {
+    "avg_pct": -3.88,
+    "count": 2,
+    "group": "銅箔基板/PCB材料",
+    "net_yi": -38.47,
+    "stocks": [
+     {
+      "code": "2383",
+      "name": "台光電",
+      "net_yi": -3.15,
+      "pct": -1.32
+     },
+     {
+      "code": "1303",
+      "name": "南亞",
+      "net_yi": -35.32,
+      "pct": -6.44
+     }
+    ]
+   },
+   {
+    "avg_pct": -1.17,
+    "count": 2,
+    "group": "晶圓代工",
+    "net_yi": -66.84,
+    "stocks": [
+     {
+      "code": "2303",
+      "name": "聯電",
+      "net_yi": -1.4,
+      "pct": -1.19
+     },
+     {
+      "code": "2330",
+      "name": "台積電",
+      "net_yi": -65.44,
+      "pct": -1.15
+     }
+    ]
+   }
+  ]
+ },
+ "sector_flows_range": {
+  "last_week": [
+   "2026-12-21",
+   "2026-12-24"
+  ],
+  "this_week": [
+   "2026-12-28",
+   "2026-12-31"
+  ],
+  "today": [
+   "2026-12-31",
+   "2026-12-31"
+  ]
+ },
+ "today_focus": [
+  {
+   "source": "鉅亨網",
+   "tag": "總經",
+   "text": "Fed公布12月會議紀要偏鷹：所有與會官員支持當月升息1碼，幾乎全體認為仍需進一步升息，兩名官員曾考慮一次升2碼；利率期貨市場押注明年1月及3月各再升息1碼",
+   "url": "https://news.cnyes.com/news/id/6709690"
+  },
+  {
+   "source": "鉅亨網",
+   "tag": "美股",
+   "text": "美股30日三大指數連3日收黑，道瓊跌493.43點失守5萬點，那斯達克跌0.83%、標普500跌0.84%、費半跌1.49%；輝達跌2.46%、Meta跌2.34%，台積電ADR跌0.35%",
+   "url": "https://news.cnyes.com/news/id/6709348"
+  },
+  {
+   "source": "鉅亨網",
+   "tag": "台股",
+   "text": "台股31日封關日一度重挫逾580點，終場跌240.64點收38835.27點，成交值5356.59億元；台積電最後一盤遭砍5265張、收跌1.15%報2150元。全年漲9871.67點、約34.1%，創史上最大年度漲點",
+   "url": "https://news.cnyes.com/news/id/6710172"
+  },
+  {
+   "source": "鉅亨網",
+   "tag": "台股",
+   "text": "經濟部長龔明鑫談美國晶片管制法案：輸美AI伺服器多在台灣、墨西哥或美國組裝，東南亞組裝銷美比例極低，對台廠實際影響有限，後續關鍵在美國行政部門如何執行",
+   "url": "https://news.cnyes.com/news/id/6710329"
+  },
+  {
+   "source": "鉅亨網",
+   "tag": "國際",
+   "text": "美國2027年1月1日起對進口精煉銅課徵15%關稅，2028年再升至30%，未來幾周並可能納入更多銅衍生產品；消息帶動倫敦銅價一度漲8.5%至每噸13029.5美元、紐約銅價一度大漲18%",
+   "url": "https://news.cnyes.com/news/id/6710123"
+  },
+  {
+   "source": "鉅亨網",
+   "tag": "國際",
+   "text": "美軍空襲古巴後兩天，川普30日再度召集國安高層商討伊朗下一步，知情人士稱正考慮數日內重啟大規模軍事行動、迫使德黑蘭重返談判，但尚未做出最終決定",
+   "url": "https://news.cnyes.com/news/id/6709806"
+  },
+  {
+   "source": "鉅亨網",
+   "tag": "美股",
+   "text": "美光30日再跌1.98%收698.22美元，連8個交易日收黑、累計重挫18.8%，為逾11年最長跌勢；TrendForce估2027年第一季NAND合約價季跌3%至8%，傳統DRAM合約價季漲3%至8%",
+   "url": "https://news.cnyes.com/news/id/6709748"
+  },
+  {
+   "source": "鉅亨網",
+   "tag": "總經",
+   "text": "新台幣31日封關收33.088元、貶3.8分，為2003年以來最低封關價，全年貶約5.2%；反映外資台股獲利了結並匯出，法人關注2027年是否下探33.8元",
+   "url": "https://news.cnyes.com/news/id/6710408"
+  }
+ ],
+ "top30": [
+  {
+   "change_pct": -1.15,
+   "code": "2330",
+   "high": 2165,
+   "inst": {
+    "foreign_streak": -1,
+    "foreign_turn": false,
+    "trust_streak": 5,
+    "trust_turn": false
+   },
+   "low": 2135,
+   "market": "市",
+   "market_cap": "55.75兆",
+   "name": "台積電",
+   "open": 2140,
+   "price": 2150,
+   "rank": 1,
+   "revenue": {
+    "mom": -4.25,
+    "ym": "2026-11",
+    "yoy": 63.52
+   },
+   "theme": "晶圓代工(先進製程)",
+   "turnover": "391.5億"
+  },
+  {
+   "change_pct": -0.63,
+   "code": "3037",
+   "high": 646,
+   "inst": {
+    "foreign_streak": -2,
+    "foreign_turn": false,
+    "trust_streak": 2,
+    "trust_turn": false
+   },
+   "low": 600,
+   "market": "市",
+   "market_cap": "1.03兆",
+   "name": "欣興",
+   "open": 604,
+   "price": 627,
+   "rank": 2,
+   "revenue": {
+    "mom": 4.03,
+    "ym": "2026-11",
+    "yoy": 71.13
+   },
+   "theme": "ABF載板",
+   "turnover": "196.6億"
+  },
+  {
+   "change_pct": -6.44,
+   "code": "1303",
+   "high": 186.5,
+   "inst": {
+    "foreign_streak": -1,
+    "foreign_turn": false,
+    "trust_streak": -10,
+    "trust_turn": false
+   },
+   "low": 178,
+   "market": "市",
+   "market_cap": "1.44兆",
+   "name": "南亞",
+   "open": 186.5,
+   "price": 181.5,
+   "rank": 3,
+   "rank_up": 8,
+   "revenue": {
+    "mom": 9.13,
+    "ym": "2026-11",
+    "yoy": 80.46
+   },
+   "theme": "電子材料(CCL/玻纖布)",
+   "turnover": "160.1億"
+  },
+  {
+   "change_pct": 2.22,
+   "code": "8299",
+   "high": 1965,
+   "inst": {
+    "foreign_streak": -2,
+    "foreign_turn": false,
+    "trust_streak": 4,
+    "trust_turn": false
+   },
+   "low": 1780,
+   "market": "櫃",
+   "market_cap": "4085.6億",
+   "name": "群聯",
+   "open": 1780,
+   "price": 1845,
+   "rank": 4,
+   "rank_up": 13,
+   "revenue": {
+    "mom": -4.17,
+    "ym": "2026-11",
+    "yoy": 330.32
+   },
+   "theme": "記憶體控制IC",
+   "turnover": "155.3億"
+  },
+  {
+   "change_pct": 0.54,
+   "code": "2454",
+   "high": 3765,
+   "inst": {
+    "foreign_streak": -1,
+    "foreign_turn": false,
+    "trust_streak": -1,
+    "trust_turn": false
+   },
+   "low": 3640,
+   "market": "市",
+   "market_cap": "6.00兆",
+   "name": "聯發科",
+   "open": 3665,
+   "price": 3740,
+   "rank": 5,
+   "revenue": {
+    "mom": 29.94,
+    "ym": "2026-11",
+    "yoy": 52.47
+   },
+   "theme": "IC設計/AI ASIC",
+   "turnover": "145.6億"
+  },
+  {
+   "change_pct": -0.71,
+   "code": "3105",
+   "high": 575,
+   "inst": {
+    "foreign_streak": -1,
+    "foreign_turn": false,
+    "trust_streak": 6,
+    "trust_turn": false
+   },
+   "low": 548,
+   "market": "櫃",
+   "market_cap": "2382.5億",
+   "name": "穩懋",
+   "open": 551,
+   "price": 562,
+   "rank": 6,
+   "revenue": {
+    "mom": 2.32,
+    "ym": "2026-11",
+    "yoy": 29.84
+   },
+   "theme": "砷化鎵晶圓代工",
+   "turnover": "142.4億"
+  },
+  {
+   "change_pct": 5.78,
+   "code": "6488",
+   "high": 628,
+   "inst": {
+    "foreign_streak": 1,
+    "foreign_turn": true,
+    "trust_streak": 4,
+    "trust_turn": false
+   },
+   "low": 567,
+   "market": "櫃",
+   "market_cap": "3189.8億",
+   "name": "環球晶",
+   "open": 571,
+   "price": 604,
+   "rank": 7,
+   "revenue": {
+    "mom": 5.69,
+    "ym": "2026-11",
+    "yoy": 6.87
+   },
+   "theme": "矽晶圓",
+   "turnover": "129.0億"
+  },
+  {
+   "change_pct": 1.97,
+   "code": "2464",
+   "high": 223.5,
+   "inst": {
+    "foreign_streak": 1,
+    "foreign_turn": true,
+    "trust_streak": 10,
+    "trust_turn": false
+   },
+   "low": 198.5,
+   "market": "市",
+   "market_cap": "475.7億",
+   "name": "盟立",
+   "open": 200,
+   "price": 207.5,
+   "rank": 8,
+   "revenue": {
+    "mom": 6.59,
+    "ym": "2026-11",
+    "yoy": 109.94
+   },
+   "theme": "自動化搬運/機器人",
+   "turnover": "127.4億"
+  },
+  {
+   "change_pct": 6.08,
+   "code": "6285",
+   "high": 295,
+   "inst": {
+    "foreign_streak": 1,
+    "foreign_turn": true,
+    "trust_streak": 2,
+    "trust_turn": false
+   },
+   "low": 263,
+   "market": "市",
+   "market_cap": "1420.7億",
+   "name": "啟碁",
+   "open": 266.5,
+   "price": 288,
+   "rank": 9,
+   "revenue": {
+    "mom": -2.41,
+    "ym": "2026-11",
+    "yoy": 98.15
+   },
+   "theme": "低軌衛星終端/網通",
+   "turnover": "125.3億"
+  },
+  {
+   "change_pct": 4.58,
+   "code": "2379",
+   "high": 959,
+   "inst": {
+    "foreign_streak": 10,
+    "foreign_turn": false,
+    "trust_streak": -2,
+    "trust_turn": false
+   },
+   "low": 904,
+   "market": "市",
+   "market_cap": "4944.1億",
+   "name": "瑞昱",
+   "open": 904,
+   "price": 959,
+   "rank": 10,
+   "rank_up": 4,
+   "revenue": {
+    "mom": 15.09,
+    "ym": "2026-11",
+    "yoy": 55.14
+   },
+   "theme": "網通/PC連網IC",
+   "turnover": "109.7億"
+  },
+  {
+   "change_pct": 9.97,
+   "code": "2345",
+   "high": 1875,
+   "inst": {
+    "foreign_streak": 1,
+    "foreign_turn": true,
+    "trust_streak": 5,
+    "trust_turn": false
+   },
+   "is_new": true,
+   "low": 1750,
+   "market": "市",
+   "market_cap": "1.05兆",
+   "name": "智邦",
+   "open": 1840,
+   "price": 1875,
+   "rank": 11,
+   "revenue": {
+    "mom": 4.33,
+    "ym": "2026-11",
+    "yoy": 106.6
+   },
+   "theme": "AI網通交換器",
+   "turnover": "107.7億"
+  },
+  {
+   "change_pct": 2.72,
+   "code": "2049",
+   "high": 406.5,
+   "inst": {
+    "foreign_streak": -2,
+    "foreign_turn": false,
+    "trust_streak": 2,
+    "trust_turn": false
+   },
+   "is_new": true,
+   "low": 375.5,
+   "market": "市",
+   "market_cap": "1402.8億",
+   "name": "上銀",
+   "open": 384.5,
+   "price": 396.5,
+   "rank": 12,
+   "revenue": {
+    "mom": 1.82,
+    "ym": "2026-11",
+    "yoy": 32.99
+   },
+   "theme": "線性滑軌/機器人",
+   "turnover": "80.1億"
+  },
+  {
+   "change_pct": -0.66,
+   "code": "3443",
+   "high": 6920,
+   "inst": {
+    "foreign_streak": -2,
+    "foreign_turn": false,
+    "trust_streak": -1,
+    "trust_turn": false
+   },
+   "low": 6695,
+   "market": "市",
+   "market_cap": "9126.2億",
+   "name": "創意",
+   "open": 6800,
+   "price": 6810,
+   "rank": 13,
+   "revenue": {
+    "mom": 1.99,
+    "ym": "2026-11",
+    "yoy": 118.52
+   },
+   "theme": "AI ASIC設計",
+   "turnover": "79.4億"
+  },
+  {
+   "change_pct": 2.29,
+   "code": "2308",
+   "high": 1125,
+   "inst": {
+    "foreign_streak": -2,
+    "foreign_turn": false,
+    "trust_streak": 3,
+    "trust_turn": false
+   },
+   "low": 1075,
+   "market": "市",
+   "market_cap": "2.90兆",
+   "name": "台達電",
+   "open": 1080,
+   "price": 1115,
+   "rank": 14,
+   "rank_up": 1,
+   "revenue": {
+    "mom": -3.62,
+    "ym": "2026-11",
+    "yoy": 42.37
+   },
+   "theme": "AI伺服器電源",
+   "turnover": "76.6億"
+  },
+  {
+   "change_pct": -0.51,
+   "code": "3189",
+   "high": 404.5,
+   "inst": {
+    "foreign_streak": -3,
+    "foreign_turn": false,
+    "trust_streak": -2,
+    "trust_turn": false
+   },
+   "low": 377,
+   "market": "市",
+   "market_cap": "2073.4億",
+   "name": "景碩",
+   "open": 380,
+   "price": 393.5,
+   "rank": 15,
+   "revenue": {
+    "mom": 1.94,
+    "ym": "2026-11",
+    "yoy": 55.39
+   },
+   "theme": "ABF載板",
+   "turnover": "73.5億"
+  },
+  {
+   "change_pct": 5.15,
+   "code": "3029",
+   "high": 199,
+   "inst": {
+    "foreign_streak": 1,
+    "foreign_turn": true,
+    "trust_streak": 1,
+    "trust_turn": true
+   },
+   "low": 183,
+   "market": "市",
+   "market_cap": "324.0億",
+   "name": "零壹",
+   "open": 184.5,
+   "price": 194,
+   "rank": 16,
+   "rank_up": 9,
+   "revenue": {
+    "mom": 1.63,
+    "ym": "2026-11",
+    "yoy": 120.01
+   },
+   "theme": "資安解決方案代理",
+   "turnover": "72.8億"
+  },
+  {
+   "change_pct": 1.15,
+   "code": "3661",
+   "high": 4040,
+   "inst": {
+    "foreign_streak": -3,
+    "foreign_turn": false,
+    "trust_streak": 2,
+    "trust_turn": false
+   },
+   "low": 3835,
+   "market": "市",
+   "market_cap": "3426.1億",
+   "name": "世芯-KY",
+   "open": 3850,
+   "price": 3965,
+   "rank": 17,
+   "revenue": {
+    "mom": 2.77,
+    "ym": "2026-11",
+    "yoy": 520.88
+   },
+   "theme": "AI ASIC設計",
+   "turnover": "72.3億"
+  },
+  {
+   "change_pct": -3.88,
+   "code": "2408",
+   "high": 280,
+   "inst": {
+    "foreign_streak": -2,
+    "foreign_turn": false,
+    "trust_streak": -2,
+    "trust_turn": false
+   },
+   "low": 272.5,
+   "market": "市",
+   "market_cap": "9401.8億",
+   "name": "南亞科",
+   "open": 275,
+   "price": 272.5,
+   "rank": 18,
+   "revenue": {
+    "mom": 1.83,
+    "ym": "2026-11",
+    "yoy": 365.43
+   },
+   "theme": "記憶體(DRAM)",
+   "turnover": "67.2億"
+  },
+  {
+   "change_pct": -1.32,
+   "code": "2383",
+   "high": 3455,
+   "inst": {
+    "foreign_streak": -3,
+    "foreign_turn": false,
+    "trust_streak": 3,
+    "trust_turn": false
+   },
+   "low": 3315,
+   "market": "市",
+   "market_cap": "1.21兆",
+   "name": "台光電",
+   "open": 3325,
+   "price": 3370,
+   "rank": 19,
+   "revenue": {
+    "mom": 8.33,
+    "ym": "2026-11",
+    "yoy": 226.13
+   },
+   "theme": "CCL銅箔基板",
+   "turnover": "66.6億"
+  },
+  {
+   "change_pct": 3.44,
+   "code": "3008",
+   "high": 4470,
+   "inst": {
+    "foreign_streak": -4,
+    "foreign_turn": false,
+    "trust_streak": 4,
+    "trust_turn": false
+   },
+   "is_new": true,
+   "low": 4150,
+   "market": "市",
+   "market_cap": "5696.3億",
+   "name": "大立光",
+   "open": 4150,
+   "price": 4355,
+   "rank": 20,
+   "revenue": {
+    "mom": -14.82,
+    "ym": "2026-11",
+    "yoy": -6.28
+   },
+   "theme": "CPO光學(FAU)",
+   "turnover": "64.1億"
+  },
+  {
+   "change_pct": 0.56,
+   "code": "2603",
+   "high": 272,
+   "inst": {
+    "foreign_streak": 2,
+    "foreign_turn": false,
+    "trust_streak": -1,
+    "trust_turn": false
+   },
+   "is_new": true,
+   "low": 262.5,
+   "market": "市",
+   "market_cap": "5867.3億",
+   "name": "長榮",
+   "open": 269.5,
+   "price": 271,
+   "rank": 21,
+   "revenue": {
+    "mom": -5.36,
+    "ym": "2026-11",
+    "yoy": 83.56
+   },
+   "theme": "貨櫃航運",
+   "turnover": "63.2億"
+  },
+  {
+   "change_pct": -2.25,
+   "code": "3017",
+   "high": 2420,
+   "inst": {
+    "foreign_streak": 2,
+    "foreign_turn": false,
+    "trust_streak": -2,
+    "trust_turn": false
+   },
+   "low": 2320,
+   "market": "市",
+   "market_cap": "9408.3億",
+   "name": "奇鋐",
+   "open": 2415,
+   "price": 2385,
+   "rank": 22,
+   "rank_up": 2,
+   "revenue": {
+    "mom": 9.17,
+    "ym": "2026-11",
+    "yoy": 38.82
+   },
+   "theme": "散熱模組(液冷)",
+   "turnover": "61.8億"
+  },
+  {
+   "change_pct": 1.38,
+   "code": "3529",
+   "high": 4080,
+   "inst": {
+    "foreign_streak": -4,
+    "foreign_turn": false,
+    "trust_streak": 8,
+    "trust_turn": false
+   },
+   "low": 3905,
+   "market": "櫃",
+   "market_cap": "3013.6億",
+   "name": "力旺",
+   "open": 3980,
+   "price": 4035,
+   "rank": 23,
+   "revenue": {
+    "mom": -47.75,
+    "ym": "2026-11",
+    "yoy": 9.73
+   },
+   "theme": "IP矽智財",
+   "turnover": "60.2億"
+  },
+  {
+   "change_pct": 3.59,
+   "code": "3163",
+   "high": 424,
+   "inst": {
+    "foreign_streak": 4,
+    "foreign_turn": false,
+    "trust_streak": -1,
+    "trust_turn": false
+   },
+   "is_new": true,
+   "low": 398,
+   "market": "櫃",
+   "market_cap": "382.8億",
+   "name": "波若威",
+   "open": 405,
+   "price": 404.5,
+   "rank": 24,
+   "revenue": {
+    "mom": 50.2,
+    "ym": "2026-11",
+    "yoy": 45.83
+   },
+   "theme": "光纖被動元件",
+   "turnover": "58.6億"
+  },
+  {
+   "change_pct": -2.7,
+   "code": "2887",
+   "high": 31.35,
+   "inst": {
+    "foreign_streak": 1,
+    "foreign_turn": true,
+    "trust_streak": -1,
+    "trust_turn": false
+   },
+   "is_new": true,
+   "low": 29.9,
+   "market": "市",
+   "market_cap": "7697.8億",
+   "name": "台新新光金",
+   "open": 31.35,
+   "price": 30.65,
+   "rank": 25,
+   "revenue": {
+    "mom": -30.09,
+    "ym": "2026-11",
+    "yoy": -54.91
+   },
+   "theme": "金控(壽險/銀行)",
+   "turnover": "58.4億"
+  },
+  {
+   "change_pct": -0.48,
+   "code": "2368",
+   "high": 624,
+   "inst": {
+    "foreign_streak": 1,
+    "foreign_turn": true,
+    "trust_streak": -9,
+    "trust_turn": false
+   },
+   "low": 596,
+   "market": "市",
+   "market_cap": "3284.4億",
+   "name": "金像電",
+   "open": 601,
+   "price": 619,
+   "rank": 26,
+   "rank_up": 2,
+   "revenue": {
+    "mom": -5.48,
+    "ym": "2026-11",
+    "yoy": 71.8
+   },
+   "theme": "伺服器PCB",
+   "turnover": "55.3億"
+  },
+  {
+   "change_pct": -0.78,
+   "code": "2881",
+   "high": 129,
+   "inst": {
+    "foreign_streak": -2,
+    "foreign_turn": false,
+    "trust_streak": 3,
+    "trust_turn": false
+   },
+   "is_new": true,
+   "low": 124.5,
+   "market": "市",
+   "market_cap": "1.78兆",
+   "name": "富邦金",
+   "open": 126.5,
+   "price": 127,
+   "rank": 27,
+   "revenue": {
+    "mom": 19.03,
+    "ym": "2026-11",
+    "yoy": -71.05
+   },
+   "theme": "金控(壽險/銀行)",
+   "turnover": "52.1億"
+  },
+  {
+   "change_pct": -3.17,
+   "code": "4979",
+   "high": 318.5,
+   "inst": {
+    "foreign_streak": -1,
+    "foreign_turn": false,
+    "trust_streak": -1,
+    "trust_turn": false
+   },
+   "low": 305,
+   "market": "櫃",
+   "market_cap": "436.8億",
+   "name": "華星光",
+   "open": 309.5,
+   "price": 305,
+   "rank": 28,
+   "revenue": {
+    "mom": 2.42,
+    "ym": "2026-11",
+    "yoy": 37.88
+   },
+   "theme": "光通訊模組",
+   "turnover": "52.1億"
+  },
+  {
+   "change_pct": -1.19,
+   "code": "2303",
+   "high": 84.3,
+   "inst": {
+    "foreign_streak": -2,
+    "foreign_turn": false,
+    "trust_streak": 1,
+    "trust_turn": true
+   },
+   "is_new": true,
+   "low": 82.4,
+   "market": "市",
+   "market_cap": "1.05兆",
+   "name": "聯電",
+   "open": 82.6,
+   "price": 83,
+   "rank": 29,
+   "revenue": {
+    "mom": -0.98,
+    "ym": "2026-11",
+    "yoy": 17.49
+   },
+   "theme": "成熟製程晶圓代工",
+   "turnover": "50.6億"
+  },
+  {
+   "change_pct": 4.79,
+   "code": "4576",
+   "high": 329.5,
+   "inst": {
+    "foreign_streak": -5,
+    "foreign_turn": false,
+    "trust_streak": 1,
+    "trust_turn": false
+   },
+   "is_new": true,
+   "low": 294,
+   "market": "市",
+   "market_cap": "380.4億",
+   "name": "大銀微系統",
+   "open": 296,
+   "price": 317.5,
+   "rank": 30,
+   "revenue": {
+    "mom": 4.46,
+    "ym": "2026-11",
+    "yoy": 84.02
+   },
+   "theme": "精密運動平台/直驅馬達",
+   "turnover": "49.5億"
+  }
+ ],
+ "top5": [
+  {
+   "buy_strategy": "保守守城：綠燈防禦期，雖均線多頭排列並突破20日高點，量能僅5日均量1.19倍且投信連2日賣超，不追高，只在大盤重挫3%以上、量增時分3筆承接。",
+   "chips_signal": "外資買超約1,875張（連5日買超）、投信賣超約2,054張（連2日賣超）；今日量為5日均量1.19倍",
+   "code": "2379",
+   "fundamentals": "2026-11營收 MoM +15.09%、YoY +55.14%（累計YoY +20.18%）",
+   "name": "瑞昱",
+   "news": [
+    {
+     "source": "自由財經",
+     "time": "12/31 16:42",
+     "title": "AI應用從雲端走向邊緣 瑞昱CES秀全場域布局、導入PQC",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5689140"
+    },
+    {
+     "source": "MoneyDJ",
+     "time": "12/31 09:56",
+     "title": "瑞昱限制員工權利增資新股訂116/1/12起上市並採無實體發行",
+     "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4471e523-f10b-46bf-a078-0dd79baf07bc"
+    },
+    {
+     "source": "經濟日報",
+     "time": "12/30 13:15",
+     "title": "規格升級添增動能 法人調升瑞昱獲利預估值及目標價",
+     "url": "https://money.udn.com/money/story/5710/9970772"
+    }
+   ],
+   "rank": 1,
+   "score": 73,
+   "sector": "網通/PC連網IC",
+   "streak": 2,
+   "theme_reason": "題材30分：IC設計主流族群（前20名含聯發科、瑞昱、創意、世芯-KY）；產業機遇10（近7日無新催化）；需求側10：〈陸光通訊模組漲價 掌握關鍵晶片DSP 需求 達發、瑞昱搭上發財車〉(經濟日報 12/30)；供給側0；獲利上修5：〈規格升級添增動能 法人調升瑞昱獲利預估值及目標價〉(經濟日報 12/30)；本益比33.15低於同族群12檔中位數45.30 5。"
+  },
+  {
+   "buy_strategy": "保守守城：綠燈防禦期，均線多頭排列、逼近20日高點且投信連5買，但距高點近不追價，只在大盤重挫3%以上、量增時分3筆布局。",
+   "chips_signal": "外資買超約356張（由賣超轉買超）、投信買超約2,712張（連5日買超），外資投信同買；今日量為5日均量1.05倍",
+   "code": "2464",
+   "fundamentals": "2026-11營收 MoM +6.59%、YoY +109.94%（累計YoY +48.85%）",
+   "name": "盟立",
+   "news": [
+    {
+     "source": "自由財經",
+     "time": "12/29 05:30",
+     "title": "熱門股》盟立爆量留上影線 200元站不上",
+     "url": "https://ec.ltn.com.tw/article/paper/1784108"
+    }
+   ],
+   "rank": 2,
+   "score": 66,
+   "sector": "自動化搬運/機器人",
+   "streak": 1,
+   "theme_reason": "題材25分：機器人/自動化主流族群（前20名含盟立、上銀）；產業機遇10（近7日無新催化）；需求側10：〈盟立明年產能滿載，半導體訂單能見度達2030年〉(MoneyDJ 12/10)；供給側5：〈盟立可望受惠轉單效益 股價升溫〉(經濟日報 12/02)；獲利上修0；本益比68.03不低於同族群5檔中位數44.95 0。"
+  },
+  {
+   "buy_strategy": "保守守城：綠燈防禦期，出口管制疑慮解除後漲停、MACD負轉正，不追漲停價，只在大盤重挫3%以上、主力站賣方時分3筆承接。",
+   "chips_signal": "外資買超約283張（由賣超轉買超）、投信買超約295張（連5日買超），外資投信同買；今日量為5日均量1.37倍",
+   "code": "2345",
+   "fundamentals": "2026-11營收 MoM +4.33%、YoY +106.60%（累計YoY +69.94%）",
+   "name": "智邦",
+   "news": [
+    {
+     "source": "MoneyDJ",
+     "time": "12/31 15:54",
+     "title": "智邦 智邦科技宣布美國 BIS 已正式公告確認智邦並非實體清單受限制企業之別名",
+     "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5b5d4f35-0cff-4519-9853-0a263082cb77"
+    }
+   ],
+   "rank": 3,
+   "score": 63,
+   "sector": "AI網通交換器",
+   "streak": 1,
+   "theme_reason": "題材21分：網通設備主流族群（前20名含啟碁、智邦）；產業機遇10（近7日無新催化）；需求側6：〈智邦11月營收續創高、月增4%，前11月年增七成〉(MoneyDJ 12/08)；供給側0；獲利上修0；本益比25.67低於同族群10檔中位數28.20 5。"
+  },
+  {
+   "buy_strategy": "保守守城：綠燈防禦期，均線多頭排列但MACD紅柱縮短，量能為5日均量1.27倍，只在大盤重挫3%以上、量增時分3筆分批買進。",
+   "chips_signal": "外資買超約1,372張（由賣超轉買超）、投信買超約953張（連2日買超），外資投信同買；今日量為5日均量1.27倍",
+   "code": "6285",
+   "fundamentals": "2026-11營收 MoM -2.41%、YoY +98.15%（累計YoY +49.07%）",
+   "name": "啟碁",
+   "news": [
+    {
+     "source": "MoneyDJ",
+     "time": "12/29 09:44",
+     "title": "啟碁CES聚焦AI連網跨域融合，展示三領域應用",
+     "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=daf21e3d-ec63-47ec-94ab-3ed32f938e8d"
+    }
+   ],
+   "rank": 4,
+   "score": 58,
+   "sector": "低軌衛星終端/網通",
+   "streak": 1,
+   "theme_reason": "題材26分：網通設備主流族群（前20名含啟碁、智邦）；產業機遇10（近7日無新催化）；需求側6：〈明年營收可望維持雙位數成長？啟碁：以公告為準〉(MoneyDJ 12/21)；供給側0；獲利上修5：〈2027年上半年營運淡季不淡 法人調升啟碁目標價〉(經濟日報 12/08)；本益比23.84低於同族群10檔中位數29.11 5。"
+  },
+  {
+   "buy_strategy": "保守守城：綠燈防禦期，雖帶量突破20日高點（5日均量2.13倍），但動能突破只適用紅燈，僅在大盤重挫3%以上時分3筆小量布局。",
+   "chips_signal": "外資買超約161張（由賣超轉買超）、投信買超約130張（由賣超轉買超），外資投信同買；今日量為5日均量2.13倍",
+   "code": "3029",
+   "fundamentals": "2026-11營收 MoM +1.63%、YoY +120.01%（累計YoY +35.77%）",
+   "name": "零壹",
+   "news": [
+    {
+     "source": "自由財經",
+     "time": "12/31 12:06",
+     "title": "焦點股》零壹：資安商機續熱 帶量勁揚",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5688817"
+    },
+    {
+     "source": "經濟日報",
+     "time": "12/31 03:11",
+     "title": "亞馬遜算力漲價 伊雲谷、零壹、邁達特迎商機",
+     "url": "https://money.udn.com/money/story/5612/9971924"
+    }
+   ],
+   "rank": 5,
+   "score": 58,
+   "sector": "資安解決方案代理",
+   "streak": 1,
+   "theme_reason": "題材15分：資安/軟體非今日主流族群；產業機遇0；需求側10：〈亞馬遜算力漲價 伊雲谷、零壹、邁達特迎商機〉(經濟日報 12/31)；供給側0；獲利上修0；本益比25.94低於同族群13檔中位數39.81 5。"
+  }
+ ],
+ "top50_sectors": [
+  {
+   "count": 2,
+   "sector": "PCB/載板",
+   "stocks": [
+    {
+     "code": "3037",
+     "name": "欣興"
+    },
+    {
+     "code": "3189",
+     "name": "景碩"
+    }
+   ]
+  },
+  {
+   "count": 2,
+   "sector": "銅箔基板/PCB材料",
+   "stocks": [
+    {
+     "code": "1303",
+     "name": "南亞"
+    },
+    {
+     "code": "2383",
+     "name": "台光電"
+    }
+   ]
+  },
+  {
+   "count": 2,
+   "sector": "記憶體",
+   "stocks": [
+    {
+     "code": "8299",
+     "name": "群聯"
+    },
+    {
+     "code": "2408",
+     "name": "南亞科"
+    }
+   ]
+  },
+  {
+   "count": 4,
+   "sector": "IC設計",
+   "stocks": [
+    {
+     "code": "2454",
+     "name": "聯發科"
+    },
+    {
+     "code": "2379",
+     "name": "瑞昱"
+    },
+    {
+     "code": "3443",
+     "name": "創意"
+    },
+    {
+     "code": "3661",
+     "name": "世芯-KY"
+    }
+   ]
+  },
+  {
+   "count": 2,
+   "sector": "機器人/自動化",
+   "stocks": [
+    {
+     "code": "2464",
+     "name": "盟立"
+    },
+    {
+     "code": "2049",
+     "name": "上銀"
+    }
+   ]
+  },
+  {
+   "count": 2,
+   "sector": "網通設備",
+   "stocks": [
+    {
+     "code": "6285",
+     "name": "啟碁"
+    },
+    {
+     "code": "2345",
+     "name": "智邦"
+    }
+   ]
+  }
+ ],
+ "track_record": {
+  "months": [
+   {
+    "avg_return": -11.84,
+    "count": 26,
+    "counted": 26,
+    "month": "2026-10",
+    "picks": [
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2344",
+      "days": 2,
+      "entry": 172,
+      "entry_date": "2026-10-28",
+      "exit": 164.5,
+      "listed": false,
+      "month_end": false,
+      "name": "華邦電",
+      "relist": [],
+      "ret": -4.36,
+      "start": "2026-10-28"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "6770",
+      "days": 1,
+      "entry": 71.3,
+      "entry_date": "2026-10-28",
+      "exit": 66.6,
+      "listed": false,
+      "month_end": false,
+      "name": "力積電",
+      "relist": [],
+      "ret": -6.59,
+      "start": "2026-10-28"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3231",
+      "days": 1,
+      "entry": 195,
+      "entry_date": "2026-10-21",
+      "exit": 183.5,
+      "listed": false,
+      "month_end": false,
+      "name": "緯創",
+      "relist": [],
+      "ret": -5.9,
+      "start": "2026-10-21"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "6269",
+      "days": 1,
+      "entry": 80.3,
+      "entry_date": "2026-10-19",
+      "exit": 69,
+      "listed": false,
+      "month_end": false,
+      "name": "台郡",
+      "relist": [],
+      "ret": -14.07,
+      "start": "2026-10-19"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "8046",
+      "days": 1,
+      "entry": 1345,
+      "entry_date": "2026-10-15",
+      "exit": 1190,
+      "listed": false,
+      "month_end": false,
+      "name": "南電",
+      "relist": [],
+      "ret": -11.52,
+      "start": "2026-10-15"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "6278",
+      "days": 1,
+      "entry": 303,
+      "entry_date": "2026-10-15",
+      "exit": 252.5,
+      "listed": false,
+      "month_end": false,
+      "name": "台表科",
+      "relist": [],
+      "ret": -16.67,
+      "start": "2026-10-15"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "1802",
+      "days": 4,
+      "entry": 67,
+      "entry_date": "2026-10-14",
+      "exit": 62.3,
+      "listed": false,
+      "month_end": false,
+      "name": "台玻",
+      "relist": [
+       "2026-10-19",
+       "2026-10-22"
+      ],
+      "ret": -7.01,
+      "start": "2026-10-14"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2368",
+      "days": 5,
+      "entry": 1170,
+      "entry_date": "2026-10-13",
+      "exit": 1020,
+      "listed": false,
+      "month_end": false,
+      "name": "金像電",
+      "relist": [],
+      "ret": -12.82,
+      "start": "2026-10-13"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3711",
+      "days": 2,
+      "entry": 762,
+      "entry_date": "2026-10-12",
+      "exit": 668,
+      "listed": false,
+      "month_end": false,
+      "name": "日月光投控",
+      "relist": [
+       "2026-10-30"
+      ],
+      "ret": -12.34,
+      "start": "2026-10-12"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "7769",
+      "days": 1,
+      "entry": 6490,
+      "entry_date": "2026-10-12",
+      "exit": 4950,
+      "listed": false,
+      "month_end": false,
+      "name": "鴻勁",
+      "relist": [],
+      "ret": -23.73,
+      "start": "2026-10-12"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2383",
+      "days": 3,
+      "entry": 6150,
+      "entry_date": "2026-10-12",
+      "exit": 4675,
+      "listed": false,
+      "month_end": false,
+      "name": "台光電",
+      "relist": [
+       "2026-10-22"
+      ],
+      "ret": -23.98,
+      "start": "2026-10-12"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2408",
+      "days": 2,
+      "entry": 532,
+      "entry_date": "2026-10-08",
+      "exit": 454.5,
+      "listed": false,
+      "month_end": false,
+      "name": "南亞科",
+      "relist": [
+       "2026-10-29"
+      ],
+      "ret": -14.57,
+      "start": "2026-10-08"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "4958",
+      "days": 7,
+      "entry": 592,
+      "entry_date": "2026-10-08",
+      "exit": 486,
+      "listed": false,
+      "month_end": false,
+      "name": "臻鼎-KY",
+      "relist": [
+       "2026-10-13",
+       "2026-10-16",
+       "2026-10-20"
+      ],
+      "ret": -17.91,
+      "start": "2026-10-08"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "1815",
+      "days": 7,
+      "entry": 132.5,
+      "entry_date": "2026-10-07",
+      "exit": 126.5,
+      "listed": false,
+      "month_end": false,
+      "name": "富喬",
+      "relist": [
+       "2026-10-14",
+       "2026-10-16"
+      ],
+      "ret": -4.53,
+      "start": "2026-10-07"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2327",
+      "days": 2,
+      "entry": 647,
+      "entry_date": "2026-10-07",
+      "exit": 502,
+      "listed": false,
+      "month_end": false,
+      "name": "國巨*",
+      "relist": [
+       "2026-10-30"
+      ],
+      "ret": -22.41,
+      "start": "2026-10-07"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "1303",
+      "days": 14,
+      "entry": 293,
+      "entry_date": "2026-10-06",
+      "exit": 296,
+      "listed": false,
+      "month_end": false,
+      "name": "南亞",
+      "relist": [
+       "2026-10-13",
+       "2026-10-27"
+      ],
+      "ret": 1.02,
+      "start": "2026-10-06"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3661",
+      "days": 5,
+      "entry": 4180,
+      "entry_date": "2026-10-06",
+      "exit": 3425,
+      "listed": false,
+      "month_end": false,
+      "name": "世芯-KY",
+      "relist": [],
+      "ret": -18.06,
+      "start": "2026-10-06"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2313",
+      "days": 2,
+      "entry": 252,
+      "entry_date": "2026-10-06",
+      "exit": 202,
+      "listed": false,
+      "month_end": false,
+      "name": "華通",
+      "relist": [
+       "2026-10-12"
+      ],
+      "ret": -19.84,
+      "start": "2026-10-06"
+     },
+     {
+      "carried_in": false,
+      "carried_out": true,
+      "code": "6274",
+      "days": 6,
+      "entry": 1755,
+      "entry_date": "2026-10-06",
+      "exit": 1265,
+      "listed": false,
+      "month_end": false,
+      "name": "台燿",
+      "relist": [
+       "2026-10-13",
+       "2026-10-30"
+      ],
+      "ret": -27.92,
+      "start": "2026-10-06"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "8358",
+      "days": 1,
+      "entry": 570,
+      "entry_date": "2026-10-05",
+      "exit": 405,
+      "listed": false,
+      "month_end": false,
+      "name": "金居",
+      "relist": [],
+      "ret": -28.95,
+      "start": "2026-10-05"
+     },
+     {
+      "carried_in": false,
+      "carried_out": true,
+      "code": "3105",
+      "days": 4,
+      "entry": 591,
+      "entry_date": "2026-10-02",
+      "exit": 578,
+      "listed": false,
+      "month_end": false,
+      "name": "穩懋",
+      "relist": [
+       "2026-10-29"
+      ],
+      "ret": -2.2,
+      "start": "2026-10-02"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2492",
+      "days": 4,
+      "entry": 329,
+      "entry_date": "2026-10-01",
+      "exit": 381,
+      "listed": false,
+      "month_end": false,
+      "name": "華新科",
+      "relist": [
+       "2026-10-07",
+       "2026-10-29"
+      ],
+      "ret": 15.81,
+      "start": "2026-10-01"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3026",
+      "days": 2,
+      "entry": 852,
+      "entry_date": "2026-10-01",
+      "exit": 707,
+      "listed": false,
+      "month_end": false,
+      "name": "禾伸堂",
+      "relist": [
+       "2026-10-08"
+      ],
+      "ret": -17.02,
+      "start": "2026-10-01"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3037",
+      "days": 5,
+      "entry": 1215,
+      "entry_date": "2026-10-01",
+      "exit": 989,
+      "listed": false,
+      "month_end": false,
+      "name": "欣興",
+      "relist": [
+       "2026-10-27"
+      ],
+      "ret": -18.6,
+      "start": "2026-10-01"
+     },
+     {
+      "carried_in": true,
+      "carried_out": false,
+      "code": "6213",
+      "days": 9,
+      "entry": 623,
+      "entry_date": "2026-09-30",
+      "exit": 687,
+      "listed": false,
+      "month_end": false,
+      "name": "聯茂",
+      "relist": [
+       "2026-10-20",
+       "2026-10-22"
+      ],
+      "ret": 10.27,
+      "start": "2026-09-29"
+     },
+     {
+      "carried_in": true,
+      "carried_out": false,
+      "code": "3189",
+      "days": 8,
+      "entry": 970,
+      "entry_date": "2026-09-30",
+      "exit": 932,
+      "listed": false,
+      "month_end": false,
+      "name": "景碩",
+      "relist": [
+       "2026-10-21",
+       "2026-10-28"
+      ],
+      "ret": -3.92,
+      "start": "2026-09-24"
+     }
+    ],
+    "settle_date": "2026-10-30",
+    "status": "settled",
+    "win_rate": 11.5
+   },
+   {
+    "avg_return": -2.2,
+    "count": 27,
+    "counted": 26,
+    "month": "2026-11",
+    "picks": [
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "8046",
+      "days": 1,
+      "entry": 747,
+      "entry_date": "2026-11-30",
+      "exit": 747,
+      "listed": false,
+      "month_end": true,
+      "name": "南電",
+      "relist": [],
+      "ret": 0,
+      "start": "2026-11-30"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3189",
+      "days": 1,
+      "entry": 495,
+      "entry_date": "2026-11-25",
+      "exit": 579,
+      "listed": false,
+      "month_end": false,
+      "name": "景碩",
+      "relist": [],
+      "ret": 16.97,
+      "start": "2026-11-25"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2368",
+      "days": 3,
+      "entry": 905,
+      "entry_date": "2026-11-25",
+      "exit": 1020,
+      "listed": false,
+      "month_end": false,
+      "name": "金像電",
+      "relist": [],
+      "ret": 12.71,
+      "start": "2026-11-25"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2379",
+      "days": 1,
+      "entry": 694,
+      "entry_date": "2026-11-24",
+      "exit": 736,
+      "listed": false,
+      "month_end": false,
+      "name": "瑞昱",
+      "relist": [],
+      "ret": 6.05,
+      "start": "2026-11-24"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2618",
+      "days": 1,
+      "entry": 48.6,
+      "entry_date": "2026-11-24",
+      "exit": 49.95,
+      "listed": false,
+      "month_end": false,
+      "name": "長榮航",
+      "relist": [],
+      "ret": 2.78,
+      "start": "2026-11-24"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2412",
+      "days": 1,
+      "entry": 164.5,
+      "entry_date": "2026-11-24",
+      "exit": 165,
+      "listed": false,
+      "month_end": false,
+      "name": "中華電",
+      "relist": [],
+      "ret": 0.3,
+      "start": "2026-11-24"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2603",
+      "days": 1,
+      "entry": 257,
+      "entry_date": "2026-11-24",
+      "exit": 254.5,
+      "listed": false,
+      "month_end": false,
+      "name": "長榮",
+      "relist": [],
+      "ret": -0.97,
+      "start": "2026-11-24"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2344",
+      "days": 1,
+      "entry": 89.2,
+      "entry_date": "2026-11-20",
+      "exit": 114,
+      "listed": false,
+      "month_end": false,
+      "name": "華邦電",
+      "relist": [],
+      "ret": 27.8,
+      "start": "2026-11-20"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3665",
+      "days": 1,
+      "entry": 1440,
+      "entry_date": "2026-11-19",
+      "exit": 1825,
+      "listed": false,
+      "month_end": false,
+      "name": "貿聯-KY",
+      "relist": [],
+      "ret": 26.74,
+      "start": "2026-11-19"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3653",
+      "days": 1,
+      "entry": 4570,
+      "entry_date": "2026-11-18",
+      "exit": 5210,
+      "listed": false,
+      "month_end": false,
+      "name": "健策",
+      "relist": [],
+      "ret": 14,
+      "start": "2026-11-18"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3661",
+      "days": 12,
+      "entry": 3420,
+      "entry_date": "2026-11-10",
+      "exit": 3950,
+      "listed": false,
+      "month_end": false,
+      "name": "世芯-KY",
+      "relist": [
+       "2026-11-25"
+      ],
+      "ret": 15.5,
+      "start": "2026-11-10"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "8299",
+      "days": 4,
+      "entry": 1675,
+      "entry_date": "2026-11-10",
+      "exit": 1735,
+      "listed": false,
+      "month_end": false,
+      "name": "群聯",
+      "relist": [
+       "2026-11-19",
+       "2026-11-26"
+      ],
+      "ret": 3.58,
+      "start": "2026-11-10"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2330",
+      "days": 4,
+      "entry": 2235,
+      "entry_date": "2026-11-09",
+      "exit": 2280,
+      "listed": false,
+      "month_end": false,
+      "name": "台積電",
+      "relist": [
+       "2026-11-19",
+       "2026-11-30"
+      ],
+      "ret": 2.01,
+      "start": "2026-11-09"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2303",
+      "days": 7,
+      "entry": 96.7,
+      "entry_date": "2026-11-09",
+      "exit": 91.6,
+      "listed": false,
+      "month_end": false,
+      "name": "聯電",
+      "relist": [
+       "2026-11-17",
+       "2026-11-19",
+       "2026-11-26"
+      ],
+      "ret": -5.27,
+      "start": "2026-11-09"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2408",
+      "days": 1,
+      "entry": 343.5,
+      "entry_date": "2026-11-06",
+      "exit": 338.5,
+      "listed": false,
+      "month_end": false,
+      "name": "南亞科",
+      "relist": [],
+      "ret": -1.46,
+      "start": "2026-11-06"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "4958",
+      "days": 1,
+      "entry": 394,
+      "entry_date": "2026-11-05",
+      "exit": 381,
+      "listed": false,
+      "month_end": false,
+      "name": "臻鼎-KY",
+      "relist": [],
+      "ret": -3.3,
+      "start": "2026-11-05"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2383",
+      "days": 3,
+      "entry": 4555,
+      "entry_date": "2026-11-04",
+      "exit": 3965,
+      "listed": false,
+      "month_end": false,
+      "name": "台光電",
+      "relist": [],
+      "ret": -12.95,
+      "start": "2026-11-04"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "1815",
+      "days": 4,
+      "entry": 135,
+      "entry_date": "2026-11-04",
+      "exit": 113.5,
+      "listed": false,
+      "month_end": false,
+      "name": "富喬",
+      "relist": [
+       "2026-11-10"
+      ],
+      "ret": -15.93,
+      "start": "2026-11-04"
+     },
+     {
+      "carried_in": false,
+      "carried_out": true,
+      "code": "1303",
+      "days": 13,
+      "entry": 271,
+      "entry_date": "2026-11-03",
+      "exit": 259,
+      "listed": false,
+      "month_end": false,
+      "name": "南亞",
+      "relist": [
+       "2026-11-05",
+       "2026-11-25",
+       "2026-11-30"
+      ],
+      "ret": -4.43,
+      "start": "2026-11-03"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "1802",
+      "days": 5,
+      "entry": 67.7,
+      "entry_date": "2026-11-03",
+      "exit": 62,
+      "listed": false,
+      "month_end": false,
+      "name": "台玻",
+      "relist": [
+       "2026-11-11"
+      ],
+      "ret": -8.42,
+      "start": "2026-11-03"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3443",
+      "days": 9,
+      "entry": 6795,
+      "entry_date": "2026-11-03",
+      "exit": 5595,
+      "listed": false,
+      "month_end": false,
+      "name": "創意",
+      "relist": [
+       "2026-11-11",
+       "2026-11-16",
+       "2026-11-23"
+      ],
+      "ret": -17.66,
+      "start": "2026-11-03"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "6213",
+      "days": 2,
+      "entry": 600,
+      "entry_date": "2026-11-03",
+      "exit": 447,
+      "listed": false,
+      "month_end": false,
+      "name": "聯茂",
+      "relist": [],
+      "ret": -25.5,
+      "start": "2026-11-03"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2454",
+      "days": 5,
+      "entry": 3970,
+      "entry_date": "2026-11-02",
+      "exit": 3995,
+      "listed": false,
+      "month_end": false,
+      "name": "聯發科",
+      "relist": [
+       "2026-11-10",
+       "2026-11-13",
+       "2026-11-18"
+      ],
+      "ret": 0.63,
+      "start": "2026-11-02"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2317",
+      "days": 1,
+      "entry": 251,
+      "entry_date": "2026-11-02",
+      "exit": 227.5,
+      "listed": false,
+      "month_end": false,
+      "name": "鴻海",
+      "relist": [],
+      "ret": -9.36,
+      "start": "2026-11-02"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3037",
+      "days": 5,
+      "entry": 997,
+      "entry_date": "2026-11-02",
+      "exit": 710,
+      "listed": false,
+      "month_end": false,
+      "name": "欣興",
+      "relist": [
+       "2026-11-05",
+       "2026-11-23"
+      ],
+      "ret": -28.79,
+      "start": "2026-11-02"
+     },
+     {
+      "carried_in": true,
+      "carried_out": true,
+      "code": "6274",
+      "days": 9,
+      "entry": 1265,
+      "entry_date": "2026-10-30",
+      "exit": 800,
+      "listed": false,
+      "month_end": false,
+      "name": "台燿",
+      "relist": [
+       "2026-11-09",
+       "2026-11-18",
+       "2026-11-23",
+       "2026-11-25"
+      ],
+      "ret": -36.76,
+      "start": "2026-10-30"
+     },
+     {
+      "carried_in": true,
+      "carried_out": false,
+      "code": "3105",
+      "days": 6,
+      "entry": 578,
+      "entry_date": "2026-10-30",
+      "exit": 488.5,
+      "listed": false,
+      "month_end": false,
+      "name": "穩懋",
+      "relist": [
+       "2026-11-13"
+      ],
+      "ret": -15.48,
+      "start": "2026-10-29"
+     }
+    ],
+    "settle_date": "2026-11-30",
+    "status": "settled",
+    "win_rate": 46.2
+   },
+   {
+    "avg_return": -1.28,
+    "count": 30,
+    "counted": 30,
+    "month": "2026-12",
+    "picks": [
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "8299",
+      "days": 1,
+      "entry": 1785,
+      "entry_date": "2026-12-29",
+      "exit": 1845,
+      "listed": false,
+      "month_end": false,
+      "name": "群聯",
+      "relist": [],
+      "ret": 3.36,
+      "start": "2026-12-29"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "8046",
+      "days": 1,
+      "entry": 459.5,
+      "entry_date": "2026-12-24",
+      "exit": 484.5,
+      "listed": false,
+      "month_end": false,
+      "name": "南電",
+      "relist": [],
+      "ret": 5.44,
+      "start": "2026-12-24"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2330",
+      "days": 2,
+      "entry": 2120,
+      "entry_date": "2026-12-24",
+      "exit": 2150,
+      "listed": false,
+      "month_end": false,
+      "name": "台積電",
+      "relist": [
+       "2026-12-30"
+      ],
+      "ret": 1.42,
+      "start": "2026-12-24"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "5388",
+      "days": 2,
+      "entry": 102,
+      "entry_date": "2026-12-23",
+      "exit": 120,
+      "listed": false,
+      "month_end": false,
+      "name": "中磊",
+      "relist": [
+       "2026-12-28"
+      ],
+      "ret": 17.65,
+      "start": "2026-12-23"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "6446",
+      "days": 2,
+      "entry": 1445,
+      "entry_date": "2026-12-23",
+      "exit": 1445,
+      "listed": false,
+      "month_end": false,
+      "name": "藥華藥",
+      "relist": [],
+      "ret": 0,
+      "start": "2026-12-23"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2379",
+      "days": 4,
+      "entry": 850,
+      "entry_date": "2026-12-22",
+      "exit": 959,
+      "listed": true,
+      "month_end": false,
+      "name": "瑞昱",
+      "relist": [
+       "2026-12-28",
+       "2026-12-30"
+      ],
+      "ret": 12.82,
+      "start": "2026-12-22"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2464",
+      "days": 3,
+      "entry": 195.5,
+      "entry_date": "2026-12-21",
+      "exit": 207.5,
+      "listed": false,
+      "month_end": false,
+      "name": "盟立",
+      "relist": [
+       "2026-12-28"
+      ],
+      "ret": 6.14,
+      "start": "2026-12-21"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2049",
+      "days": 1,
+      "entry": 382.5,
+      "entry_date": "2026-12-21",
+      "exit": 396.5,
+      "listed": false,
+      "month_end": false,
+      "name": "上銀",
+      "relist": [],
+      "ret": 3.66,
+      "start": "2026-12-21"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "6285",
+      "days": 5,
+      "entry": 252,
+      "entry_date": "2026-12-18",
+      "exit": 288,
+      "listed": false,
+      "month_end": false,
+      "name": "啟碁",
+      "relist": [
+       "2026-12-28"
+      ],
+      "ret": 14.29,
+      "start": "2026-12-18"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2344",
+      "days": 1,
+      "entry": 112.5,
+      "entry_date": "2026-12-17",
+      "exit": 98,
+      "listed": false,
+      "month_end": false,
+      "name": "華邦電",
+      "relist": [],
+      "ret": -12.89,
+      "start": "2026-12-17"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2408",
+      "days": 1,
+      "entry": 317.5,
+      "entry_date": "2026-12-17",
+      "exit": 272.5,
+      "listed": false,
+      "month_end": false,
+      "name": "南亞科",
+      "relist": [],
+      "ret": -14.17,
+      "start": "2026-12-17"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2368",
+      "days": 1,
+      "entry": 623,
+      "entry_date": "2026-12-15",
+      "exit": 619,
+      "listed": false,
+      "month_end": false,
+      "name": "金像電",
+      "relist": [],
+      "ret": -0.64,
+      "start": "2026-12-15"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "7765",
+      "days": 1,
+      "entry": 416,
+      "entry_date": "2026-12-11",
+      "exit": 854,
+      "listed": false,
+      "month_end": false,
+      "name": "中華資安",
+      "relist": [],
+      "ret": 105.29,
+      "start": "2026-12-11"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2454",
+      "days": 8,
+      "entry": 3485,
+      "entry_date": "2026-12-11",
+      "exit": 3740,
+      "listed": false,
+      "month_end": false,
+      "name": "聯發科",
+      "relist": [
+       "2026-12-16",
+       "2026-12-18",
+       "2026-12-24",
+       "2026-12-30"
+      ],
+      "ret": 7.32,
+      "start": "2026-12-11"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "1802",
+      "days": 2,
+      "entry": 64.6,
+      "entry_date": "2026-12-10",
+      "exit": 51.6,
+      "listed": false,
+      "month_end": false,
+      "name": "台玻",
+      "relist": [],
+      "ret": -20.12,
+      "start": "2026-12-10"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3529",
+      "days": 3,
+      "entry": 2950,
+      "entry_date": "2026-12-08",
+      "exit": 4035,
+      "listed": false,
+      "month_end": false,
+      "name": "力旺",
+      "relist": [
+       "2026-12-22"
+      ],
+      "ret": 36.78,
+      "start": "2026-12-08"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2317",
+      "days": 1,
+      "entry": 214,
+      "entry_date": "2026-12-07",
+      "exit": 224.5,
+      "listed": false,
+      "month_end": false,
+      "name": "鴻海",
+      "relist": [],
+      "ret": 4.91,
+      "start": "2026-12-07"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2383",
+      "days": 2,
+      "entry": 4025,
+      "entry_date": "2026-12-07",
+      "exit": 3370,
+      "listed": false,
+      "month_end": false,
+      "name": "台光電",
+      "relist": [
+       "2026-12-09"
+      ],
+      "ret": -16.27,
+      "start": "2026-12-07"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3443",
+      "days": 12,
+      "entry": 6730,
+      "entry_date": "2026-12-04",
+      "exit": 6810,
+      "listed": false,
+      "month_end": false,
+      "name": "創意",
+      "relist": [
+       "2026-12-14",
+       "2026-12-29"
+      ],
+      "ret": 1.19,
+      "start": "2026-12-04"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "5274",
+      "days": 1,
+      "entry": 12135,
+      "entry_date": "2026-12-04",
+      "exit": 9915,
+      "listed": false,
+      "month_end": false,
+      "name": "信驊",
+      "relist": [],
+      "ret": -18.29,
+      "start": "2026-12-04"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "6213",
+      "days": 2,
+      "entry": 586,
+      "entry_date": "2026-12-04",
+      "exit": 421,
+      "listed": false,
+      "month_end": false,
+      "name": "聯茂",
+      "relist": [],
+      "ret": -28.16,
+      "start": "2026-12-04"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3189",
+      "days": 5,
+      "entry": 620,
+      "entry_date": "2026-12-03",
+      "exit": 393.5,
+      "listed": false,
+      "month_end": false,
+      "name": "景碩",
+      "relist": [
+       "2026-12-08",
+       "2026-12-15",
+       "2026-12-29"
+      ],
+      "ret": -36.53,
+      "start": "2026-12-03"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2355",
+      "days": 1,
+      "entry": 69.8,
+      "entry_date": "2026-12-02",
+      "exit": 59,
+      "listed": false,
+      "month_end": false,
+      "name": "敬鵬",
+      "relist": [],
+      "ret": -15.47,
+      "start": "2026-12-02"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3037",
+      "days": 5,
+      "entry": 759,
+      "entry_date": "2026-12-02",
+      "exit": 627,
+      "listed": false,
+      "month_end": false,
+      "name": "欣興",
+      "relist": [
+       "2026-12-17",
+       "2026-12-29"
+      ],
+      "ret": -17.39,
+      "start": "2026-12-02"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "2313",
+      "days": 1,
+      "entry": 226,
+      "entry_date": "2026-12-02",
+      "exit": 183,
+      "listed": false,
+      "month_end": false,
+      "name": "華通",
+      "relist": [],
+      "ret": -19.03,
+      "start": "2026-12-02"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3105",
+      "days": 4,
+      "entry": 537,
+      "entry_date": "2026-12-01",
+      "exit": 562,
+      "listed": false,
+      "month_end": false,
+      "name": "穩懋",
+      "relist": [
+       "2026-12-18"
+      ],
+      "ret": 4.66,
+      "start": "2026-12-01"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3653",
+      "days": 4,
+      "entry": 5305,
+      "entry_date": "2026-12-01",
+      "exit": 5460,
+      "listed": false,
+      "month_end": false,
+      "name": "健策",
+      "relist": [
+       "2026-12-11",
+       "2026-12-28"
+      ],
+      "ret": 2.92,
+      "start": "2026-12-01"
+     },
+     {
+      "carried_in": false,
+      "carried_out": false,
+      "code": "3661",
+      "days": 16,
+      "entry": 4230,
+      "entry_date": "2026-12-01",
+      "exit": 3965,
+      "listed": false,
+      "month_end": false,
+      "name": "世芯-KY",
+      "relist": [
+       "2026-12-14"
+      ],
+      "ret": -6.26,
+      "start": "2026-12-01"
+     },
+     {
+      "carried_in": true,
+      "carried_out": false,
+      "code": "1303",
+      "days": 11,
+      "entry": 259,
+      "entry_date": "2026-11-30",
+      "exit": 181.5,
+      "listed": false,
+      "month_end": false,
+      "name": "南亞",
+      "relist": [
+       "2026-12-03",
+       "2026-12-08",
+       "2026-12-16",
+       "2026-12-24"
+      ],
+      "ret": -29.92,
+      "start": "2026-11-30"
+     },
+     {
+      "carried_in": true,
+      "carried_out": false,
+      "code": "6274",
+      "days": 7,
+      "entry": 800,
+      "entry_date": "2026-11-30",
+      "exit": 552,
+      "listed": false,
+      "month_end": false,
+      "name": "台燿",
+      "relist": [
+       "2026-12-09",
+       "2026-12-15"
+      ],
+      "ret": -31,
+      "start": "2026-11-25"
+     }
+    ],
+    "settle_date": "2026-12-31",
+    "status": "open",
+    "win_rate": 50
+   }
+  ]
+ },
+ "upcoming_events": [
+  {
+   "date": "01/01",
+   "event": "元旦，台股與美股休市；台股1/4（一）為2027年開始交易日"
+  },
+  {
+   "date": "01/01",
+   "event": "川普揚言自1/1起將加拿大汽車及零組件關稅提高至50%，正式命令尚未簽署，期限可能短期延後"
+  },
+  {
+   "date": "01/01",
+   "event": "美國開始對進口精煉銅課徵15%關稅（2028年升至30%）"
+  },
+  {
+   "date": "01/02",
+   "event": "美國《2026年出口管制現代化法案》依彭博報導預計1/2正式成為法律（川普不簽署也不否決），中國表示將分階段反制"
+  },
+  {
+   "date": "01/03",
+   "event": "美國新一屆國會開議，民主黨掌眾院，首100小時議程含廢除川普關稅、終止對伊朗軍事行動"
+  },
+  {
+   "date": "01/04",
+   "event": "CES 2027媒體日與CES Unveiled（1/4–5，美國拉斯維加斯），正式展期1/6–9；AI、機器人與智慧汽車為主軸，媒體報導黃仁勳預計1/5舉辦媒體及分析師活動；鴻海首度參展"
+  },
+  {
+   "date": "01/04",
+   "event": "美國12月ISM製造業指數公布（台北時間23:00）"
+  },
+  {
+   "date": "01/05",
+   "event": "美國USTR新一輪關稅方案（14個貿易夥伴）書面意見截止"
+  },
+  {
+   "date": "01/07",
+   "event": "大立光線上法說會（14:30），說明第四季營運與第一季展望，CPO布局為焦點"
+  },
+  {
+   "date": "01/08",
+   "event": "美國12月非農就業與失業率公布（台北時間21:30）"
+  },
+  {
+   "date": "01/10",
+   "event": "美國暫緩實施出口管制「子公司規則」原訂到期日（美中貿易休兵已延至7/10，此規則是否同步展延未明）"
+  },
+  {
+   "date": "01/10",
+   "event": "台積電12月營收公布（依慣例每月10日前後，日期未正式公布）"
+  },
+  {
+   "date": "01/13",
+   "event": "美國12月CPI公布（台北時間21:30），為1月FOMC（1/26–27）前最後一份CPI"
+  },
+  {
+   "date": "01/13",
+   "event": "南亞科法說會，聚焦DRAM報價與5A新廠量產進度"
+  },
+  {
+   "date": "01/14",
+   "event": "台積電第四季法說會，聚焦2027年資本支出與先進製程報價"
+  },
+  {
+   "date": "01/18",
+   "event": "美國馬丁路德金恩日，美股休市"
+  },
+  {
+   "date": "01/20",
+   "event": "台指期貨/選擇權1月合約結算日（每月第三個星期三）"
+  },
+  {
+   "date": "01/22",
+   "event": "日本央行公布利率決議（1/21–22會議）"
+  },
+  {
+   "date": "01/25",
+   "event": "美國USTR新一輪關稅方案（14個貿易夥伴）公開聽證會開始"
+  },
+  {
+   "date": "01/28",
+   "event": "Fed公布FOMC利率決議（1/26–27會議，台北時間1/28凌晨），市場押注再升息1碼"
+  },
+  {
+   "date": "1月下旬",
+   "event": "美股科技巨頭財報季（Microsoft、Meta、Tesla等依慣例於1月下旬起陸續公布，外部網站預估約1/26–27，日期未正式公布），聚焦2027年AI資本支出展望"
+  }
  ]
 }
