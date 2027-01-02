@@ -1122,10 +1122,10 @@
  ],
  "light_reason": "櫃買指數站上5MA與20MA，但仍在60MA之下約9.6%，均線空頭排列、季線續降，維持防禦",
  "news_update": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "window": [
-   "2026-12-31",
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ]
  },
  "otc_change": 2.26,
@@ -2405,743 +2405,11 @@
    "@Leoskie_L"
   ],
   "window": [
-   "2026-12-31",
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ],
-  "status": "ok",
-  "updated_at": "2027-01-01 19:11",
-  "groups": [
-   {
-    "industry": "晶圓代工",
-    "items": [
-     {
-      "date": "12/31",
-      "summary": "路透檢閱50多份中國企業紀錄，顯示中國晶片廠高度依賴外國設備與維修；美國新法的MATCH Act條款同時限制先進設備出口與既有設備維修，美方有150天訂定細則，可能拖慢中國擴產。",
-      "post_url": "https://x.com/QQ_Timmy/status/2138611361261523234",
-      "tw_stocks": [
-       {
-        "code": "2303",
-        "name": "聯電"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "ASML",
-        "ticker": "ASML"
-       },
-       {
-        "name": "Tokyo Electron",
-        "ticker": "8035.T"
-       },
-       {
-        "name": "SMIC",
-        "ticker": "0981.HK"
-       }
-      ],
-      "tw_note": "交叉比對：媒體分析認為中國廠若因維修受限延誤交貨，車用與工業客戶可能找第二家代工廠，聯電有機會爭取，但尚無實際轉單證據。",
-      "sentiment": "利多",
-      "is_new": true
-     },
-     {
-      "date": "12/31",
-      "summary": "Intel外部晶圓代工營收2026年前9月達8.78億美元，全年可望首度突破10億美元，但第三季只占代工營收6%，過半來自Altera；EMIB-T訂單自2027年下半年起貢獻，14A外部營收要到2028年底或2029年初。",
-      "post_url": "https://x.com/QQ_Timmy/status/2138648792295764372",
-      "tw_stocks": [
-       {
-        "code": "2330",
-        "name": "台積電"
-       },
-       {
-        "code": "2303",
-        "name": "聯電"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Intel",
-        "ticker": "INTC"
-       }
-      ],
-      "tw_note": "交叉比對：Intel是台積電先進製程與封裝的競爭者，目前外部規模仍小；聯電與Intel合作12奈米平台，目標2027年量產。",
-      "sentiment": "中性",
-      "is_new": true
-     },
-     {
-      "date": "12/31",
-      "summary": "Broadcom據報同意借給Oracle最高157億美元，用來採購OpenAI自研的Jalapeño晶片；NVIDIA同週對中小型與海外雲端業者改推保留所有權的租賃。作者認為融資能解決付款，解決不了先進製程與CoWoS產能。",
-      "reply_note": "157億美元是貸款上限，Oracle買下晶片再租給OpenAI只是報導中可能的架構。",
-      "post_url": "https://x.com/Leoskie_L/status/2138580772248551632",
-      "tw_stocks": [
-       {
-        "code": "2330",
-        "name": "台積電"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Broadcom",
-        "ticker": "AVGO"
-       },
-       {
-        "name": "Oracle",
-        "ticker": "ORCL"
-       },
-       {
-        "name": "NVIDIA",
-        "ticker": "NVDA"
-       }
-      ],
-      "tw_note": "點名台積電是換不掉的產線，但若客戶融資鏈收緊，出貨排程也可能跟著變動。",
-      "sentiment": "中性",
-      "is_new": true
-     },
-     {
-      "date": "12/31",
-      "summary": "美系券商看晶片出口管制更新：政策壓抑部分地區的產能擴張，台積電仍是結構性受惠者；美國主要CSP與一線模型公司的訂單不受影響，Neocloud風險較高，需防出貨遞延與地緣政治報復。",
-      "post_url": "https://x.com/QQ_Timmy/status/2138427075161985482",
-      "tw_stocks": [
-       {
-        "code": "2330",
-        "name": "台積電"
-       },
-       {
-        "code": "2303",
-        "name": "聯電"
-       }
-      ],
-      "tw_note": "券商對台積電、日月光、鴻海維持正向；聯電、世界先進可能間接受惠。",
-      "sentiment": "利多"
-     },
-     {
-      "date": "12/31",
-      "summary": "分析師整理台積電營收結構：2021至2025年HPC貢獻80%的營收增量，2026年前9月占營收超過65%，並認為公司將輕鬆超越至2029年的5年營收年複合成長25%目標。",
-      "metrics": [
-       {
-        "label": "HPC",
-        "value": "2021–2026年營收增至5.6倍，CAGR 40.9%"
-       },
-       {
-        "label": "總營收",
-        "value": "2021–2026年增至3.1倍，CAGR 25.5%"
-       }
-      ],
-      "post_url": "https://x.com/QQ_Timmy/status/2138304803604492746",
-      "tw_stocks": [
-       {
-        "code": "2330",
-        "name": "台積電"
-       }
-      ],
-      "tw_note": "點名台積電，成長主力集中在HPC。",
-      "sentiment": "利多"
-     }
-    ]
-   },
-   {
-    "industry": "IC設計",
-    "items": [
-     {
-      "date": "01/01",
-      "summary": "轉述經濟日報編譯路透：知情人士稱Google預期2027年在台積電等晶圓廠的晶片產量大致與NVIDIA相當，Google不予評論；聯發科承接Google TPU v8、v9專案，作者認為ASIC已不只是GPU的補充。",
-      "post_url": "https://x.com/Leoskie_L/status/2138882160811769898",
-      "tw_stocks": [
-       {
-        "code": "2454",
-        "name": "聯發科"
-       },
-       {
-        "code": "2330",
-        "name": "台積電"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Alphabet (Google)",
-        "ticker": "GOOGL"
-       },
-       {
-        "name": "NVIDIA",
-        "ticker": "NVDA"
-       }
-      ],
-      "tw_note": "點名聯發科承接TPU專案、台積電負責生產；原文主題是川湖提前擴產以因應GPU與ASIC伺服器滑軌需求。",
-      "sentiment": "利多",
-      "is_new": true
-     },
-     {
-      "date": "12/31",
-      "summary": "Broadcom據報借錢給Oracle買OpenAI自研晶片，ASIC競爭延伸到誰能替客戶出資；作者推論，沒有同等融資能力的設計服務商，搶單時會多一道門檻。",
-      "post_url": "https://x.com/Leoskie_L/status/2138580772248551632",
-      "tw_stocks": [
-       {
-        "code": "2454",
-        "name": "聯發科"
-       },
-       {
-        "code": "3661",
-        "name": "世芯-KY"
-       },
-       {
-        "code": "3443",
-        "name": "創意"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Broadcom",
-        "ticker": "AVGO"
-       },
-       {
-        "name": "Oracle",
-        "ticker": "ORCL"
-       },
-       {
-        "name": "Marvell",
-        "ticker": "MRVL"
-       }
-      ],
-      "tw_note": "點名聯發科、世芯-KY、創意未被報導有同等融資安排；這是作者推論，不是已發生的掉單。",
-      "sentiment": "利空",
-      "is_new": true
-     },
-     {
-      "date": "12/31",
-      "summary": "Marvell F3Q27營收符合市場共識，資料中心營收占總營收84%，且季增幅連續4季加速；非GAAP毛利率略高於指引中點。",
-      "metrics": [
-       {
-        "label": "F3Q27營收",
-        "value": "31.552億美元，季增15.2%、年增52%"
-       },
-       {
-        "label": "資料中心",
-        "value": "26.504億美元，季增22%、年增75%"
-       },
-       {
-        "label": "毛利率",
-        "value": "F3Q27 58.4%（非GAAP）"
-       }
-      ],
-      "post_url": "https://x.com/BlueJay87476298/status/2138575540575764608",
-      "tw_stocks": [
-       {
-        "code": "3661",
-        "name": "世芯-KY"
-       },
-       {
-        "code": "2330",
-        "name": "台積電"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Marvell",
-        "ticker": "MRVL"
-       }
-      ],
-      "tw_note": "交叉比對：Marvell與世芯-KY都參與亞馬遜Trainium等客製化晶片，既是同業也是競爭者；Marvell晶片採用台積電製程。",
-      "sentiment": "中性",
-      "is_new": true
-     },
-     {
-      "date": "12/31",
-      "summary": "美國NSA、NIST、CISA等單位發布後量子密碼後續聯合聲明，要求以更高急迫性加速遷移，列出DSA、P-256、Ed25519等應優先汰換的演算法，國家安全系統應遷移到CNSA 2.0。",
-      "reply_note": "PQC晶片與IP、HSM、憑證管理和網通設備的換代需求可能提前。",
-      "post_url": "https://x.com/QQ_Timmy/status/2138460650670326074",
-      "tw_stocks": [
-       {
-        "code": "3529",
-        "name": "力旺"
-       }
-      ],
-      "tw_note": "交叉比對：力旺子公司熵碼的PQC矽智財已獲伺服器管理晶片與HPC客戶導入，但量產權利金預期2028至2029年才逐漸貢獻。",
-      "sentiment": "利多"
-     }
-    ]
-   },
-   {
-    "industry": "記憶體",
-    "items": [
-     {
-      "date": "01/01",
-      "summary": "SK海力士向ASML採購65.3億歐元DUV曝光機，最後一台預計2028年底交貨；龍仁二廠首座無塵室目標2029年6月。作者認為缺的是無塵室，記憶體供給吃緊的時間會比想像更長。",
-      "post_url": "https://x.com/Leoskie_L/status/2138919909816181123",
-      "tw_stocks": [
-       {
-        "code": "2408",
-        "name": "南亞科"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "SK hynix",
-        "ticker": "000660.KS"
-       },
-       {
-        "name": "ASML",
-        "ticker": "ASML"
-       }
-      ],
-      "tw_note": "交叉比對：SK海力士是DRAM大廠，新增供給若受無塵室限制，有利南亞科等DRAM廠報價；貼文未點名台廠，機台裝進哪座廠也未揭露。",
-      "sentiment": "利多",
-      "is_new": true
-     },
-     {
-      "date": "01/01",
-      "summary": "韓國12月出口1,413億美元創新高，晶片出口年增258%至744.5億美元，占出口53%；官方歸因於AI基礎建設需求與年底集中出貨，作者預期1月回落，並提醒要把漲價與出貨量分開看。",
-      "reply_note": "扣除半導體的出口仍年增37%；電腦出口106.7億美元、年增422%創新高，主因AI伺服器用企業級SSD。",
-      "post_url": "https://x.com/Leoskie_L/status/2138894743857983598",
-      "tw_stocks": [
-       {
-        "code": "2408",
-        "name": "南亞科"
-       },
-       {
-        "code": "8299",
-        "name": "群聯"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Samsung Electronics",
-        "ticker": "005930.KS"
-       },
-       {
-        "name": "SK hynix",
-        "ticker": "000660.KS"
-       },
-       {
-        "name": "Micron",
-        "ticker": "MU"
-       }
-      ],
-      "tw_note": "點名南亞科會被拿來比較；韓國電腦出口受企業級SSD帶動，群聯做SSD控制晶片與模組，屬同一需求鏈。",
-      "sentiment": "利多",
-      "is_new": true
-     },
-     {
-      "date": "12/31",
-      "summary": "蘋果與美光合作在美生產LPDDR5X，包含約85億美元採購承諾，但馬納薩斯廠要到2028年才量產；作者認為手機廠將跟進簽長約，記憶體廠議價力提升。",
-      "reply_note": "一般型DRAM漲幅收斂且部分長約限制漲價，要分產品看合約價。",
-      "post_url": "https://x.com/Leoskie_L/status/2138489573957410843",
-      "tw_stocks": [
-       {
-        "code": "2408",
-        "name": "南亞科"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Apple",
-        "ticker": "AAPL"
-       },
-       {
-        "name": "Micron",
-        "ticker": "MU"
-       }
-      ],
-      "tw_note": "南亞科、華邦電做標準型DRAM，買方搶長約有利議價，但仍要看各產品報價。",
-      "sentiment": "利多"
-     },
-     {
-      "date": "12/31",
-      "summary": "轉述亞洲避險基金年末看法：看空半導體、看多AI應用，共識是2028年資本支出下修；最看空瓶頸題材，並以未來兩年NAND嚴重供過於求為由看空SanDisk。",
-      "post_url": "https://x.com/QQ_Timmy/status/2138533535749386583",
-      "tw_stocks": [
-       {
-        "code": "8299",
-        "name": "群聯"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "SanDisk",
-        "ticker": "SNDK"
-       },
-       {
-        "name": "AXT",
-        "ticker": "AXTI"
-       }
-      ],
-      "tw_note": "群聯業務以NAND控制晶片與模組為主，NAND供過於求的看法對其不利。",
-      "sentiment": "利空"
-     }
-    ]
-   },
-   {
-    "industry": "PCB/載板",
-    "items": [
-     {
-      "date": "12/31",
-      "summary": "Ibiden新廠要到2030財年才陸續投產，玻璃核心基板也被認為2030年後才實用，2027至2029年高階ABF出現空窗；欣興光復二廠2027年第二季起開出，景碩幼獅新廠2027年下半年量產。",
-      "post_url": "https://x.com/Leoskie_L/status/2138526316555120912",
-      "tw_stocks": [
-       {
-        "code": "3037",
-        "name": "欣興"
-       },
-       {
-        "code": "3189",
-        "name": "景碩"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Ibiden",
-        "ticker": "4062.T"
-       },
-       {
-        "name": "NVIDIA",
-        "ticker": "NVDA"
-       },
-       {
-        "name": "Samsung Electro-Mechanics",
-        "ticker": "009150.KS"
-       }
-      ],
-      "tw_note": "點名欣興與景碩；NVIDIA 11月已出資為景碩幼獅廠購置設備並鎖定產能，但作者強調沒有證據顯示已拿到轉單。",
-      "sentiment": "利多",
-      "is_new": true
-     },
-     {
-      "date": "12/31",
-      "summary": "TrendForce指出1.6T光模組已全面採用mSAP製程PCB，兼具mSAP技術與光模組經驗的廠商少，供應跟不上需求；2026年mSAP光模組PCB累計漲幅接近50%。",
-      "metrics": [
-       {
-        "label": "mSAP光模組PCB",
-        "value": "2026年累計漲幅接近50%"
-       }
-      ],
-      "post_url": "https://x.com/QQ_Timmy/status/2138611137239535903",
-      "tw_stocks": [
-       {
-        "code": "3037",
-        "name": "欣興"
-       }
-      ],
-      "tw_note": "點名欣興與臻鼎、華通已量產出貨高速光模組PCB。",
-      "sentiment": "利多",
-      "is_new": true
-     },
-     {
-      "date": "12/31",
-      "summary": "市場傳Ibiden供應NVIDIA Rubin的載板良率不佳，欣興有望取得更多訂單，但轉單尚未證實；欣興12/8把2027年資本預算增至約891億元，作者認為良率才是分單關鍵。",
-      "metrics": [
-       {
-        "label": "毛利率",
-        "value": "欣興3Q26 28.8%，前一季24.8%"
-       },
-       {
-        "label": "3Q26營收",
-        "value": "欣興季增23%"
-       }
-      ],
-      "reply_note": "漲價會推高毛利、新設備折舊會壓低毛利；欣興第三季折舊及攤提52億元，去年同期46.99億元。",
-      "post_url": "https://x.com/Leoskie_L/status/2138502156919714094",
-      "tw_stocks": [
-       {
-        "code": "3037",
-        "name": "欣興"
-       },
-       {
-        "code": "3189",
-        "name": "景碩"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Ibiden",
-        "ticker": "4062.T"
-       },
-       {
-        "name": "NVIDIA",
-        "ticker": "NVDA"
-       },
-       {
-        "name": "Samsung Electro-Mechanics",
-        "ticker": "009150.KS"
-       }
-      ],
-      "tw_note": "點名欣興，南電、景碩同為ABF載板廠；Ibiden新廠從投資到產出至少4年，短期供給難補上。",
-      "sentiment": "利多"
-     }
-    ]
-   },
-   {
-    "industry": "銅箔基板/PCB材料",
-    "items": [
-     {
-      "date": "01/01",
-      "summary": "韓國板廠TLB在手訂單2,735億韓圜，接近第三季營收三倍，但CCL採購價漲約20%且搶不到料；業界估玻纖短缺到2027年下半年才逐步緩解，Hana證券估CCL還要缺2至3年。",
-      "post_url": "https://x.com/Leoskie_L/status/2138935009205764141",
-      "tw_stocks": [
-       {
-        "code": "1303",
-        "name": "南亞"
-       },
-       {
-        "code": "2383",
-        "name": "台光電"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "TLB",
-        "ticker": "356860.KQ"
-       },
-       {
-        "name": "Doosan",
-        "ticker": "000150.KS"
-       }
-      ],
-      "tw_note": "點名南亞兼做玻纖布與CCL，談判籌碼較強；台光電等CCL廠訂單增加，但受玻纖供應限制，不一定賺更多。",
-      "sentiment": "利多",
-      "is_new": true
-     },
-     {
-      "date": "12/31",
-      "summary": "白宮宣布精煉銅產品自2027/1/1起加徵15%關稅，2028/1/1起提高到30%，疊加在既有關稅之上；完成貿易協定的國家可暫停或調整。",
-      "reply_note": "美國境內外銅價差可能擴大；台灣CCL與PCB屬衍生品，須等商務部後續清單。",
-      "post_url": "https://x.com/QQ_Timmy/status/2138478669719101651",
-      "tw_stocks": [
-       {
-        "code": "2383",
-        "name": "台光電"
-       },
-       {
-        "code": "1303",
-        "name": "南亞"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Freeport-McMoRan",
-        "ticker": "FCX"
-       },
-       {
-        "name": "Southern Copper",
-        "ticker": "SCCO"
-       }
-      ],
-      "tw_note": "銅是CCL與PCB的主要原料；台廠產品若輸美屬衍生品，影響要看之後的清單。",
-      "sentiment": "中性"
-     }
-    ]
-   },
-   {
-    "industry": "散熱",
-    "items": [
-     {
-      "date": "12/31",
-      "summary": "Broadcom與Frore合作為3,000W級新一代XPU開發客製化液冷板，採3.5D XDSiP封裝；一座72顆XPU的機櫃光加速器功耗就超過216kW，數千瓦等級設計幾乎必須採用液冷。",
-      "post_url": "https://x.com/QQ_Timmy/status/2138316930440470954",
-      "tw_stocks": [
-       {
-        "code": "3017",
-        "name": "奇鋐"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Broadcom",
-        "ticker": "AVGO"
-       }
-      ],
-      "tw_note": "交叉比對：奇鋐、雙鴻是主要水冷板廠，健策做均熱片；液冷需求增加，但客製冷板由Frore切入也帶來競爭，且無台廠取得此案的證據。",
-      "sentiment": "中性"
-     }
-    ]
-   },
-   {
-    "industry": "矽晶圓",
-    "items": [
-     {
-      "date": "12/31",
-      "summary": "環球晶私募可轉債上限5億美元，洽定由美光認購，最低轉換價每股900元，並搭配10年供應協議；董事長表示2027年產能幾乎售罄，部分客戶先預付約半年貨款。",
-      "metrics": [
-       {
-        "label": "前11月營收",
-        "value": "環球晶538.69億元，年減2.2%"
-       }
-      ],
-      "reply_note": "作者自算若全額以最低價轉換，約增加1,831萬股、占轉換後股數約3.35%，實際條件未定。",
-      "post_url": "https://x.com/Leoskie_L/status/2138444275549364543",
-      "tw_stocks": [
-       {
-        "code": "6488",
-        "name": "環球晶"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Micron",
-        "ticker": "MU"
-       }
-      ],
-      "tw_note": "點名環球晶，長約與預付款鎖定產能；但公司稱漲價尚未完全覆蓋成本。",
-      "sentiment": "利多"
-     }
-    ]
-   },
-   {
-    "industry": "網通設備",
-    "items": [
-     {
-      "date": "12/31",
-      "summary": "美國BIS更正12/22實體清單規則，確認智邦是獨立法律實體，將從華運國際物流的別名中刪除；正式更正前，相關限制也不適用於智邦。",
-      "post_url": "https://x.com/QQ_Timmy/status/2138438716381347934",
-      "tw_stocks": [
-       {
-        "code": "2345",
-        "name": "智邦"
-       }
-      ],
-      "tw_note": "點名智邦，誤列實體清單的疑慮解除。",
-      "sentiment": "利多"
-     },
-     {
-      "date": "12/31",
-      "summary": "投審會12/30核准重大投資案，其中啟碁以1億美元增資美國子公司，製造電腦、電子與光學製品。",
-      "post_url": "https://x.com/QQ_Timmy/status/2138460129070928239",
-      "tw_stocks": [
-       {
-        "code": "6285",
-        "name": "啟碁"
-       }
-      ],
-      "tw_note": "點名啟碁擴大美國製造布局，公告未揭露訂單或營收影響。",
-      "sentiment": "中性"
-     }
-    ]
-   },
-   {
-    "industry": "伺服器電源",
-    "items": [
-     {
-      "date": "12/31",
-      "summary": "投審會12/30核准重大投資案，其中台達電以5.1億美元增資香港子公司，用途為改善財務結構。",
-      "post_url": "https://x.com/QQ_Timmy/status/2138460129070928239",
-      "tw_stocks": [
-       {
-        "code": "2308",
-        "name": "台達電"
-       }
-      ],
-      "tw_note": "點名台達電，屬財務安排，未涉及訂單或擴產。",
-      "sentiment": "中性"
-     }
-    ]
-   },
-   {
-    "industry": "機器人/自動化",
-    "items": [
-     {
-      "date": "12/31",
-      "summary": "轉述亞洲避險基金年末看法：看多機器人與具身智能，認為模型壓縮讓終端應用可行，2027年可能是AI消費電子與具身智能爆發元年，但多數標的不在美國上市。",
-      "post_url": "https://x.com/QQ_Timmy/status/2138533535749386583",
-      "tw_stocks": [
-       {
-        "code": "2049",
-        "name": "上銀"
-       },
-       {
-        "code": "2464",
-        "name": "盟立"
-       },
-       {
-        "code": "4576",
-        "name": "大銀微系統"
-       }
-      ],
-      "tw_note": "上銀、大銀微系統供應線性傳動與精密運動元件，盟立做自動化整合，屬機器人供應鏈；貼文未點名台廠。",
-      "sentiment": "利多"
-     }
-    ]
-   },
-   {
-    "industry": "CPO/光通訊",
-    "items": [
-     {
-      "date": "12/31",
-      "summary": "TrendForce指出InP基板、雷射、DSP與mSAP PCB全面缺貨，推高1.6T光模組成本；大客戶合約價短期難大漲，但NPO、XPO等新規格新訂單可能調價。Broadcom與Lumentum已調漲中高階雷射8至9%。",
-      "metrics": [
-       {
-        "label": "光模組急單報價",
-        "value": "800G漲10%、1.6T漲25–30%"
-       },
-       {
-        "label": "3吋InP基板",
-        "value": "4Q26每片1,600美元，約去年同期3.56倍"
-       }
-      ],
-      "post_url": "https://x.com/QQ_Timmy/status/2138611137239535903",
-      "tw_stocks": [
-       {
-        "code": "4979",
-        "name": "華星光"
-       },
-       {
-        "code": "3105",
-        "name": "穩懋"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Broadcom",
-        "ticker": "AVGO"
-       },
-       {
-        "name": "Lumentum",
-        "ticker": "LITE"
-       },
-       {
-        "name": "Marvell",
-        "ticker": "MRVL"
-       },
-       {
-        "name": "Furukawa Electric",
-        "ticker": "5801.T"
-       }
-      ],
-      "tw_note": "交叉比對：華星光做光通訊模組、穩懋位於雷射代工環節，缺貨與漲價有利議價，但基板與DSP缺料也會墊高成本、限制出貨。",
-      "sentiment": "利多",
-      "is_new": true
-     },
-     {
-      "date": "12/31",
-      "summary": "光智科技子公司與Coherent簽長約，2027至2029年供應6吋磷化銦基板給其歐洲廠，總額6.01億美元、預付款1.65億美元；實際交易量取決於訂單與中國出口許可。",
-      "reply_note": "AXT的議價能力可能受壓；Coherent供應更穩，但部分依賴中國出口許可，地緣政治風險增加。",
-      "post_url": "https://x.com/QQ_Timmy/status/2138612021809893659",
-      "tw_stocks": [
-       {
-        "code": "3105",
-        "name": "穩懋"
-       },
-       {
-        "code": "4979",
-        "name": "華星光"
-       }
-      ],
-      "foreign": [
-       {
-        "name": "Coherent",
-        "ticker": "COHR"
-       },
-       {
-        "name": "光智科技",
-        "ticker": "300489.SZ"
-       },
-       {
-        "name": "AXT",
-        "ticker": "AXTI"
-       }
-      ],
-      "tw_note": "交叉比對：磷化銦基板是雷射共同的上游材料，國際大廠先鎖料，穩懋、華星光所在的光通訊鏈仍面臨缺料；未查到兩家與此約直接相關。",
-      "sentiment": "中性",
-      "is_new": true
-     }
-    ]
-   }
-  ]
+  "status": "pending",
+  "groups": []
  },
  "sector_flows": {
   "last_week": [
@@ -3815,52 +3083,52 @@
  },
  "today_focus": [
   {
-   "source": "鉅亨網",
-   "tag": "美股",
-   "text": "美股31日封關連4黑：道瓊跌441.73點收49520.78點，標普500跌0.90%，那斯達克跌0.96%，費半跌1.60%，台積電ADR跌0.67%；10年期美債殖利率跳升13個基點至5.2%，為1999年以來最高年終收盤水準",
-   "url": "https://news.cnyes.com/news/id/6710487"
-  },
-  {
    "source": "經濟日報",
    "tag": "國際",
-   "text": "川普31日深夜稱對伊朗「目前沒有迫在眉睫的行動」，但批伊朗行為不端；前一天他才與國安團隊在海湖俱樂部開會，美媒報導他正考慮發動新一波大規模空襲",
-   "url": "https://money.udn.com/money/story/5599/9974774"
-  },
-  {
-   "source": "鉅亨網",
-   "tag": "總經",
-   "text": "布蘭特原油31日大漲7.1%至每桶90.33美元，交易員押注Fed在1月、3月升息，6月再升息一次的可能性也提高，上半年可能共升3次；11月核心PCE年增3.4%，目前利率區間為4.00%至4.25%",
-   "url": "https://news.cnyes.com/news/id/6710927"
+   "text": "美國與以色列元旦再度空襲伊朗，規模不亞於去年2月開戰之初；伊朗2日宣布禁止油輪在波灣及阿曼灣裝油，揚言攻擊違令碼頭，美軍也暫停為通過荷莫茲海峽的船舶提供安全支援，波灣油氣出口恐再受阻",
+   "url": "https://money.udn.com/money/story/5599/9976331"
   },
   {
    "source": "自由財經",
-   "tag": "台股",
-   "text": "台指期夜盤隨美股走弱，盤中一度重挫810點至38065點，終場跌509點收38366點；台美股市元旦休市，下一個交易日為1月4日",
-   "url": "https://ec.ltn.com.tw/article/breakingnews/5689687"
-  },
-  {
-   "source": "鉅亨網",
    "tag": "總經",
-   "text": "南韓12月出口年增103.3%達1413億美元，創單月新高且優於市場預期的87.9%；半導體出口年增258.5%至744.5億美元，電腦出口年增421.9%，顯示AI需求仍強",
-   "url": "https://news.cnyes.com/news/id/6711071"
-  },
-  {
-   "source": "鉅亨網",
-   "tag": "總經",
-   "text": "記憶體報價反轉：12月DDR5 16Gb合約價月減9.8%至46美元，DDR4持平、終止連8漲，MLC NAND兩個月跌20.8%；TrendForce將第一季PC DRAM合約價季增幅預測下修至0%至5%，HBM仍供不應求",
-   "url": "https://news.cnyes.com/news/id/6711079"
-  },
-  {
-   "source": "經濟日報",
-   "tag": "台股",
-   "text": "台積電1月14日法說會成新年首個風向球：台經院劉佩真指市場關注2027年資本支出能否達800億至850億美元、甚至逼近900億美元，以及2奈米折舊與海外廠對毛利率的壓力",
-   "url": "https://money.udn.com/money/story/5612/9974593"
+   "text": "西德州原油在IG平台週末交易一度飆漲近8%，分析機構預警布蘭特原油恐衝上每桶100美元（上一個交易日收90.33美元）；分析師示警亞股週一（4日）開盤恐面臨賣壓，美元可能因避險需求走強",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5690293"
   },
   {
    "source": "鉅亨網",
    "tag": "國際",
-   "text": "川普31日簽署公告，將加拿大乘用車與核心零組件關稅由25%調高至35%，低於先前揚言的50%，《聯邦公報》刊登細節後一周內生效；符合USMCA者僅就非美國成分課稅",
-   "url": "https://news.cnyes.com/news/id/6710934"
+   "text": "伊朗展開反擊：向以色列發射約30枚彈道飛彈，並稱打擊科威特、沙烏地、卡達與阿聯的美軍基地；沙國攔截5枚飛彈，美國國務院調高沙國、卡達及阿聯的旅遊警示",
+   "url": "https://news.cnyes.com/news/id/6711677"
+  },
+  {
+   "source": "經濟日報",
+   "tag": "國際",
+   "text": "美國限制中國取得AI晶片的新法2日自動生效：企業須追蹤晶片流向以防走私，並加強限制盟邦向中國出口晶片製造設備，AMD、博通、ASML業績可能受影響；北京先前警告將採取反制",
+   "url": "https://money.udn.com/money/story/5599/9976265"
+  },
+  {
+   "source": "經濟日報",
+   "tag": "台股",
+   "text": "法人推演台積電1月14日法說三情境：基本情境（機率60%）為2027年資本支出800億至850億美元，大盤在38,000至42,000點震盪；樂觀情境挑戰44,000點，悲觀情境下探35,000點，機率各20%",
+   "url": "https://money.udn.com/money/story/5607/9975454"
+  },
+  {
+   "source": "自由財經",
+   "tag": "美股",
+   "text": "美國準眾院議長傑福瑞斯主張放慢並暫停先進AI模型研發，直到建立安全保障；民主黨已傳喚Anthropic、OpenAI、SpaceX、Meta與Google執行長出席2月聽證會，AI監管壓力升高",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5690319"
+  },
+  {
+   "source": "自由財經",
+   "tag": "美股",
+   "text": "輝達2026年股價跌27.7%至134.85美元，為2022年以來最差，市值由5兆美元高峰降至約3.2兆美元；當季毛利率預期中位數降至71.5%，分析師指新的合規措施可能再壓抑營收與毛利率",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5690242"
+  },
+  {
+   "source": "鉅亨網",
+   "tag": "美股",
+   "text": "摩根士丹利預測2027年全球AI晶片融資達3,500億美元、年增135%；高盛估3,200億美元，將超越資料中心建設融資的2,250億美元，AI擴張更依賴以晶片為抵押的舉債",
+   "url": "https://news.cnyes.com/news/id/6711315"
   }
  ],
  "top30": [
@@ -6253,16 +5521,8 @@
  },
  "upcoming_events": [
   {
-   "date": "01/01",
-   "event": "元旦，台股與美股休市；美國對進口精煉銅課徵15%關稅同日起實施（2028年升至30%）"
-  },
-  {
-   "date": "01/02",
-   "event": "美國《2026年出口管制現代化法案》預計1/2生效（川普不簽署也不否決），納入AI晶片與半導體設備對中管制；最終生效狀態以美國官方公告為準"
-  },
-  {
    "date": "01/03",
-   "event": "美國新一屆國會開議，民主黨掌眾院，首100小時議程含廢除川普關稅、終止對伊朗軍事行動"
+   "event": "美國新一屆國會就職，民主黨接掌參眾兩院；眾院規劃下周就結束伊朗戰爭的法案進行表決"
   },
   {
    "date": "01/04",
@@ -6274,7 +5534,7 @@
   },
   {
    "date": "01/04",
-   "event": "台股2027年首個交易日，美股同日恢復交易"
+   "event": "台股2027年首個交易日，美股同日恢復交易；為美以元旦空襲伊朗後首個交易日，留意油價與亞股開盤反應"
   },
   {
    "date": "01/05",
@@ -6286,7 +5546,7 @@
   },
   {
    "date": "01/08",
-   "event": "美國12月非農就業與失業率公布（台北時間21:30）"
+   "event": "美國12月非農就業與失業率公布（台北時間21:30），經濟學家預估新增6.7萬人、失業率4.1%"
   },
   {
    "date": "1月上旬",
@@ -6341,8 +5601,20 @@
    "event": "Fed公布FOMC利率決議（1/26–27會議，台北時間1/28凌晨），市場押注再升息1碼"
   },
   {
+   "date": "01/28",
+   "event": "美國第四季GDP初值與12月個人支出/PCE物價同時公布（台北時間21:30），緊接在FOMC決議之後"
+  },
+  {
+   "date": "01/29",
+   "event": "中華電第四季線上法說會（15:00）"
+  },
+  {
    "date": "1月下旬",
    "event": "美股科技巨頭財報季（Microsoft、Meta、Tesla等依慣例於1月下旬起陸續公布，外部網站預估約1/26–27，日期未正式公布），聚焦2027年AI資本支出展望"
+  },
+  {
+   "date": "02/01",
+   "event": "美國1月ISM製造業指數公布（台北時間23:00，依慣例為每月第一個營業日）"
   }
  ]
 }
