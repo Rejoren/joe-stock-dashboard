@@ -2408,8 +2408,598 @@
    "2027-01-01",
    "2027-01-02"
   ],
-  "status": "pending",
-  "groups": []
+  "status": "ok",
+  "updated_at": "2027-01-02 19:12",
+  "groups": [
+   {
+    "industry": "晶圓代工",
+    "items": [
+     {
+      "date": "01/01",
+      "summary": "Counterpoint 指出矽中介層已是 AI 晶片最貴、產能最受限的零件之一，台積電 CoWoS 持續吃緊；最大型 GPU 到 2028 年仍會保留某種中介層，但客製化 AI 晶片、網通晶片與 CPO 會先改用無中介層設計，英特爾 EMIB-T、AMD EFB 已成為 CoWoS 以外的選項。",
+      "reply_note": "作者補充：NVIDIA 大型 GPU 封裝短期仍以 CoWoS 為主，但客製化 ASIC 與 CPO 可能逐步轉向矽橋或無中介層設計。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138996011234460036",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "IBM",
+        "ticker": "IBM"
+       },
+       {
+        "name": "Intel",
+        "ticker": "INTC"
+       },
+       {
+        "name": "AMD",
+        "ticker": "AMD"
+       }
+      ],
+      "tw_note": "台積電短期仍握有大型 GPU 封裝需求，中長期則面臨 ASIC／CPO 訂單分流到英特爾先進封裝的風險。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "01/01",
+      "summary": "文中轉述路透報導，知情人士稱 Google 預期 2027 年在台積電等晶圓廠的 AI 晶片產量，大致與輝達相當（Google 不予評論）；川湖提前擴產，也被作者解讀為供應鏈把 ASIC 當成常態生意。",
+      "post_url": "https://x.com/Leoskie_L/status/2138882160811769898",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Alphabet",
+        "ticker": "GOOGL"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "Google 自研晶片與輝達 GPU 都在台積電投片，ASIC 放量可分散單一客戶依賴。",
+      "sentiment": "利多"
+     },
+     {
+      "date": "01/02",
+      "summary": "SemiAnalysis 分析美國出口管制法案 S. 6088：MATCH 條款限制浸潤式 DUV、蝕刻、混合鍵合等設備出口中國，長期有利台積電與西方晶片業者；但中國可能反制，伺服器 PCB、覆銅板、電源散熱或光模組若遭限制，2027 年 AI 建設會遇到瓶頸。",
+      "post_url": "https://x.com/QQ_Timmy/status/2139029656036954555",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "ASML",
+        "ticker": "ASML"
+       },
+       {
+        "name": "Applied Materials",
+        "ticker": "AMAT"
+       },
+       {
+        "name": "Lam Research",
+        "ticker": "LRCX"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "台積電被點名為長期受惠者，但短期要承受美中衝突升高與中國停供零件的尾部風險。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "01/02",
+      "summary": "SK 海力士聖荷西徵才啟事把台積電與英特爾並列為 3D 堆疊 DRAM 的關鍵客戶。業界估 sHBM 於 2027 年以原型為目標，商用要到 2030 年前後，2027–2030 年的重點在誰先成為客戶設計時綁定的封裝平台。",
+      "post_url": "https://x.com/Leoskie_L/status/2139307677079765082",
+      "tw_stocks": [
+       {
+        "code": "2330",
+        "name": "台積電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       },
+       {
+        "name": "Intel",
+        "ticker": "INTC"
+       },
+       {
+        "name": "Lam Research",
+        "ticker": "LRCX"
+       }
+      ],
+      "tw_note": "台積電是 SK 海力士 3D 堆疊記憶體的合作對象，也與英特爾競爭封裝平台地位，商用時程仍遠。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "IC設計",
+    "items": [
+     {
+      "date": "01/02",
+      "summary": "Marvell 對 F4Q27 的營收與 EPS 展望都高於市場共識，FY27 資料中心營收年增展望由約 60% 升至約 65%；影片標題引述摩根大通看好其客製化晶片成長。",
+      "metrics": [
+       {
+        "label": "F4Q27營收展望",
+        "value": "39億美元±5%，共識37.5億"
+       },
+       {
+        "label": "毛利率",
+        "value": "F4Q27 展望59–60%，共識58.0%"
+       },
+       {
+        "label": "EPS展望",
+        "value": "1.47美元，共識1.37美元"
+       },
+       {
+        "label": "資料中心營收",
+        "value": "FY27 年增約65%，原約60%"
+       }
+      ],
+      "post_url": "https://x.com/BlueJay87476298/status/2139304360949489807",
+      "tw_stocks": [
+       {
+        "code": "3661",
+        "name": "世芯-KY"
+       },
+       {
+        "code": "3443",
+        "name": "創意"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Marvell",
+        "ticker": "MRVL"
+       }
+      ],
+      "tw_note": "交叉比對：AWS 的 Trainium 採雙供應商策略，Marvell 與世芯並存；Marvell 上修反映客製化 ASIC 需求強，但兩者也有搶案競爭，創意屬同一設計服務族群。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "01/01",
+      "summary": "文中轉述的報導提到聯發科承接 Google TPU v8、v9 專案，且 Google 預期 2027 年晶片產量大致與輝達相當；作者認為 ASIC 已不再只是 GPU 的補充。",
+      "post_url": "https://x.com/Leoskie_L/status/2138882160811769898",
+      "tw_stocks": [
+       {
+        "code": "2454",
+        "name": "聯發科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Alphabet",
+        "ticker": "GOOGL"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "聯發科參與 Google TPU 專案，TPU 產量拉高有利其 ASIC 業務。",
+      "sentiment": "利多"
+     }
+    ]
+   },
+   {
+    "industry": "記憶體",
+    "items": [
+     {
+      "date": "01/02",
+      "summary": "TrendForce 預估 2027 年第一季一般型 DRAM 合約價續漲但漲幅收窄，NAND Flash 整體合約價轉跌，只有企業級 SSD 可望持平。作者認為超級週期沒有結束，但不再全面上漲。",
+      "metrics": [
+       {
+        "label": "DRAM合約價",
+        "value": "1Q27 估季增3–8%"
+       },
+       {
+        "label": "NAND合約價",
+        "value": "1Q27 估季減3–8%"
+       }
+      ],
+      "reply_note": "手機用 LPDDR4X、LPDDR5X 合約價仍上行但量縮，PC DRAM 小漲、消費型 DRAM 大致持平。",
+      "post_url": "https://x.com/Leoskie_L/status/2139170561158754779",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       },
+       {
+        "code": "8299",
+        "name": "群聯"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       },
+       {
+        "name": "Samsung",
+        "ticker": "005930.KS"
+       },
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       }
+      ],
+      "tw_note": "南亞科的一般型 DRAM 仍有漲價支撐但動能放緩；群聯屬 NAND 供應鏈，要留意 NAND 合約價轉跌。1/13 南亞科法說是觀察點。",
+      "sentiment": "中性",
+      "is_new": true
+     },
+     {
+      "date": "01/02",
+      "summary": "Micron 愛達荷第二座晶圓廠 ID2 的說法，從「2028 年底前初步晶圓產出」改為「2028 年底無塵室就緒」；SemiAnalysis 推估首批晶圓實質延到 2029 年年中，並解讀為依需求彈性調整新產能。",
+      "post_url": "https://x.com/QQ_Timmy/status/2139181209456685196",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       }
+      ],
+      "tw_note": "大廠新增 DRAM 產能延後，供給較慢開出，有利南亞科的議價環境。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "01/01",
+      "summary": "SK 海力士向 ASML 採購 DUV 設備，最後一台預計 2028 年底交貨，而龍仁二廠第一座無塵室目標為 2029 年 6 月；作者認為供給瓶頸在無塵室，記憶體吃緊的時間會比市場想的長。",
+      "metrics": [
+       {
+        "label": "設備採購",
+        "value": "65.3億歐元，約9.31兆韓圜"
+       }
+      ],
+      "reply_note": "申報沒有揭露台數、機型，也沒說要裝在哪座廠。",
+      "post_url": "https://x.com/Leoskie_L/status/2138919909816181123",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       },
+       {
+        "name": "ASML",
+        "ticker": "ASML"
+       }
+      ],
+      "tw_note": "新增供給受廠房工期限制，既有產能的 DRAM 廠如南亞科相對受惠。",
+      "sentiment": "利多"
+     },
+     {
+      "date": "01/01",
+      "summary": "韓國 12 月出口創新高，晶片貢獻約四分之三的增量，官方歸因於 AI 基礎建設需求與年底集中出貨。作者提醒要分清價格與出貨量，並預期 1 月晶片出口會回落。",
+      "metrics": [
+       {
+        "label": "韓國12月出口",
+        "value": "1,413億美元，創新高"
+       },
+       {
+        "label": "12月晶片出口",
+        "value": "744.5億美元，年增258%"
+       }
+      ],
+      "reply_note": "扣除半導體，韓國 12 月出口仍年增 37%；電腦出口受 AI 伺服器用企業級 SSD 帶動，創單月新高 106.7 億美元、年增 422%。",
+      "post_url": "https://x.com/Leoskie_L/status/2138894743857983598",
+      "tw_stocks": [
+       {
+        "code": "2408",
+        "name": "南亞科"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Samsung",
+        "ticker": "005930.KS"
+       },
+       {
+        "name": "SK hynix",
+        "ticker": "000660.KS"
+       },
+       {
+        "name": "Micron",
+        "ticker": "MU"
+       }
+      ],
+      "tw_note": "作者點名南亞科會被拿來與同一數據比較；記憶體漲價與 AI 需求仍是族群支撐。",
+      "sentiment": "利多"
+     }
+    ]
+   },
+   {
+    "industry": "PCB/載板",
+    "items": [
+     {
+      "date": "01/01",
+      "summary": "Counterpoint 認為 AI 晶片封裝正從大面積矽中介層走向矽橋與無中介層設計，載板廠、接合與檢測設備商最有機會受惠。",
+      "reply_note": "作者補充：載板需求可能因此提高，有利欣興、南電、景碩等 ABF 載板廠。",
+      "post_url": "https://x.com/QQ_Timmy/status/2138996011234460036",
+      "tw_stocks": [
+       {
+        "code": "3037",
+        "name": "欣興"
+       },
+       {
+        "code": "3189",
+        "name": "景碩"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "IBM",
+        "ticker": "IBM"
+       },
+       {
+        "name": "Intel",
+        "ticker": "INTC"
+       }
+      ],
+      "tw_note": "矽橋或無中介層設計可能拉高 ABF 載板需求，作者直接點名欣興、景碩等載板廠。IBM 的 DBrM 則標榜不需載板，屬反向變數。",
+      "sentiment": "利多",
+      "is_new": true
+     },
+     {
+      "date": "01/02",
+      "summary": "檢測設備廠由田法說表示，前十大載板廠客戶覆蓋率逾九成，2027 年載板設備營收預期明顯成長，英特爾 EMIB 相關設備 2027 年起貢獻；部分訂單能見度到 2028 年，沒有客戶延後或取消。",
+      "metrics": [
+       {
+        "label": "由田3Q26營收",
+        "value": "5.68億，年增12%"
+       },
+       {
+        "label": "由田毛利率",
+        "value": "3Q26 59%"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2139174770415718783",
+      "tw_stocks": [
+       {
+        "code": "3037",
+        "name": "欣興"
+       },
+       {
+        "code": "3189",
+        "name": "景碩"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Intel",
+        "ticker": "INTC"
+       }
+      ],
+      "tw_note": "由田設備拉貨反映載板廠持續投資、需求不弱，但文中沒有點名個別載板廠。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "銅箔基板/PCB材料",
+    "items": [
+     {
+      "date": "01/01",
+      "summary": "韓國 PCB 廠 TLB 在手訂單將近第三季營收三倍，卻受制於玻纖與 CCL 供料。業界估玻纖短缺要到 2027 年下半年才逐步緩解，Hana 證券估 CCL 還要缺 2–3 年。",
+      "metrics": [
+       {
+        "label": "CCL採購價",
+        "value": "TLB 每片6,238→7,516韓圜，漲約20%"
+       }
+      ],
+      "reply_note": "TLB 季報提到原料價也受匯率與銅、金價格影響，CCL 漲價不能全歸因於缺料。",
+      "post_url": "https://x.com/Leoskie_L/status/2138935009205764141",
+      "tw_stocks": [
+       {
+        "code": "1303",
+        "name": "南亞"
+       },
+       {
+        "code": "2383",
+        "name": "台光電"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "TLB",
+        "ticker": "356860.KQ"
+       },
+       {
+        "name": "Doosan",
+        "ticker": "000150.KS"
+       },
+       {
+        "name": "Daeduck Electronics",
+        "ticker": "353200.KS"
+       },
+       {
+        "name": "NVIDIA",
+        "ticker": "NVDA"
+       }
+      ],
+      "tw_note": "兼做玻纖布與 CCL 的南亞議價籌碼較強；作者認為台光電等 CCL 廠若受制於玻纖，接到更多單也不見得賺更多。",
+      "sentiment": "利多"
+     }
+    ]
+   },
+   {
+    "industry": "CPO/光通訊",
+    "items": [
+     {
+      "date": "01/01",
+      "summary": "摩根大通看 Credo：第三季毛利率指引低於共識，主因 ZeroFlap 放量壓抑毛利，目標價下修；但全年營收重申年增逾 85%，光學業務年增逾 10 倍，長期預估大致不變。",
+      "metrics": [
+       {
+        "label": "目標價",
+        "value": "250美元（JPM 下修）"
+       },
+       {
+        "label": "營收指引",
+        "value": "第三季6.45–6.55億美元"
+       },
+       {
+        "label": "毛利率",
+        "value": "第三季指引65–67%，共識67.5%"
+       },
+       {
+        "label": "光學業務",
+        "value": "全年年增逾10倍"
+       }
+      ],
+      "post_url": "https://x.com/BlueJay87476298/status/2138804478501675448",
+      "tw_stocks": [
+       {
+        "code": "4979",
+        "name": "華星光"
+       },
+       {
+        "code": "3163",
+        "name": "波若威"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Credo",
+        "ticker": "CRDO"
+       }
+      ],
+      "tw_note": "交叉比對：Credo 已推出 800G ZeroFlap 光收發模組，與華星光、波若威同屬資料中心光通訊；光學需求強，但查無直接供貨關係，也可能是競爭者。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "網通設備",
+    "items": [
+     {
+      "date": "01/02",
+      "summary": "友勁法說：缺料與關鍵零組件漲價使第三季毛利率大減；100G/400G 資料中心光交換器已開始少量出貨、800G 研發中，希望 2027 年大幅成長，但沒有說明營收貢獻時點。",
+      "metrics": [
+       {
+        "label": "友勁3Q26營收",
+        "value": "5.37億，季增9.5%、年增6.9%"
+       },
+       {
+        "label": "友勁毛利率",
+        "value": "3Q26 6.4%，2Q26為14.5%"
+       }
+      ],
+      "reply_note": "作者認為光交換器要明顯貢獻，還需客戶從小量轉為批量訂單，目前股價較多反映題材而非獲利。",
+      "post_url": "https://x.com/QQ_Timmy/status/2139174456258162748",
+      "tw_stocks": [
+       {
+        "code": "2345",
+        "name": "智邦"
+       }
+      ],
+      "tw_note": "友勁與智邦同做資料中心交換器；友勁仍在小量出貨，對智邦競爭影響小，但零組件漲價是同業共同的成本壓力。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "資安/軟體",
+    "items": [
+     {
+      "date": "01/02",
+      "summary": "花旗建議 2027 年續做多基礎架構軟體，最看好 Cloudflare、Palo Alto Networks 與 Datadog，認為企業更重視基礎架構與資安；但對 Check Point、Fortinet 持中性，認為防火牆週期可能減弱。",
+      "metrics": [
+       {
+        "label": "PANW平台化客戶",
+        "value": "新增約170家，為去年同期2.5倍以上"
+       }
+      ],
+      "post_url": "https://x.com/QQ_Timmy/status/2139035704722440249",
+      "tw_stocks": [
+       {
+        "code": "3029",
+        "name": "零壹"
+       }
+      ],
+      "foreign": [
+       {
+        "name": "Palo Alto Networks",
+        "ticker": "PANW"
+       },
+       {
+        "name": "Cloudflare",
+        "ticker": "NET"
+       },
+       {
+        "name": "Datadog",
+        "ticker": "DDOG"
+       },
+       {
+        "name": "Fortinet",
+        "ticker": "FTNT"
+       },
+       {
+        "name": "Check Point",
+        "ticker": "CHKP"
+       }
+      ],
+      "tw_note": "交叉比對：零壹是 Palo Alto Networks 的台灣授權代理商，原廠平台化客戶成長有利其代理業務。",
+      "sentiment": "利多",
+      "is_new": true
+     }
+    ]
+   },
+   {
+    "industry": "航運",
+    "items": [
+     {
+      "date": "01/02",
+      "summary": "路透轉述，伊朗革命衛隊宣布自台北時間 1/2 21:30 起，禁止油輪停靠波斯灣與阿曼灣油碼頭，違令碼頭視為合法目標。作者認為週一亞洲開盤油價會先反映；截至發文，尚無碼頭因此遭攻擊。",
+      "metrics": [
+       {
+        "label": "荷姆茲石油流量",
+        "value": "1H25 每日2,090萬桶，約占全球消費20%"
+       }
+      ],
+      "reply_note": "伊朗媒體所載聲明全文明指範圍涵蓋波斯灣與阿曼灣；革命衛隊上週曾威脅，若再遭美國攻擊將干擾中東油氣生產最長三年。",
+      "post_url": "https://x.com/Leoskie_L/status/2139270973216161798",
+      "tw_stocks": [
+       {
+        "code": "2603",
+        "name": "長榮"
+       }
+      ],
+      "tw_note": "交叉比對：2026 年美伊衝突期間，繞道與戰爭附加費曾推升貨櫃運價，長榮受惠；但油價上漲也會墊高燃油成本，且這次禁令針對油輪。",
+      "sentiment": "中性",
+      "is_new": true
+     }
+    ]
+   }
+  ]
  },
  "sector_flows": {
   "last_week": [
